@@ -59,6 +59,17 @@ jobs:
       - name: Validate catalogue against schemas and policies
         run: python3 tools/metadata/validate_catalog.py --strict
 
+      - name: Validate Phase I core catalogue and rights linkage
+        # Twenty work records, their objects, their rights rows, and the provenance of
+        # every cited URL. This is where "public domain cannot be assumed" and
+        # "accessibility is not permission" become build failures.
+        run: python3 tools/metadata/validate_core20.py --strict
+
+      - name: Check derived catalogue views are current
+        # core-20.csv, the Markdown summary table and editions.json are generated from
+        # core-20.json. If they are stale, the catalogue and its index disagree.
+        run: python3 tools/metadata/build_core20_outputs.py --check
+
       - name: Print machine-readable report on failure
         if: failure()
         run: python3 tools/metadata/validate_catalog.py --json || true

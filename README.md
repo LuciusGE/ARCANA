@@ -3,7 +3,7 @@
 ### The Open Digital Library of Esoteric Manuscripts
 ### 开放神秘学数字典籍计划
 
-**Project stage:** Initial Development · **Version:** 0.1.0 · **Status:** framework and one pilot record, no transcription or translation completed
+**Project stage:** Initial Development · **Version:** 0.2.0-dev · **Status:** framework, a rights review system, one pilot manuscript record, and a 20-work Phase I catalogue — no transcription or translation completed
 
 ---
 
@@ -232,10 +232,13 @@ ARCANA/
 ├── CITATION.cff               machine-readable citation metadata
 ├── LICENSES/                  verbatim MIT, CC BY 4.0, CC0 1.0 + layer map
 ├── catalog/                   catalogue index, controlled vocabularies, JSON Schema
-│   ├── catalog.json           index of all records
+│   ├── catalog.json           index of manuscript records
 │   ├── categories.json        13 bilingual categories
 │   ├── languages.json         language and script codes
-│   └── schema/               manuscript / edition / rights schemas
+│   ├── schema/               manuscript / edition / rights / core-20 schemas
+│   ├── core-20/              Phase I: 20 work-level records + per-work files
+│   └── editions/             object-level index (printings, witnesses, digital objects)
+├── rights/                    rights review system and register (one row per object)
 ├── manuscripts/               one folder per physical object
 │   └── clavicula-salomonis-bnf14783/   ← pilot record
 ├── research/                  contextual studies, terminology, bibliography, comparison
@@ -352,6 +355,53 @@ the open:
 
 **This project does not describe itself as supported, sponsored or endorsed by any
 library, museum, university or funding body, because it is not.**
+
+## 14. Phase II: rights system and Core Collection (2026-12-09)
+
+Two additions since v0.1.0, both designed to be extended rather than rewritten.
+
+### 14.1 The rights review system (`rights/`)
+
+The seven-layer framework in `RIGHTS_POLICY.md` is now operational, not just written down:
+
+- **`RIGHTS_REVIEW_GUIDE.md`** — how a review is conducted, in the order the work actually goes;
+- **`RIGHTS_REVIEW_TEMPLATE.md`** — a form for any object, not only this batch, with sections for
+  object identification, underlying work, digital surrogate, permitted acts, institutional terms
+  and jurisdictional check;
+- **`RIGHTS_DECISION_MATRIX.md`** — **seventeen separate acts** (from "view online" to "use as
+  training data"), nine restrictive rules, and the precedence that turns answers into one of six
+  conclusion codes;
+- **`INSTITUTION_TERMS.md`** — per-institution terms as actually read, with verbatim quotations and
+  dates;
+- **`register/rights-register.json`** — one row per digital object, 32 fields, schema-validated.
+  **Twelve objects registered; none of them currently permitted for image redistribution.**
+
+The two distinctions the system exists to enforce: **a statement is not a licence** (a Public
+Domain Mark describes copyright status; it grants nothing), and **inference is not training** (a
+model reading a file and a file entering a model are licensed separately).
+
+### 14.2 `ARCANA Core Collection — Phase I` (`catalog/core-20/`)
+
+Twenty work-level records with one Markdown file each, a 41-entry object index in
+`catalog/editions/`, and a source register recording what every URL actually returned.
+
+| Measure | Result |
+|---|---|
+| Works catalogued | 20 |
+| Works with an institutional-catalogue or primary-source entry | 11 (of which several are still `to_obtain`) |
+| Digital objects registered with a rights row | 12 |
+| Works with a verified, readable official digital object | **0** |
+| Works at `no_resource_found` | 5 |
+| Conclusion permitting image redistribution | **0** |
+
+Zero is the honest figure: `verified_object_found` requires the page that decides redistribution to
+have been read, and in every case the institutional terms page was blocked (HTTP 403 from Gallica,
+the Library of Congress, the National Library of Israel, Europeana), unreachable (e-codices), or
+simply not yet read (BSB download conditions, e-rara terms). Ten works therefore sit at
+`catalogue_only`, five at `no_resource_found`, and no file has been uploaded.
+
+Selection is argued, not asserted: see `research/selection-criteria.md`, which states the four
+known biases in the list and names the categories Phase I leaves empty.
 
 ---
 

@@ -1,0 +1,78 @@
+# 08 · Corpus Hermeticum 《赫尔墨斯文集》
+
+| | |
+|---|---|
+| **Work ID** | `ARCANA-008` |
+| **分类** | `hermeticism`、`ancient-religions`、`occult-philosophy` |
+| **文本性质** | `corpus` — 由多篇独立论述构成的文集，非单一著作 |
+| **作者状态** | `pseudepigraphic`（归于 Hermes Trismegistus，属传说性归属） |
+| **成书年代** | 希腊文本约 2—3 世纪；拉丁译本与刊本 15—16 世纪（`approximate`） |
+| **原始语言** | 希腊语；拉丁语（Ficino 译本） |
+| **文献类型** | `manuscript`、`printed-book`、`translation` |
+| **数字化发现状态** | `no_resource_found` |
+| **权利结论** | `HOLD_FOR_PERMISSION` |
+
+## 一、历史背景
+
+《赫尔墨斯文集》不是一本书，而是一部**文集的现代命名**：现存希腊文本由十七篇长短不一的论述组成（编号 I–XVIII，其中一篇为摘录），内容涉及宇宙生成、灵魂、心智（nous）、净化与"重生"，文风与术语并不统一。把这些论述视为同一作者在同一时期完成的体系，是文艺复兴以来的阅读习惯，而非文本自身的证据。
+
+其历史意义集中在两个时刻。第一是古代晚期：这些希腊论述与 *Asclepius*（今存拉丁文）等文本共同构成所谓"赫尔墨斯文献"，是研究希腊化埃及宗教哲学、诺斯替思潮与新柏拉图主义交汇的一手材料。第二是 1460 年代之后的欧洲：Ficino 受委托翻译这批文本（他因更紧要的工作而先译了它们），1471 年在威尼斯刊出 *Pimander*，由此引发了文艺复兴"远古神学"（prisca theologia）的构想——即认为赫尔墨斯是比摩西更古老的智慧源头。这一构想后来被历史考证推翻，但它塑造了此后四百年的神秘学与哲学想象，其影响本身即是研究对象。
+
+## 二、作者与断代
+
+归于 Hermes Trismegistus 是古代晚期的文学建构，涉及希腊的赫尔墨斯与埃及的托特之神。所谓"作者"并不存在。希腊文本的成文年代大致为 2—3 世纪，依据为语言、术语与所回应哲学问题的年代；本目录标为 `approximate`。拉丁译本（Ficino）成于 1463 年前后，1471 年刊行。
+
+## 三、版本与见证
+
+| 类型 | 标识 | 说明 | 证据状态 |
+|---|---|---|---|
+| 希腊文本 | 现存十七篇论述，主要见于中世纪抄本 | 具体见证与谱系未在本项目核查 | `unverified` |
+| 早期印本 | *Pimander*, Venice, 1471（Ficino 拉丁译本） | 学界通行说法；本次未核对副本 | `standard_reference` |
+| 希腊文印本 | *editio princeps*, Paris, 1554（Turnèbe 刊） | 学界通行说法；未核对 | `standard_reference` |
+| 现代校勘本 | Nock–Festugière, *Corpus Hermeticum*（Les Belles Lettres） | 现代校勘与译本，受著作权保护 | `unverified` |
+
+**三层必须分开：** 古代希腊论述、文艺复兴拉丁译本、现代校勘与译本。三者的作者、年代与权利状态各不相同。
+
+## 四、数字化资源
+
+**本次未找到可核实的官方数字化对象。**
+
+任务书提供的 `thehermeticum.com` 属第三方研究/汇编网站，不是馆藏机构对象。ARCANA 不将其登记为数字资源，只作线索记录。
+
+因此 `digital_discovery_status: no_resource_found`。这不是判断"不存在数字化副本"——1471 年 *Pimander* 等早期印本在若干欧洲馆藏中确有可能已数字化——而是记录**本次未能核实任何一个**。
+
+## 五、权利审核摘要
+
+| 项目 | 值 |
+|---|---|
+| 作品权利状态 | `public_domain_confirmed` —— 古代文本与 1471 年译本；但**现代校勘本与译本不在其列** |
+| 数字对象状态 | `not_applicable` —— 无已确认对象 |
+| 审核状态 / 可信度 | `pending` / `low` |
+| 结论 | `HOLD_FOR_PERMISSION` |
+
+**特别提示：** 本项目最容易犯的错误，是把 Nock–Festugière 的文本当作"原文"引用或复制。该本是二十世纪学者的校勘成果，其校勘、标点、分章与注释均受著作权保护。
+
+## 六、当前允许的项目操作
+
+- 🟢 发布作品级目录与学术说明；说明"文集"而非"著作"的文本性质。
+- 🟡 讨论 1471 年刊本的历史意义，须标明为学界通行说法、未核对副本。
+- 🔴 复制任何现代校勘本或译本的文本。
+
+## 七、待解决问题
+
+1. 是否有欧洲馆藏已将 1471 年 *Pimander* 或 1554 年希腊文印本数字化，其权利声明为何。
+2. 现存希腊抄本的主要见证与谱系（本研究范围外，但在建立对象记录前需要）。
+3. Asclepius 与本集的关系应在对象级记录中分别处理，不在本作品级合并。
+
+## 八、参考来源
+
+| 类型 | 条目 | 状态 |
+|---|---|---|
+| `academic_secondary` | Nock & Festugière (eds.), *Corpus Hermeticum* (Belles Lettres) | `unverified`；现代校勘本 |
+| `academic_secondary` | Copenhaver, *Hermetica* (Cambridge, 1992) | `unverified`；现代译本 |
+| `third_party_discovery` | https://thehermeticum.com/texts/corpus-hermeticum/ | 第三方汇编；非权利依据 |
+| `official_catalogue` | 尚无已核实馆藏记录 | `to_obtain` |
+
+---
+
+*本文件属于 `ARCANA Core Collection — Phase I`。文集不等于著作；译本不等于原文；校勘本不等于公有领域。*

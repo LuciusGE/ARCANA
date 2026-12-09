@@ -14,6 +14,58 @@ project releases.
 
 ## [Unreleased]
 
+### Added — Phase II (2026-12-09)
+
+**Rights review system (`rights/`)**
+- `RIGHTS_REVIEW_GUIDE.md`: review method, evidence standards, how to handle blocked sites.
+- `RIGHTS_REVIEW_TEMPLATE.md`: an object-agnostic review form (identification, underlying work,
+  digital surrogate, permitted acts, institutional terms, jurisdictional check, conclusion).
+- `RIGHTS_DECISION_MATRIX.md`: seventeen separately determined acts, nine restrictive rules
+  (silence is not permission; statement ≠ licence; Public Domain Mark ≠ CC0 waiver; inference ≠
+  training; age does not raise confidence), six conclusion codes and their precedence.
+- `RIGHTS_JURISDICTION_NOTES.md`: France, EU, US, China as checklists, with the questions that
+  must be marked `Legal review required`.
+- `INSTITUTION_TERMS.md`: terms as actually read — BnF (unread, HTTP 403), BSB (Public Domain Mark
+  observed, download conditions unread), e-rara (PDM observed, terms unread), British Library
+  (clauses 6.5 and 8.2 quoted), Vatican (authorisation required, quoted), LOC/NLI/Europeana
+  (blocked), e-codices (timeout), Wellcome (no licence exposed by the catalogue API).
+- `register/rights-register.{json,csv}` + `rights-register.schema.json`: twelve digital objects,
+  32 fields each, one value per act, `unknown` blocking.
+- `reviews/BNF-FR14783.md` and `reviews/remaining-work-reviews.md`: the pilot's full review and the
+  consolidated list of what remains, including five draft permission requests.
+- `references/official-rights-sources.md` and `references/rights-glossary.md`.
+
+**Core Collection Phase I (`catalog/core-20/`)**
+- `core-20.json`: twenty work-level records, schema-validated, bilingual titles.
+- `individual/01…20`: one file per work with Chinese historical summary, authorship and dating,
+  editions and witnesses, digital resources, rights summary, permitted operations, open questions
+  and a typed bibliography.
+- `core-20.csv`, `core-20.md` (generated summary table), `source-register.md` (every URL, its HTTP
+  status and what it established).
+- `catalog/editions/editions.json`: 41 object-level entries (28 printings/editions, 13 digital or
+  catalogue-level objects).
+- `catalog/schema/core-20.schema.json`, `research/selection-criteria.md`.
+
+**Tooling and CI**
+- `tools/metadata/validate_core20.py`: twenty-record count, id uniqueness and sequence, title
+  completeness, source typing, discovery-status consistency, resource id uniqueness, rights-row
+  linkage, RightsStatements URI form, licence URI form, no-PD-without-basis, no-redistribution
+  inferred from availability, URL provenance, and CSV/Markdown/editions agreement.
+- `tools/metadata/build_core20_outputs.py`: regenerates the derived views from the JSON;
+  `--check` fails CI when they are stale.
+- Workflow extended with the core-20 validation and the derived-view freshness check.
+
+### Findings worth recording
+- No digital object in the register reaches `IMAGE_REDISTRIBUTION_ALLOWED`. Twelve objects are
+  registered, zero are cleared for redistribution.
+- Three objects carry a Public Domain Mark, which asserts copyright status and grants nothing; all
+  three remain `unknown` for redistribution until the institutional terms page is read.
+- One object (Vatican, Reg. lat. 1283a) is `not_allowed` for image reproduction on the strength of
+  the institution's own published sentence.
+- Nine of twenty works could not obtain an official catalogue record during this review; CI reports
+  them as warnings rather than errors, because inventing the record would violate the project's
+  own rules.
+
 ### Planned
 - Second and third pilot manuscript records from a different holding institution,
   to test whether the schema generalises beyond a single BnF record.

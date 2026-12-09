@@ -11,12 +11,15 @@ that must agree with it, and CI fails if it does not.
 
 | File | Role | Validated by |
 |---|---|---|
-| `catalog.json` | Index of every record: id, path, title, institution, shelfmark, categories, rights status, text status, verification level, last-verified date | `tools/metadata/validate_catalog.py` — cross-checked field by field against each `metadata.json` |
+| `catalog.json` | Index of every manuscript record: id, path, title, institution, shelfmark, categories, rights status, text status, verification level, last-verified date | `tools/metadata/validate_catalog.py` — cross-checked field by field against each `metadata.json` |
+| `core-20/` | Phase I work-level catalogue: 20 works, per-work files, generated CSV and summary table, source register | `tools/metadata/validate_core20.py` |
+| `editions/` | Object-level index: printings, witnesses, digital objects (generated) | `validate_core20.py` (cross-references), `build_core20_outputs.py --check` (freshness) |
 | `categories.json` | 13 top-level categories, bilingual, with scope statements and related categories | Schema constraints + validator (category ids referenced by records must exist) |
 | `languages.json` | ISO 639 language codes and ISO 15924 script codes | Validator (codes used by records must exist here) |
 | `schema/manuscript.schema.json` | Describes one physical object | JSON Schema 2020-12 |
 | `schema/edition.schema.json` | Describes a printed edition, modern edition, translation, facsimile or manuscript witness | JSON Schema 2020-12 |
 | `schema/rights.schema.json` | Structured form of the seven-layer rights review in `rights.md` | JSON Schema 2020-12 |
+| `schema/core-20.schema.json` | Describes the 20 work-level records | JSON Schema 2020-12 |
 
 ## Why the index and the record are separate
 

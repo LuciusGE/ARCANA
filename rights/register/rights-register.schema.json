@@ -1,0 +1,149 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/LuciusGE/ARCANA/rights/register/rights-register.schema.json",
+  "title": "ARCANA Rights Register",
+  "description": "One row per digital object. The register records what ARCANA has established about a specific digital surrogate, per specific act, with evidence. It is a research-grade compliance record, not a legal opinion. Values of 'unknown' block the corresponding act (RIGHTS_DECISION_MATRIX.md R1). The JSON file is authoritative; the CSV mirror is generated from it and compared against it by CI.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["$schema_version", "generated", "object_count", "objects"],
+  "properties": {
+    "$schema_version": { "type": "string", "const": "1.0.0" },
+    "generated": { "type": "string", "format": "date" },
+    "object_count": { "type": "integer", "minimum": 0 },
+    "objects": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/object" }
+    }
+  },
+  "$defs": {
+    "permission": {
+      "type": "string",
+      "enum": ["allowed", "allowed_with_conditions", "not_allowed", "unknown", "not_applicable"],
+      "description": "Five-value scale. 'unknown' blocks the act; 'allowed_with_conditions' requires the conditions to be written in the same row, not summarised as 'see terms'."
+    },
+    "workStatus": {
+      "type": "string",
+      "enum": ["public_domain_confirmed", "copyright_protected", "mixed_or_partial", "unknown"],
+      "description": "ARCANA's internal classification of the underlying work's copyright status. Not an international legal category (RIGHTS_JURISDICTION_NOTES.md)."
+    },
+    "object": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "review_id",
+        "work_id",
+        "object_id",
+        "work_title",
+        "institution",
+        "shelfmark",
+        "object_url",
+        "rights_statement_uri",
+        "license_uri",
+        "institution_terms_url",
+        "underlying_work_status",
+        "digital_object_reuse_status",
+        "online_access_status",
+        "download_permission",
+        "local_processing_permission",
+        "ocr_htr_permission",
+        "ai_inference_permission",
+        "ai_training_permission",
+        "transcription_publication_permission",
+        "translation_publication_permission",
+        "image_redistribution_permission",
+        "bulk_access_permission",
+        "commercial_reuse_permission",
+        "attribution_required",
+        "jurisdictions_reviewed",
+        "evidence_urls",
+        "conclusion_code",
+        "review_status",
+        "review_confidence",
+        "reviewer",
+        "review_date",
+        "next_review_date",
+        "notes"
+      ],
+      "properties": {
+        "review_id": {
+          "type": "string",
+          "pattern": "^rr-[a-z0-9-]+-[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+          "description": "rr-<object-id>-<yyyy-mm-dd>. A re-review is a new id; the old row is superseded, never edited in place."
+        },
+        "work_id": { "type": "string", "pattern": "^ARCANA-[0-9]{3}$", "description": "The work this object transmits. Must exist in catalog/core-20/core-20.json." },
+        "object_id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Stable identifier for this manifestation. Unique in the register." },
+        "work_title": { "type": "string", "minLength": 1 },
+        "institution": { "type": "string", "minLength": 1 },
+        "shelfmark": { "type": "string", "minLength": 1, "description": "As used by the institution. Must be traceable to the object_url." },
+        "object_url": { "type": "string", "format": "uri", "description": "The page that identifies THIS object. A catalogue home page is not an object URL." },
+        "rights_statement_uri": {
+          "type": ["string", "null"],
+          "pattern": "^https://rightsstatements\\.org/vocab/[A-Za-z-]+/1\\.0/$",
+          "description": "RightsStatements.org concept URI, from the official vocabulary, e.g. https://rightsstatements.org/vocab/InC/1.0/. Computed URIs are prohibited. Null when no statement is published."
+        },
+        "license_uri": {
+          "type": ["string", "null"],
+          "pattern": "^(https://creativecommons\\.org/(licenses|publicdomain)/[A-Za-z0-9.+/-]+/?|null)$",
+          "description": "Official Creative Commons or Public Domain Mark URI. A Public Domain Mark asserts status and is NOT a CC0 waiver by the holder (RIGHTS_DECISION_MATRIX.md R4)."
+        },
+        "institution_terms_url": { "type": ["string", "null"], "format": "uri", "description": "The terms of use or reproduction policy page that was actually read. Null with an explanatory note where the page could not be retrieved." },
+        "underlying_work_status": { "$ref": "#/$defs/workStatus" },
+        "digital_object_reuse_status": {
+          "$ref": "#/$defs/permission",
+          "description": "Whether the institution's terms permit reuse of the digital file. Distinct from any status statement about the work."
+        },
+        "online_access_status": { "$ref": "#/$defs/permission" },
+        "download_permission": { "$ref": "#/$defs/permission" },
+        "local_processing_permission": { "$ref": "#/$defs/permission" },
+        "ocr_htr_permission": { "$ref": "#/$defs/permission" },
+        "ai_inference_permission": {
+          "$ref": "#/$defs/permission",
+          "description": "Running a model over the file, with nothing retained in the model. Distinct from ai_training_permission (R5)."
+        },
+        "ai_training_permission": {
+          "$ref": "#/$defs/permission",
+          "description": "Using the file as training or fine-tuning data. Never inferred from permission to run inference."
+        },
+        "transcription_publication_permission": { "$ref": "#/$defs/permission" },
+        "translation_publication_permission": { "$ref": "#/$defs/permission" },
+        "image_redistribution_permission": { "$ref": "#/$defs/permission" },
+        "bulk_access_permission": { "$ref": "#/$defs/permission" },
+        "commercial_reuse_permission": {
+          "$ref": "#/$defs/permission",
+          "description": "Where this is not_allowed, ARCANA's own CC BY 4.0 output cannot be published from the object without exceeding the source terms (RIGHTS_DECISION_MATRIX.md section 7)."
+        },
+        "attribution_required": { "type": "boolean" },
+        "attribution_text": { "type": ["string", "null"], "description": "The exact credit line, verbatim, where one is required or published." },
+        "jurisdictions_reviewed": {
+          "type": "array",
+          "items": { "type": "string", "enum": ["FR", "EU", "US", "CN"] },
+          "uniqueItems": true,
+          "description": "Jurisdictions considered under the framework checklist (RIGHTS_JURISDICTION_NOTES.md). Considered is not the same as determined; a determination in each is not claimed."
+        },
+        "evidence_urls": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string" },
+          "description": "Dated evidence: URL plus what was seen plus the date. A row with no evidence must be review_status 'pending' regardless of the reviewer's belief."
+        },
+        "conclusion_code": {
+          "type": "string",
+          "enum": [
+            "METADATA_AND_LINK_ONLY",
+            "PROCESSING_ALLOWED_NO_REDISTRIBUTION",
+            "TEXT_PUBLICATION_ALLOWED",
+            "IMAGE_REDISTRIBUTION_ALLOWED",
+            "HOLD_FOR_PERMISSION",
+            "NOT_SUITABLE"
+          ]
+        },
+        "review_status": { "type": "string", "enum": ["pending", "in_review", "complete", "superseded"] },
+        "review_confidence": { "type": "string", "enum": ["high", "medium", "low"] },
+        "reviewer": { "type": "string", "minLength": 1 },
+        "review_date": { "type": "string", "format": "date" },
+        "next_review_date": { "type": ["string", "null"], "format": "date" },
+        "notes": { "type": "string", "minLength": 1, "description": "Why the row says what it says, including what could not be read and what would change the conclusion." }
+      }
+    }
+  }
+}
