@@ -1,0 +1,430 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/LuciusGE/ARCANA/catalog/schema/manuscript.schema.json",
+  "title": "ARCANA Manuscript Record",
+  "description": "Schema for manuscripts/<id>/metadata.json. Describes one physical object (manuscript, printed book, roll, fragment) as held by one institution. A text transmitted in several manuscripts is represented by several records, never by one merged record. Fields distinguish established fact from reported-and-unverified description; see DATA_POLICY.md section 4.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "language",
+    "script",
+    "document_type",
+    "institution",
+    "shelfmark",
+    "source_url",
+    "rights_status",
+    "digital_object_rights",
+    "rights_evidence",
+    "transcription_status",
+    "translation_status",
+    "categories",
+    "contributors",
+    "ai_assistance",
+    "verification",
+    "last_verified"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)+$",
+      "minLength": 4,
+      "maxLength": 80,
+      "description": "Immutable identifier, equal to the folder name. Format: <work-or-title-slug>-<institution-slug><shelfmark-slug>. See DATA_POLICY.md section 2.1. Never rebase an id after publication."
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Title as it should appear in the catalogue. Where the manuscript itself carries a title, use its spelling; where the title is a modern cataloguer's, say so in notes."
+    },
+    "alternative_titles": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true,
+      "description": "Other forms of the title: conventional Latin title, modern vernacular forms, catalogue spellings, former shelfmarks or titles."
+    },
+    "original_title": {
+      "type": ["string", "null"],
+      "description": "The title in the language of the manuscript, exactly as it appears or as the cataloguer gives it. Null when there is no title in the object."
+    },
+    "author": {
+      "type": ["string", "null"],
+      "description": "Established authorship only, where the object or reliable scholarship supports it. Null in the great majority of records. Do not put legendary attributions here."
+    },
+    "attributed_author": {
+      "type": ["string", "null"],
+      "description": "Traditional or catalogue attribution that is not established authorship, e.g. 'Solomon'. Recorded as a claim about the attribution, not as a fact about the author. Must be accompanied by a note explaining the basis and its historicity."
+    },
+    "scribe": {
+      "type": ["string", "null"],
+      "description": "Named scribe, if the manuscript names one or scholarship has identified one. Null otherwise; a hand description belongs in physical_description.hands."
+    },
+    "date": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["display", "certainty"],
+      "description": "Dating of the object. Uncertain and approximate dating is normal in this corpus and is recorded as such rather than forced into a single year.",
+      "properties": {
+        "display": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Human-readable dating as recorded by the source, e.g. '15th century', 'c. 1470-1480', 's. XV'."
+        },
+        "earliest_year": {
+          "type": ["integer", "null"],
+          "minimum": -3000,
+          "maximum": 2100,
+          "description": "Earliest year ARCANA is prepared to defend. Negative for BCE."
+        },
+        "latest_year": {
+          "type": ["integer", "null"],
+          "minimum": -3000,
+          "maximum": 2100,
+          "description": "Latest year ARCANA is prepared to defend. Must be >= earliest_year."
+        },
+        "certainty": {
+          "type": "string",
+          "enum": ["certain", "approximate", "conjectural", "undetermined"],
+          "description": "'certain' requires external evidence (a dated colophon, a documented commission). A catalogue's '15th century' is 'approximate'."
+        },
+        "basis": {
+          "type": "string",
+          "description": "Where the dating comes from: catalogue record, colophon, watermark, binding, palaeographic assessment, cited scholarship. A date with no basis is a guess with a number attached."
+        }
+      }
+    },
+    "date_range": {
+      "type": "array",
+      "items": { "type": "integer", "minimum": -3000, "maximum": 2100 },
+      "minItems": 2,
+      "maxItems": 2,
+      "description": "Optional [earliest, latest] pair for tooling and filtering. If present it must equal [date.earliest_year, date.latest_year]; CI rejects a record whose two datings disagree."
+    },
+    "language": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[a-z]{2,4}$" },
+      "description": "ISO 639 codes from catalog/languages.json. A multilingual object lists every language present. Use 'und' rather than guessing."
+    },
+    "script": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[A-Z][a-z]{3}$" },
+      "description": "ISO 15924 script codes from catalog/languages.json. Script does not determine language."
+    },
+    "document_type": {
+      "type": "string",
+      "enum": ["manuscript", "printed-book", "roll", "fragment", "palimpsest", "document", "other"],
+      "description": "Physical category of the object. A printed book is not a manuscript, even when it transmits a manuscript text."
+    },
+    "genre": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "description": "Free descriptive genre terms in English (e.g. 'ritual manual', 'recipe collection', 'treatise', 'miscellany'). Kept free-text on purpose: the corpus resists a closed genre list, and a bad controlled vocabulary is worse than a controlled one that does not exist yet."
+    },
+    "subjects": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "description": "Descriptive subject keywords in English, beyond the category scheme. Prefer terms used in the scholarship over terms invented for the record."
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[a-z]+(-[a-z]+)*$" },
+      "description": "Category ids from catalog/categories.json. Multiple membership is expected and correct. The first entry is the primary category for display only."
+    },
+    "institution": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Holding institution, as the institution names itself in the language of the record or in English, used consistently across records."
+    },
+    "collection": {
+      "type": ["string", "null"],
+      "description": "Collection or fonds within the institution, e.g. 'Français' for BnF's French vernacular collection."
+    },
+    "shelfmark": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Shelfmark as used by the institution. Must match the institution's own form closely enough to be findable in its catalogue."
+    },
+    "ark": {
+      "type": ["string", "null"],
+      "pattern": "^ark:/[0-9]{5}/[a-zA-Z0-9]+$",
+      "description": "Archival Resource Key, if the institution assigns one. Recorded without the resolver prefix; the full URL belongs in source_url."
+    },
+    "iiif_manifest": {
+      "type": ["string", "null"],
+      "format": "uri",
+      "description": "URL of the IIIF Presentation manifest, if one is published. ARCANA links to manifests and does not mirror image services."
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "Official access URL at the holding institution. Required: a record that cannot be traced to an institution is not a record."
+    },
+    "physical_description": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Physical description. Fields are free strings because cataloguing practice varies between institutions; preserve the institution's wording rather than normalising it into a false precision.",
+      "properties": {
+        "extent": { "type": ["string", "null"], "description": "Extent as described by the institution, e.g. '142 p.', '71 fols'." },
+        "dimensions_mm": { "type": ["string", "null"], "description": "Height x width in millimetres, as recorded." },
+        "material": { "type": ["string", "null"], "description": "Support, e.g. parchment, paper, mixed." },
+        "binding": { "type": ["string", "null"], "description": "Binding description and date, if known." },
+        "foliation": { "type": ["string", "null"], "description": "How the leaves are numbered, and by whom (original, early modern, modern pencil)." },
+        "numbering": { "type": ["string", "null"], "description": "Whether the institution counts folios or pages. Citations depend on this; state it explicitly." },
+        "hands": { "type": ["string", "null"], "description": "Script(s) and number of hands, with the basis for the assessment." },
+        "decoration": { "type": ["string", "null"], "description": "Miniatures, initials, diagrams, sigilla; note whether they are integral to the text or added." },
+        "condition": { "type": ["string", "null"], "description": "Damage, loss, staining, repairs, and their effect on legibility." },
+        "notes": { "type": ["string", "null"], "description": "Anything else about the object that a reader needs and no other field holds." }
+      }
+    },
+    "folio_count": {
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "description": "Number of leaves. Do not reconcile silently with page_count: they legitimately differ, and a discrepancy is information."
+    },
+    "page_count": {
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "description": "Number of sides or pages as numbered or imaged by the institution."
+    },
+    "rights_status": {
+      "type": "string",
+      "enum": [
+        "public-domain",
+        "cc0",
+        "cc-by",
+        "cc-by-sa",
+        "cc-by-nc",
+        "cc-by-nd",
+        "in-copyright",
+        "rights-unknown",
+        "institution-terms"
+      ],
+      "description": "Overall rights status of the primary material, using the vocabulary in RIGHTS_POLICY.md section 3. 'rights-unknown' is a blocking state, not a placeholder: it permits metadata-only publication and nothing else."
+    },
+    "digital_object_rights": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "reuse"],
+      "description": "Rights in the digital surrogate (layer 2 of RIGHTS_POLICY section 2), which are independent of the rights in the historical work.",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "public-domain",
+            "cc0",
+            "cc-by",
+            "cc-by-sa",
+            "cc-by-nc",
+            "cc-by-nd",
+            "in-copyright",
+            "rights-unknown",
+            "institution-terms"
+          ]
+        },
+        "reuse": {
+          "type": "string",
+          "enum": ["yes", "no", "partial", "unknown"],
+          "description": "Whether ARCANA may redistribute the digital files themselves. 'unknown' blocks redistribution exactly as 'no' does."
+        },
+        "statement": {
+          "type": ["string", "null"],
+          "description": "The institution's own rights statement, quoted or closely paraphrased, in its own terms."
+        },
+        "terms_url": {
+          "type": ["string", "null"],
+          "format": "uri",
+          "description": "URL of the terms of use or reproduction policy that was consulted."
+        },
+        "consulted_on": {
+          "type": ["string", "null"],
+          "format": "date",
+          "description": "Date the terms were read. Terms pages change; the date is part of the evidence."
+        },
+        "notes": { "type": ["string", "null"] }
+      }
+    },
+    "rights_evidence": {
+      "type": "array",
+      "description": "Evidence supporting the rights determination. A determination without evidence is an assertion.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["type", "accessed"],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": ["institution-terms", "catalogue-record", "legal-analysis", "correspondence", "licence", "other"],
+            "description": "'correspondence' evidence is referenced by date and identifier only; the correspondence itself is archived privately and never committed."
+          },
+          "url": { "type": ["string", "null"], "format": "uri" },
+          "accessed": { "type": "string", "format": "date" },
+          "note": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "transcription_status": {
+      "type": "string",
+      "enum": ["not-started", "sampled", "in-progress", "draft-complete", "review-pending", "verified"],
+      "description": "State of transcription. 'verified' requires a named reviewer who compared every line to the facsimile; see AI_POLICY.md section 2.3. Do not advance this field to match an intention."
+    },
+    "translation_status": {
+      "type": "string",
+      "enum": ["not-started", "sampled", "in-progress", "draft-complete", "review-pending", "verified"],
+      "description": "State of translation, for any target language. Per-language detail belongs in translations/<lang>/README.md."
+    },
+    "transcription_languages": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[a-z]{2,4}$" },
+      "description": "Languages actually transcribed so far. Empty when transcription_status is 'not-started'."
+    },
+    "translation_languages": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[a-z]{2,4}$" },
+      "description": "Target languages actually translated so far. Empty when translation_status is 'not-started'."
+    },
+    "contributors": {
+      "type": "array",
+      "description": "People and roles credited on this record. Pseudonymous credit is acceptable and must be respected.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["role", "name", "date"],
+        "properties": {
+          "role": {
+            "type": "string",
+            "enum": [
+              "metadata-entry",
+              "rights-review",
+              "transcription",
+              "translation",
+              "collation",
+              "annotation",
+              "research",
+              "review",
+              "software",
+              "other"
+            ]
+          },
+          "name": { "type": "string", "minLength": 1, "description": "Name or GitHub handle as the contributor chooses to be credited." },
+          "date": { "type": "string", "format": "date" },
+          "orcid": { "type": ["string", "null"], "pattern": "^[0-9]{4}-[0-9]{4}-[0-9]{4}-[0-9X]{4}$" },
+          "note": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "ai_assistance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["used"],
+      "description": "Machine assistance applied to this record. See AI_POLICY.md section 2. An empty or absent record is treated as an incomplete disclosure, not as evidence that no AI was used.",
+      "properties": {
+        "used": { "type": "boolean" },
+        "stages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["stage", "model", "version", "date", "purpose", "human_review"],
+            "properties": {
+              "stage": {
+                "type": "string",
+                "enum": ["ocr", "htr", "image-preprocessing", "segmentation", "translation-draft", "term-extraction", "classification-suggestion", "collation-assist", "metadata-normalisation", "documentation-drafting", "other"]
+              },
+              "model": { "type": "string", "minLength": 1, "description": "Model or platform name, e.g. 'Transkribus', 'kraken', or a specific model identifier." },
+              "version": { "type": "string", "minLength": 1, "description": "Version, release or model id as reported by the platform. Never leave this as 'latest'." },
+              "date": { "type": "string", "format": "date" },
+              "purpose": { "type": "string", "minLength": 1 },
+              "output_location": { "type": ["string", "null"], "description": "Repository path of the output, if any." },
+              "human_review": {
+                "type": "string",
+                "enum": ["none", "spot-checked", "fully-collated"],
+                "description": "Level of human verification achieved, per AI_POLICY.md section 2.3."
+              },
+              "reviewer": { "type": ["string", "null"] },
+              "notes": { "type": ["string", "null"] }
+            }
+          }
+        }
+      }
+    },
+    "bibliography": {
+      "type": "array",
+      "description": "Sources about this object. An entry is a pointer to a real document; a citation that cannot be produced is removed, not softened.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["citation", "status"],
+        "properties": {
+          "citation": { "type": "string", "minLength": 1 },
+          "url": { "type": ["string", "null"], "format": "uri" },
+          "status": {
+            "type": "string",
+            "enum": ["verified", "unverified", "cited-from-secondary", "to-obtain"],
+            "description": "'unverified' means the item has not been inspected. Such entries may appear in bibliography.md but must not be relied on as established."
+          },
+          "note": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["level", "verified_by", "verified_on", "method", "pending"],
+      "description": "How far this record's data has been checked, and by what method. See DATA_POLICY.md section 4.",
+      "properties": {
+        "level": {
+          "type": "string",
+          "enum": ["reported", "partially-verified", "verified"],
+          "description": "'reported' means the data comes from a catalogue, publication or contributor notes and has not been independently checked against the object or its surrogate."
+        },
+        "verified_by": { "type": "string", "minLength": 1, "description": "Name or handle, or 'unassigned'." },
+        "verified_on": { "type": "string", "format": "date" },
+        "method": { "type": "string", "minLength": 1, "description": "A check a third party could repeat: a manifest URL read on a date, a page image compared, a printed catalogue page consulted." },
+        "pending": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Fields the record knows are unverified. Must be non-empty when level is 'reported'; CI enforces this."
+        }
+      }
+    },
+    "related_manuscripts": {
+      "type": "array",
+      "description": "Relations to other records. Use this rather than merging witnesses into one record.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "relation"],
+        "properties": {
+          "id": { "type": "string" },
+          "relation": {
+            "type": "string",
+            "enum": ["same-work-different-witness", "exemplar-of", "copy-of", "translation-of", "bound-with", "formerly-part-of", "related"]
+          },
+          "note": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "record_status": {
+      "type": "string",
+      "enum": ["active", "withdrawn", "superseded"],
+      "default": "active",
+      "description": "Withdrawn and superseded records are retained, never deleted; see DATA_POLICY.md section 10."
+    },
+    "notes": {
+      "type": ["string", "null"],
+      "description": "Free-text notes on the record itself: what is uncertain, what is disputed in the scholarship, what a reader should know before trusting a field."
+    },
+    "last_verified": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of the most recent check of this record. Must not precede the dates of the evidence it describes."
+    }
+  }
+}

@@ -1,0 +1,113 @@
+name: New manuscript
+description: Propose a manuscript for the ARCANA catalogue.
+title: "[New manuscript] <institution> <shelfmark>"
+labels: ["new-manuscript"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for proposing a manuscript.
+
+        **Do not attach scans, page images or PDFs to this issue.** ARCANA publishes no
+        facsimile until the holding institution's terms of use have been read and recorded
+        (see `RIGHTS_POLICY.md`). A proposal is about identifying an object, not about
+        uploading it.
+
+        Three things make a proposal actionable: a verifiable shelfmark, an institution,
+        and a persistent identifier or catalogue URL.
+
+  - type: input
+    id: institution
+    attributes:
+      label: Holding institution
+      description: The institution's own name, as it names itself.
+      placeholder: "Bibliothèque nationale de France"
+    validations:
+      required: true
+
+  - type: input
+    id: shelfmark
+    attributes:
+      label: Shelfmark
+      description: As used by the institution, including collection name where applicable.
+      placeholder: "Français 14783"
+    validations:
+      required: true
+
+  - type: input
+    id: identifier
+    attributes:
+      label: Persistent identifier or catalogue URL
+      description: |
+        ARK, DOI, handle, IIIF manifest or catalogue permalink. A search-result URL is not
+        a persistent identifier and will be asked for again during review.
+      placeholder: "ark:/12148/btv1b9061405q"
+    validations:
+      required: true
+
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      description: As it appears on the object, or as the institution's catalogue gives it.
+      placeholder: "Clavicule de Salamon"
+    validations:
+      required: true
+
+  - type: input
+    id: date
+    attributes:
+      label: Date, as reported
+      description: The institution's dating, not your own estimate. "15th century" is a fine answer.
+      placeholder: "15th century"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: availability
+    attributes:
+      label: What do you actually have access to?
+      description: This determines what ARCANA can do next. All four answers are useful.
+      options:
+        - The physical object (I have seen it)
+        - A digital surrogate from the institution (viewable/downloadable)
+        - Only a catalogue description
+        - A secondary publication that describes it
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and sources
+      description: |
+        Where does each claim come from — the catalogue record, a printed catalogue, an
+        article? Cite what you used. "I know it is 15th century" without a source will be
+        recorded as *reported*, not as fact.
+    validations:
+      required: true
+
+  - type: textarea
+    id: rights-known
+    attributes:
+      label: What do you know about the institution's terms of use?
+      description: |
+        A terms page URL is the single most useful thing you can contribute here. "Not
+        checked" is a legitimate answer and simply means the record stays metadata-only
+        until someone checks.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: I have not attached scans or page images to this issue.
+          required: true
+        - label: I understand that the text is traditionally attributed to an author who is not the
+            manuscript's author, where such an attribution exists, and that ARCANA records such
+            attributions as attributed authorship only.
+          required: true
+        - label: I have searched catalog/catalog.json and this manuscript is not already recorded.
+          required: true

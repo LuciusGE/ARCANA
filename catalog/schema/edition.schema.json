@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/LuciusGE/ARCANA/catalog/schema/edition.schema.json",
+  "title": "ARCANA Edition / Witness Record",
+  "description": "Schema for describing a printed edition, modern critical edition, modern translation, facsimile edition, or a related manuscript witness of a text. Editions and witnesses are separate objects from manuscripts: a manuscript is a physical book, an edition is a publication, a witness is another manuscript transmitting the same work. Keeping them apart is what prevents the project from blending recensions into a single unmarked 'original'.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "edition_type",
+    "title",
+    "language",
+    "relation",
+    "rights_status",
+    "verification",
+    "last_verified"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)+$",
+      "description": "Immutable identifier for this edition or witness. Prefix by type where useful, e.g. 'mathers-1889-key-of-solomon'."
+    },
+    "edition_type": {
+      "type": "string",
+      "enum": [
+        "printed-edition",
+        "modern-critical-edition",
+        "modern-translation",
+        "facsimile-edition",
+        "manuscript-witness",
+        "catalogue-description"
+      ],
+      "description": "What kind of thing this is. 'manuscript-witness' points to another manuscript record in the repository rather than describing a publication."
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Title as it appears on the item, not normalised. For a manuscript witness, the title used by the catalogue."
+    },
+    "alternative_titles": {
+      "type": "array",
+      "items": { "type": "string" },
+      "uniqueItems": true
+    },
+    "related_manuscript_id": {
+      "type": ["string", "null"],
+      "description": "The manuscript record this edition or witness is related to. Null only for editions whose relation to a specific manuscript is not established."
+    },
+    "relation": {
+      "type": "string",
+      "enum": [
+        "edition-of",
+        "translation-of",
+        "derived-from",
+        "commentary-on",
+        "same-work-different-witness",
+        "excerpt-of",
+        "unrelated-reference"
+      ],
+      "description": "How this item relates to the text. 'derived-from' covers the large class of later compilations that rework an earlier text without being an edition or translation of it."
+    },
+    "author": { "type": ["string", "null"], "description": "Established author of the edition's content, where relevant. Editors and translators have their own fields." },
+    "attributed_author": { "type": ["string", "null"], "description": "Traditional attribution carried by the edition's title page or cataloguing, recorded as attributed and not as established authorship." },
+    "editor": { "type": ["string", "null"] },
+    "translator": { "type": ["string", "null"] },
+    "date": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["display"],
+      "properties": {
+        "display": { "type": "string", "minLength": 1, "description": "Date as printed or catalogued, e.g. '1889', 'c. 1500'." },
+        "year": { "type": ["integer", "null"], "minimum": 1400, "maximum": 2100 },
+        "certainty": { "type": "string", "enum": ["certain", "approximate", "conjectural", "undetermined"], "default": "undetermined" }
+      }
+    },
+    "place": { "type": ["string", "null"], "description": "Place of publication or production, as printed." },
+    "publisher": { "type": ["string", "null"] },
+    "printer": { "type": ["string", "null"] },
+    "series": { "type": ["string", "null"] },
+    "language": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "pattern": "^[a-z]{2,4}$" },
+      "description": "ISO 639 codes from catalog/languages.json."
+    },
+    "source_language": {
+      "type": ["string", "null"],
+      "description": "For a translation, the language translated from. Recorded separately so that 'the edition is in English' and 'the text was in Latin' never get confused."
+    },
+    "holding_institution": { "type": ["string", "null"], "description": "For a copy of a printed edition or a witness: where this particular copy is." },
+    "shelfmark": { "type": ["string", "null"] },
+    "source_url": { "type": ["string", "null"], "format": "uri", "description": "Catalogue, library or publisher URL for this item." },
+    "iiif_manifest": { "type": ["string", "null"], "format": "uri" },
+    "rights_status": {
+      "type": "string",
+      "enum": [
+        "public-domain",
+        "cc0",
+        "cc-by",
+        "cc-by-sa",
+        "cc-by-nc",
+        "cc-by-nd",
+        "in-copyright",
+        "rights-unknown",
+        "institution-terms"
+      ],
+      "description": "Rights in this edition as an object. A modern critical edition of a public-domain text is 'in-copyright'; that is the normal and correct value, not a problem to be resolved away."
+    },
+    "rights_note": {
+      "type": ["string", "null"],
+      "description": "Why that status was assigned, and what may and may not be reproduced from this item. Reference rights.md where the determination is recorded."
+    },
+    "used_as_copy_text": {
+      "type": "boolean",
+      "default": false,
+      "description": "True if ARCANA used this edition's text as the basis of a transcription. Setting this true creates an obligation to declare the debt in the transcription header and in collation/README.md; see RIGHTS_POLICY.md rule 3."
+    },
+    "notes": { "type": ["string", "null"] },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["level", "verified_by", "verified_on", "method"],
+      "properties": {
+        "level": { "type": "string", "enum": ["reported", "partially-verified", "verified"] },
+        "verified_by": { "type": "string", "minLength": 1 },
+        "verified_on": { "type": "string", "format": "date" },
+        "method": { "type": "string", "minLength": 1 }
+      }
+    },
+    "last_verified": { "type": "string", "format": "date" }
+  }
+}

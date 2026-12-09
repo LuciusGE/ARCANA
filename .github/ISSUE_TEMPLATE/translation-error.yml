@@ -1,0 +1,109 @@
+name: Translation error
+description: Report an error in a translation published by ARCANA.
+title: "[Translation] <manuscript-id> <target language> <location>"
+labels: ["translation", "correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A translation error can be a wrong word, a wrong register, a resolved ambiguity that
+        should have stayed ambiguous, or an imported modern term.
+
+        Please distinguish **accuracy** ("this does not mean that") from **preference**
+        ("I would have translated it differently"). Both are welcome; the first can be
+        corrected, the second is discussed.
+
+  - type: input
+    id: manuscript-id
+    attributes:
+      label: Manuscript id
+      placeholder: "clavicula-salomonis-bnf14783"
+    validations:
+      required: true
+
+  - type: input
+    id: target-language
+    attributes:
+      label: Target language of the translation
+      placeholder: "zh / en"
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: Page or folio, and line
+      placeholder: "p. 37, line 12"
+    validations:
+      required: true
+
+  - type: input
+    id: file
+    attributes:
+      label: File
+      placeholder: "translations/en/clavicula-en-pp001-012.md"
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: Current translation
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: source
+    attributes:
+      label: Source text (diplomatic reading)
+      description: |
+        The reading in the diplomatic transcription that the translation renders. Without
+        this, a translation error cannot be distinguished from a transcription error.
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed translation
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: basis
+    attributes:
+      label: Reasoning and sources
+      description: |
+        Grammar, period usage, a dictionary entry, a parallel passage, a glossary entry.
+        If the disagreement is about terminology, say which glossary entry is at issue and
+        in `research/terminology/`.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: error-type
+    attributes:
+      label: Type of problem
+      options:
+        - Meaning is wrong
+        - Technical term rendered inconsistently with the glossary
+        - Modern or anachronistic vocabulary imported
+        - Uncertainty in the source was smoothed away
+        - Register or period flavour is wrong
+        - Punctuation or structure misrepresents the source
+        - Preference, not error
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: I have read the file header and know which source text and verification level this translation rests on.
+          required: true
+        - label: I can read both the source language and the target language well enough to make this judgement.
+          required: true

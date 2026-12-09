@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/LuciusGE/ARCANA/catalog/schema/rights.schema.json",
+  "title": "ARCANA Rights Review Record",
+  "description": "Schema for a structured rights-review record. In v0.1.0 the authoritative human record is manuscripts/<id>/rights.md, and tools/metadata/validate_catalog.py checks that file's structure. This schema defines the machine-readable form that rights.md must map onto, so that the two can never drift into disagreement when a JSON record is added. It encodes RIGHTS_POLICY.md sections 2, 3 and 6.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "review_id",
+    "manuscript_id",
+    "reviewer",
+    "review_date",
+    "review_status",
+    "layers",
+    "permitted_publications",
+    "open_questions",
+    "attribution_string"
+  ],
+  "properties": {
+    "review_id": {
+      "type": "string",
+      "pattern": "^rr-[a-z0-9-]+-[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "description": "Format: rr-<manuscript-id>-<yyyy-mm-dd>. Unique per review; a re-review is a new id, not an edit of the old one."
+    },
+    "manuscript_id": {
+      "type": "string",
+      "description": "Must equal the id of the manuscript record this review covers."
+    },
+    "reviewer": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Name or handle of the Rights Reviewer. Where the maintainer performs the role because it is vacant, this must say so."
+    },
+    "review_date": { "type": "string", "format": "date" },
+    "review_status": {
+      "type": "string",
+      "enum": ["draft", "complete", "superseded"],
+      "description": "A 'draft' review cannot authorise publication of anything beyond metadata. Only 'complete' reviews clear layers for redistribution."
+    },
+    "supersedes": { "type": ["string", "null"], "description": "review_id of the review this one replaces." },
+    "next_review_due": {
+      "type": ["string", "null"],
+      "format": "date",
+      "description": "Terms and institutional policies change. Null is permitted only with a note explaining why no review date is needed."
+    },
+    "layers": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "original_work",
+        "digital_surrogate",
+        "modern_edition",
+        "modern_translation",
+        "database",
+        "images",
+        "ai_output"
+      ],
+      "description": "All seven layers of RIGHTS_POLICY.md section 2. None may be omitted: an omitted layer is indistinguishable from an unexamined one.",
+      "properties": {
+        "original_work": { "$ref": "#/$defs/layer" },
+        "digital_surrogate": { "$ref": "#/$defs/layer" },
+        "modern_edition": { "$ref": "#/$defs/layer" },
+        "modern_translation": { "$ref": "#/$defs/layer" },
+        "database": { "$ref": "#/$defs/layer" },
+        "images": { "$ref": "#/$defs/layer" },
+        "ai_output": { "$ref": "#/$defs/layer" }
+      }
+    },
+    "permitted_publications": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["metadata", "transcription", "translation", "facsimile_images"],
+      "description": "What ARCANA may publish for this manuscript. 'unknown' blocks publication exactly as 'no' does; the distinction exists so that a reader can tell an unresolved question from an institutional refusal.",
+      "properties": {
+        "metadata": { "type": "string", "enum": ["yes", "no", "unknown"], "description": "Metadata-only publication is permitted in almost every case, including where all other layers are blocked." },
+        "transcription": { "type": "string", "enum": ["yes", "no", "unknown"] },
+        "translation": { "type": "string", "enum": ["yes", "no", "unknown"] },
+        "facsimile_images": { "type": "string", "enum": ["yes", "no", "unknown"] }
+      }
+    },
+    "open_questions": {
+      "type": "array",
+      "description": "Questions put to the institution, or awaiting legal assessment. Recorded rather than resolved by assumption.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["question", "status"],
+        "properties": {
+          "question": { "type": "string", "minLength": 1 },
+          "status": { "type": "string", "enum": ["open", "answered", "withdrawn", "unanswerable"] },
+          "asked_on": { "type": ["string", "null"], "format": "date" },
+          "response": { "type": ["string", "null"], "description": "Summary of the answer. The underlying correspondence is archived privately and never committed." },
+          "response_on": { "type": ["string", "null"], "format": "date" }
+        }
+      }
+    },
+    "attribution_string": {
+      "type": "string",
+      "description": "The exact credit line the institution requires, recorded verbatim so that it is never paraphrased into something the institution did not ask for. Empty string only where no attribution is required, with a note saying so."
+    },
+    "reviewer_note": { "type": ["string", "null"] },
+    "changelog": {
+      "type": "array",
+      "description": "Every change to the determination, with date and author. Rights history is never deleted, only appended to.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["date", "change", "by"],
+        "properties": {
+          "date": { "type": "string", "format": "date" },
+          "change": { "type": "string", "minLength": 1 },
+          "by": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "layer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "evidence"],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "public-domain",
+            "cc0",
+            "cc-by",
+            "cc-by-sa",
+            "cc-by-nc",
+            "cc-by-nd",
+            "in-copyright",
+            "rights-unknown",
+            "institution-terms",
+            "not-assessed",
+            "not-applicable"
+          ],
+          "description": "'not-assessed' is honest but not neutral: it blocks publication of that layer. 'not-applicable' means the layer has no bearing on this object and must be justified in notes."
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["type", "accessed"],
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": ["institution-terms", "catalogue-record", "legal-analysis", "correspondence", "licence", "other"]
+              },
+              "url": { "type": ["string", "null"], "format": "uri" },
+              "accessed": { "type": "string", "format": "date" },
+              "note": { "type": ["string", "null"] }
+            }
+          }
+        },
+        "consulted_on": { "type": ["string", "null"], "format": "date" },
+        "notes": { "type": ["string", "null"] }
+      }
+    }
+  }
+}

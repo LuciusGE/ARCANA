@@ -1,0 +1,93 @@
+name: Rights review
+description: Raise a rights question, report a rights problem, or request removal of material.
+title: "[Rights] <manuscript-id or file> <brief description>"
+labels: ["rights"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **If this is a takedown request or involves personal data, do not use this form.**
+        Use the private channel described in `SECURITY.md` §2 and `RIGHTS_POLICY.md` §10.
+
+        ARCANA restricts first and discusses afterwards. A credible request about disputed
+        material will result in that material being removed or reduced to a metadata-only
+        record within seven days, before the merits are argued.
+
+        This form is public. Do not paste private correspondence, personal contact details,
+        or anything you would not want indexed.
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of rights issue is this?
+      options:
+        - A manuscript record publishes material it should not
+        - A rights status in a record looks wrong
+        - I have information about an institution's terms of use
+        - A licence or attribution is missing or incorrect
+        - A takedown or restriction request (I understand this form is public)
+        - Something else
+    validations:
+      required: true
+
+  - type: input
+    id: target
+    attributes:
+      label: Record id or file path
+      placeholder: "clavicula-salomonis-bnf14783 / manuscripts/.../images/"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: layer
+    attributes:
+      label: Which rights layer is involved?
+      description: See RIGHTS_POLICY.md §2 for what each layer means.
+      options:
+        - Original historical work
+        - Digital surrogate (scan or photograph)
+        - Modern edition, collation or commentary
+        - Modern translation
+        - Database or catalogue rights
+        - Images within the manuscript
+        - AI-assisted output
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: issue
+    attributes:
+      label: What is the problem?
+      description: Be specific — which file, which use, which right.
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: |
+        A terms-of-use URL with the date you read it is the most useful evidence there is.
+        A quotation from the institution's policy is second. "I believe this is copyrighted"
+        without a source will be recorded as an open question, not as a determination.
+    validations:
+      required: false
+
+  - type: textarea
+    id: requested-action
+    attributes:
+      label: What action are you asking for?
+      description: Remove the file, change a status, add an attribution, add a restriction, correct a credit line.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: I have read RIGHTS_POLICY.md and understand that ARCANA does not give legal advice and does not resolve jurisdictional conflicts on its own.
+          required: true
+        - label: This issue contains no private correspondence, personal data, or confidential terms.
+          required: true

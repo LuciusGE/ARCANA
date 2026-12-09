@@ -1,0 +1,282 @@
+{
+  "$schema_version": "1.0.0",
+  "generated": "2026-12-09",
+  "description": "Controlled vocabulary of top-level categories for ARCANA manuscript records. Categories are descriptive, not exclusive: a manuscript may belong to several. They describe what a text is about in its own historical terms, not how modern occultism has regrouped it.",
+  "usage": {
+    "field": "categories[] in manuscripts/<id>/metadata.json and catalog/catalog.json",
+    "multi_membership": true,
+    "minimum": 1,
+    "maximum": "unbounded, but a record claiming more than 4 categories should justify the overlap in its notes field",
+    "primary_category": "the first entry in a record's categories array is treated as the primary category for display only; it carries no evaluative weight",
+    "adding_categories": "see GOVERNANCE.md 4.2 — a new category requires a pull request, a rationale, and a CHANGELOG entry"
+  },
+  "classification_principles": [
+    "Classify by the tradition and genre the text belongs to in its own historical context, as far as the text itself and its cataloguing permit.",
+    "Do not merge distinct traditions into a single system. Arabic sīmiyāʾ, Jewish practical Kabbalah, Greek theurgy and Latin ceremonial magic are separate categories and separate histories, even when a later compiler bound them in one volume.",
+    "A composite manuscript may legitimately carry several categories; describe the composite, do not average it.",
+    "Where a text's category is disputed in the scholarship, record the dispute in the record's notes rather than resolving it silently by choosing one category.",
+    "Categories describe content, not quality, orthodoxy or legitimacy. 'Folk magic' is not a term of dismissal and 'occult philosophy' is not a term of praise."
+  ],
+  "categories": [
+    {
+      "id": "solomonic-ceremonial",
+      "name_en": "Solomonic Magic & Ceremonial Magic",
+      "name_zh": "所罗门魔法与仪式魔法",
+      "description_en": "Texts of the Clavicula Salomonis complex and related ritual systems attributed to Solomon, together with the wider late-medieval and early-modern literature of formal ceremonial procedure: consecrations, circles, seals, spirit names, timing rules and operative instructions.",
+      "description_zh": "以《所罗门之钥》(Clavicula Salomonis) 文本群为核心，以及归于所罗门名下的相关仪式体系；并涵盖中世纪晚期至近代早期正式的仪式操作文献——祝圣、法阵、印记、灵名、择时规则与实际操作指令。",
+      "scope": {
+        "includes": [
+          "Clavicula Salomonis recensions and their vernacular translations",
+          "Related Solomonic compilations and derivative handbooks",
+          "Procedural texts governing ritual sequence and preparation",
+          "Collections of seals, sigils and spirit names presented as operative instruments"
+        ],
+        "excludes": [
+          "Purely devotional or liturgical texts (see ancient-religions or other-related)",
+          "Alchemical procedure that uses ritual language but works on matter (see alchemy)",
+          "Modern reconstructed grimoires and nineteenth-century occult syntheses"
+        ]
+      },
+      "related": ["grimoires-ritual", "angelology-demonology", "occult-philosophy"]
+    },
+    {
+      "id": "grimoires-ritual",
+      "name_en": "Grimoires & Ritual Magic",
+      "name_zh": "魔法书与仪式魔法",
+      "description_en": "Handbooks of magical practice more broadly: collections of recipes, charms, conjurations and experiments, in Latin or vernacular, whether or not they invoke Solomon. Includes the practical 'book of secrets' tradition and mixed clerical-vernacular compilations.",
+      "description_zh": "广义的魔法实践手册：药方、咒语、召唤与实验的汇编，以拉丁语或方言写成，无论是否假托所罗门之名。包括实用的“秘册”传统，以及教士语言与方言混杂的汇编本。",
+      "scope": {
+        "includes": [
+          "Books of secrets (secreta) with operative magical content",
+          "Recipe collections combining medicine, magic and natural philosophy",
+          "Conjuration books and experimenta",
+          "Bilingual or macaronic practical handbooks"
+        ],
+        "excludes": [
+          "Learned theoretical treatises on magic (see occult-philosophy)",
+          "Charm-only medical collections with no ritual procedure (see folk-magic-witchcraft)"
+        ]
+      },
+      "related": ["solomonic-ceremonial", "folk-magic-witchcraft", "angelology-demonology"]
+    },
+    {
+      "id": "alchemy",
+      "name_en": "Alchemy",
+      "name_zh": "炼金术",
+      "description_en": "Theoretical and practical alchemy in its historical varieties: metallic transmutation, distillation and laboratory practice, medical and iatrochemical alchemy, and the allegorical and emblematic traditions that interpret the work. Includes the Arabic-Latin transmission and its Greek and Syriac antecedents where directly relevant.",
+      "description_zh": "历史上各种形态的炼金术：金属转化、蒸馏与实验操作、医学与医疗化学炼金术，以及解释操作过程的寓意与图像传统。包括阿拉伯—拉丁转译脉络，以及在直接相关范围内的希腊语与叙利亚语前史。",
+      "scope": {
+        "includes": [
+          "Recipe books and laboratory notebooks",
+          "Allegorical and emblematic alchemical treatises",
+          "Distillation, mineral and dye technology treated alchemically",
+          "Theoretical works on the nature of metals and transmutation"
+        ],
+        "excludes": [
+          "Modern chemistry, except as historiography of alchemy (see research/)",
+          "Purely medical recipe collections without alchemical framing (see other-related)"
+        ]
+      },
+      "related": ["hermeticism", "islamic-esotericism", "occult-philosophy"]
+    },
+    {
+      "id": "hermeticism",
+      "name_en": "Hermeticism",
+      "name_zh": "赫尔墨斯主义",
+      "description_en": "The Corpus Hermeticum and the wider Hermetic tradition: Greek and Latin philosophical Hermetic texts, the Asclepius, the Latin translation and commentary tradition, and the reception of Hermetic ideas in Renaissance and early modern thought.",
+      "description_zh": "《赫尔墨斯文集》及更广泛的赫尔墨斯传统：希腊语与拉丁语哲学性赫尔墨斯文本、《阿斯克勒庇俄斯》、拉丁译本与注释传统，以及赫尔墨斯思想在文艺复兴与近代早期思想中的接受史。",
+      "scope": {
+        "includes": [
+          "Philosophical Hermetic dialogues and their translations",
+          "Commentaries on Hermetic texts",
+          "Astrological, theurgical and cosmological material within the Hermetic corpus",
+          "Renaissance Hermeticism, including its use in philosophy of nature"
+        ],
+        "excludes": [
+          "Alchemical texts merely attributed to Hermes (see alchemy) unless they are part of the philosophical corpus",
+          "Modern esoteric Hermeticism of the nineteenth century and later"
+        ]
+      },
+      "related": ["alchemy", "astrology-divination", "occult-philosophy", "ancient-religions"]
+    },
+    {
+      "id": "jewish-mysticism-kabbalah",
+      "name_en": "Jewish Mysticism & Kabbalah",
+      "name_zh": "犹太神秘主义与卡巴拉",
+      "description_en": "Jewish mystical literature: Hekhalot and Merkavah traditions, the medieval Kabbalah and its major works, practical Kabbalah, and later developments. Christian appropriations of Kabbalah are catalogued here only when the object is itself a Christian text, and are marked as such so that the two are never conflated.",
+      "description_zh": "犹太神秘主义文献：宫殿与战车（Hekhalot 与 Merkavah）传统、中世纪卡巴拉及其主要著作、实践卡巴拉，以及后续发展。基督教对卡巴拉的挪用，仅在该文献本身即为基督教文本时归入此类，并明确标注，绝不与犹太卡巴拉混为一谈。",
+      "scope": {
+        "includes": [
+          "Hekhalot and Merkavah texts",
+          "Medieval Kabbalistic works and their manuscripts",
+          "Practical Kabbalah: amulets, divine names, permutation techniques",
+          "Christian Kabbalistic texts, explicitly flagged as Christian"
+        ],
+        "excludes": [
+          "Rabbinic halakhic or liturgical texts without mystical content",
+          "Modern popular Kabbalah and New Age adaptations"
+        ]
+      },
+      "related": ["angelology-demonology", "occult-philosophy", "ancient-religions"]
+    },
+    {
+      "id": "astrology-divination",
+      "name_en": "Astrology & Divination",
+      "name_zh": "占星术与占卜",
+      "description_en": "Historical astrology as a technical discipline — horoscopy, elections, interrogations, revolutions — together with other divinatory arts: geomancy, chiromancy, sortes, and lots. Includes the astronomical and computational tables without which the astrological texts cannot be used.",
+      "description_zh": "作为技术学科的历史占星术——本命、择时、问卜、革命占星——以及其他占卜术：地卜、手相、抽签与拈阄。并包括占星文本赖以运作的天文与计算表。",
+      "scope": {
+        "includes": [
+          "Astrological treatises, tables and almanacs",
+          "Geomancy, chiromancy, physiognomy and sortilege",
+          "Astronomical tables and computistical material bound with astrological texts",
+          "Astrology within magical procedure (election of times)"
+        ],
+        "excludes": [
+          "Purely astronomical works with no astrological content (see other-related)",
+          "Modern horoscope literature"
+        ]
+      },
+      "related": ["hermeticism", "islamic-esotericism", "occult-philosophy"]
+    },
+    {
+      "id": "folk-magic-witchcraft",
+      "name_en": "European Folk Magic & Witchcraft History",
+      "name_zh": "欧洲民间魔法与巫术史",
+      "description_en": "The social and documentary history of magic and witchcraft in Europe: charm and remedy books, cunning-folk manuscripts, trial records, demonological treatises studied as historical documents, and the historiography of the witch persecutions.",
+      "description_zh": "欧洲魔法与巫术的社会史与文献史：咒语与药方书、民间术士手稿、审判记录、作为历史文献研究的恶魔学论著，以及猎巫运动史学史。",
+      "scope": {
+        "includes": [
+          "Charm, blessing and remedy collections",
+          "Trial and inquisition records concerning magic",
+          "Demonological treatises as objects of historical study",
+          "Papers of scholars and collectors of folklore"
+        ],
+        "excludes": [
+          "Ceremonial ritual manuals of the learned tradition (see solomonic-ceremonial)",
+          "Modern witchcraft practice and neopagan material"
+        ]
+      },
+      "related": ["grimoires-ritual", "angelology-demonology", "other-related"]
+    },
+    {
+      "id": "angelology-demonology",
+      "name_en": "Angelology & Demonology",
+      "name_zh": "天使学与恶魔学",
+      "description_en": "Systematic literature on angels, demons and spirits: hierarchies, names and their etymologies, conjuration formulae, spirit catalogues, and the theological framing within which such material was written or condemned.",
+      "description_zh": "关于天使、恶魔与灵体的系统性文献：等级体系、名称及其词源、召唤程式、灵体名录，以及此类材料被书写或被谴责时所处的神学框架。",
+      "scope": {
+        "includes": [
+          "Spirit catalogues and name lists",
+          "Conjuration and exorcism formulae",
+          "Theological treatises on angelic and demonic hierarchies",
+          "Scholastic discussion of spirits and their operations"
+        ],
+        "excludes": [
+          "Liturgical texts for the dead or for saints (see ancient-religions / other-related)",
+          "Modern angelology and channelled literature"
+        ]
+      },
+      "related": ["solomonic-ceremonial", "jewish-mysticism-kabbalah", "occult-philosophy"]
+    },
+    {
+      "id": "ancient-religions",
+      "name_en": "Ancient Religious Traditions",
+      "name_zh": "古代宗教传统",
+      "description_en": "Late antique and ancient religious and ritual texts, included where they are direct antecedents or comparanda of the later material: Greco-Egyptian magical papyri, theurgic texts, ritual handbooks, amulets and defixiones, and early Christian or pagan ritual practice.",
+      "description_zh": "晚期古代与古代的宗教与仪式文本，限于构成后世材料的直接前身或比较对象者：希腊—埃及魔法纸草、神术文本、仪式手册、护符与诅咒板，以及早期基督教或异教的仪式实践。",
+      "scope": {
+        "includes": [
+          "Greek and Demotic magical papyri",
+          "Theurgic and ritual texts of late antiquity",
+          "Amulets, defixiones and ritual objects with text",
+          "Early Christian ritual and exorcistic practice"
+        ],
+        "excludes": [
+          "Classical literature without ritual or magical content",
+          "Biblical and patristic texts in general, except where the specific object is a ritual manual"
+        ]
+      },
+      "related": ["hermeticism", "jewish-mysticism-kabbalah", "islamic-esotericism"]
+    },
+    {
+      "id": "islamic-esotericism",
+      "name_en": "Islamic Esotericism",
+      "name_zh": "伊斯兰神秘学",
+      "description_en": "Islamic esoteric and occult sciences studied within their own frameworks: rūḥāniyyāt (spiritual operations), sīmiyāʾ, talismans and the science of letters, al-ǧafr, Sufi cosmological and magical texts, and the Arabic occult corpus including its Greek and Persian inheritances.",
+      "description_zh": "在自身框架内研究的伊斯兰神秘学与秘术：灵性操作（rūḥāniyyāt）、字母术（sīmiyāʾ）、护符与字母学、字母占卜（al-ǧafr）、苏非宇宙论与法术文本，以及包括其希腊、波斯继承在内的阿拉伯秘术文献群。",
+      "scope": {
+        "includes": [
+          "Arabic magical and talismanic manuscripts",
+          "Sufi cosmological and theurgical texts",
+          "The science of letters and divine names",
+          "Translations and adaptations within the Islamic world, including Persian and Ottoman material"
+        ],
+        "excludes": [
+          "Qur'anic and hadith scholarship without occult content",
+          "European texts that merely quote Arabic authorities (catalogue under their own tradition, with a note)"
+        ]
+      },
+      "related": ["alchemy", "astrology-divination", "angelology-demonology", "ancient-religions"]
+    },
+    {
+      "id": "eastern-esoteric",
+      "name_en": "Eastern Esoteric Traditions",
+      "name_zh": "东方神秘传统",
+      "description_en": "Esoteric and ritual traditions of South, East, Central and Southeast Asia, studied in their own doctrinal and textual contexts: tantric ritual manuals, Daoist ritual and internal alchemy, Shugendō and related Japanese traditions, Tibetan ritual texts, and South Asian mantra and yantra literature.",
+      "description_zh": "南亚、东亚、中亚与东南亚的秘传与仪式传统，在其自身的教义与文本脉络中研究：怛特罗仪式手册、道教仪式与内丹、修验道及日本相关传统、藏传仪式文本，以及南亚的咒语与曼陀罗文献。",
+      "scope": {
+        "includes": [
+          "Tantric ritual manuals and their commentaries",
+          "Daoist ritual, talismanic and internal alchemical texts",
+          "Tibetan ritual and liturgical manuscripts",
+          "Japanese esoteric Buddhist and Shugendō material"
+        ],
+        "excludes": [
+          "Modern Western appropriations of Asian traditions",
+          "Philosophical texts without ritual or esoteric content"
+        ]
+      },
+      "related": ["alchemy", "ancient-religions", "astrology-divination"]
+    },
+    {
+      "id": "occult-philosophy",
+      "name_en": "Historical Occult Philosophy",
+      "name_zh": "历史神秘哲学",
+      "description_en": "Learned and theoretical writing on magic and occult qualities: Renaissance philosophy of nature, prisca theologia, correspondences and sympathy, the epistemological debates over natural versus demonic magic, and the place of occult qualities in early modern natural philosophy.",
+      "description_zh": "关于魔法与秘质（occult qualities）的学术性与理论性写作：文艺复兴自然哲学、远古神学（prisca theologia）、对应与交感、关于自然魔法与魔鬼魔法的认识论争论，以及秘质在近代早期自然哲学中的位置。",
+      "scope": {
+        "includes": [
+          "Treatises on natural magic",
+          "Renaissance and early modern philosophy of nature",
+          "Apologetic and polemical works on the legitimacy of magic",
+          "Theoretical discussions of sympathy, signatures and correspondences"
+        ],
+        "excludes": [
+          "Operative handbooks (see grimoires-ritual)",
+          "Modern philosophy of science, except as historiography"
+        ]
+      },
+      "related": ["hermeticism", "alchemy", "astrology-divination"]
+    },
+    {
+      "id": "other-related",
+      "name_en": "Other Related Historical Texts",
+      "name_zh": "其他相关历史文献",
+      "description_en": "Material that bears on the categories above without belonging to one of them: medical and botanical texts, natural-philosophical compendia, legal and inquisitorial documents, library catalogues and inventories, and miscellanies in which relevant texts are transmitted.",
+      "description_zh": "与上述类别相关但不属于其中任何一类的材料：医学与本草文本、自然哲学汇编、法律与宗教裁判文献、图书馆目录与藏书清单，以及承载相关文本的杂纂本。",
+      "scope": {
+        "includes": [
+          "Medical and pharmaceutical collections with magical or alchemical passages",
+          "Natural-philosophical encyclopaedias and compendia",
+          "Inventories, catalogues and book lists",
+          "Miscellanies and composite volumes to be described as such"
+        ],
+        "excludes": [
+          "Material with no demonstrable connection to the project's research areas"
+        ]
+      },
+      "related": ["all"]
+    }
+  ]
+}

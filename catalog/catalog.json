@@ -1,0 +1,34 @@
+{
+  "$schema_version": "1.0.0",
+  "generated": "2026-12-09",
+  "description": "Machine-readable index of every manuscript record in ARCANA. This file is a summary, not the source of truth: each entry must match the metadata.json it points to, and CI verifies that it does.",
+  "record_count": 1,
+  "fields": {
+    "id": "manuscript id; must equal the folder name and the id in metadata.json",
+    "path": "repository-relative path to the record folder",
+    "title": "must equal title in metadata.json",
+    "institution": "must equal institution in metadata.json",
+    "shelfmark": "must equal shelfmark in metadata.json",
+    "categories": "category ids from catalog/categories.json",
+    "rights_status": "must equal rights_status in metadata.json",
+    "transcription_status": "must equal transcription_status in metadata.json",
+    "translation_status": "must equal translation_status in metadata.json",
+    "verification_level": "must equal verification.level in metadata.json",
+    "last_verified": "ISO date; must equal last_verified in metadata.json"
+  },
+  "records": [
+    {
+      "id": "clavicula-salomonis-bnf14783",
+      "path": "manuscripts/clavicula-salomonis-bnf14783",
+      "title": "Clavicule de Salamon",
+      "institution": "Bibliothèque nationale de France",
+      "shelfmark": "Français 14783",
+      "categories": ["solomonic-ceremonial", "grimoires-ritual"],
+      "rights_status": "rights-unknown",
+      "transcription_status": "not-started",
+      "translation_status": "not-started",
+      "verification_level": "reported",
+      "last_verified": "2026-12-09"
+    }
+  ]
+}

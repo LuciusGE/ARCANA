@@ -1,0 +1,90 @@
+name: General proposal
+description: Propose a change to policy, structure, tooling, documentation or method.
+title: "[Proposal] <short description>"
+labels: ["proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For changes to the data model, the policies, the repository structure or the
+        tooling. See `GOVERNANCE.md` §4 for which proposals need a 14-day comment period.
+
+        A proposal that describes the problem before the solution is much easier to
+        evaluate than one that arrives as a finished design.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Rights policy (RIGHTS_POLICY.md)
+        - AI policy (AI_POLICY.md)
+        - Data policy or schema (DATA_POLICY.md, catalog/schema/)
+        - Governance (GOVERNANCE.md)
+        - Contribution process (CONTRIBUTING.md)
+        - Documentation and method (documentation/)
+        - Tooling (tools/)
+        - Catalogue structure or classification (catalog/)
+        - Repository layout
+        - Something else
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: |
+        Describe the situation as it is now, and what goes wrong because of it. If nothing
+        goes wrong, the proposal may be a preference rather than a fix — that is fine, but
+        say so.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Concrete enough that someone could implement it. Include file paths where relevant.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Including doing nothing. Why is this proposal better?
+    validations:
+      required: true
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: |
+        Does it break existing records or external users of the JSON? Does it require
+        re-processing work already done? Does it change what may be published?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: urgency
+    attributes:
+      label: Is this blocking anything?
+      options:
+        - No, it is an improvement
+        - It is blocking a contribution I want to make
+        - It affects the correctness of published data
+        - It is a rights or legal concern (consider the rights-review form instead)
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: I have read GOVERNANCE.md §4 and understand which changes need a comment period.
+          required: true
+        - label: This proposal does not require publishing material whose rights are unresolved.
+          required: true

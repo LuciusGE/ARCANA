@@ -1,0 +1,127 @@
+{
+  "id": "clavicula-salomonis-bnf14783",
+  "title": "Clavicule de Salamon",
+  "alternative_titles": [
+    "Clavicula Salomonis",
+    "Clavicule de Salomon",
+    "Key of Solomon (conventional English title)"
+  ],
+  "original_title": "Clavicule de Salamon",
+  "author": null,
+  "attributed_author": "Solomon (traditional attribution)",
+  "scribe": null,
+  "date": {
+    "display": "15th century",
+    "earliest_year": 1401,
+    "latest_year": 1500,
+    "certainty": "approximate",
+    "basis": "Dating as reported in the BnF catalogue description supplied with this record. Not independently verified in this repository: the catalogue page could not be retrieved during record creation (see verification.method)."
+  },
+  "date_range": [1401, 1500],
+  "language": ["frm"],
+  "script": ["Latn"],
+  "document_type": "manuscript",
+  "genre": ["ritual manual", "grimoire"],
+  "subjects": [
+    "Solomonic magic",
+    "ceremonial magic",
+    "conjuration",
+    "French vernacular transmission"
+  ],
+  "categories": ["solomonic-ceremonial", "grimoires-ritual"],
+  "institution": "Bibliothèque nationale de France",
+  "collection": "Français",
+  "shelfmark": "Français 14783",
+  "ark": "ark:/12148/btv1b9061405q",
+  "iiif_manifest": null,
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b9061405q",
+  "physical_description": {
+    "extent": "142 pages (as reported; not counted in this repository)",
+    "dimensions_mm": null,
+    "material": null,
+    "binding": null,
+    "foliation": null,
+    "numbering": "Recorded as 142 pages in the source description, i.e. a page count rather than a folio count. Whether the numbering is original, early modern or modern pencil is not established; confirm against the digital surrogate before citing by number.",
+    "hands": null,
+    "decoration": null,
+    "condition": null,
+    "notes": "No physical inspection has been made, and no image has been examined in the course of creating this record. Every field left null is genuinely unknown to the project, not omitted by oversight."
+  },
+  "folio_count": null,
+  "page_count": 142,
+  "rights_status": "rights-unknown",
+  "digital_object_rights": {
+    "status": "rights-unknown",
+    "reuse": "unknown",
+    "statement": null,
+    "terms_url": null,
+    "consulted_on": null,
+    "notes": "No institutional terms of use have been read and recorded for this object. Until they are, ARCANA publishes no image of it and links to Gallica instead. The applicable terms page URL must be located, recorded here with the date consulted, and summarised in rights.md before any file derived from a BnF surrogate is added to the repository."
+  },
+  "rights_evidence": [
+    {
+      "type": "catalogue-record",
+      "url": "https://gallica.bnf.fr/ark:/12148/btv1b9061405q",
+      "accessed": "2026-12-09",
+      "note": "URL and ARK supplied with the record as the official point of access. Retrieval was attempted on 2026-12-09 and returned HTTP 403 (edge protection), so the page content was not confirmed by this repository's own request. The access date therefore records when the URL was recorded, not a verified reading of the page."
+    }
+  ],
+  "transcription_status": "not-started",
+  "translation_status": "not-started",
+  "transcription_languages": [],
+  "translation_languages": [],
+  "contributors": [
+    {
+      "role": "metadata-entry",
+      "name": "ARCANA maintainers",
+      "date": "2026-12-09",
+      "orcid": null,
+      "note": "Initial registration from catalogue data supplied by the project maintainer. No individual is credited for transcription, translation or research, because none has been performed."
+    }
+  ],
+  "ai_assistance": {
+    "used": true,
+    "stages": [
+      {
+        "stage": "documentation-drafting",
+        "model": "DeepSeek-V4.1-Flash via an AI assistant runtime",
+        "version": "as reported by the runtime at time of use",
+        "date": "2026-12-09",
+        "purpose": "Drafting the descriptive prose of this record and of the repository documentation, from catalogue data and policy requirements supplied by the maintainer.",
+        "output_location": "README.md, metadata.json, rights.md",
+        "human_review": "spot-checked",
+        "reviewer": "ARCANA maintainer",
+        "notes": "No manuscript text was read, transcribed, normalised or translated by a model. Every factual field reproduces catalogue data supplied by the maintainer or is explicitly marked as unknown. The model was not asked to supply any date, extent, shelfmark or attribution not already in the supplied data."
+      }
+    ]
+  },
+  "bibliography": [
+    {
+      "citation": "Bibliothèque nationale de France, catalogue description of Français 14783 (Clavicule de Salamon), as reported to this project.",
+      "url": "https://gallica.bnf.fr/ark:/12148/btv1b9061405q",
+      "status": "unverified",
+      "note": "The authoritative description is the institution's own catalogue record. It has not been read directly by this repository (HTTP 403 on 2026-12-09) and must be checked before any field in this record is relied upon."
+    }
+  ],
+  "verification": {
+    "level": "reported",
+    "verified_by": "ARCANA maintainer",
+    "verified_on": "2026-12-09",
+    "method": "Record assembled from catalogue data supplied by the project maintainer. An independent check against the institution's catalogue page or digital surrogate was attempted on 2026-12-09 but the request to gallica.bnf.fr returned HTTP 403 (edge protection), so no third party can yet repeat a verification of these fields.",
+    "pending": [
+      "shelfmark form as used by BnF (spacing, abbreviation, 'fr.' vs 'Français')",
+      "date of production and its basis",
+      "page count, and whether the object is counted in pages or folios",
+      "language periodisation (frm vs fr)",
+      "presence, number and position of illustrations or sigilla",
+      "provenance and earlier ownership",
+      "IIIF Presentation manifest URL",
+      "stability of the Gallica permalink and ARK",
+      "exact title as it appears on the object, if any"
+    ]
+  },
+  "related_manuscripts": [],
+  "record_status": "active",
+  "notes": "Title and attribution. 'Clavicule de Salamon' is the title under which the object is described in the source data; 'Clavicula Salomonis' is the conventional Latin title of the text. The attribution to Solomon is traditional and legendary: it is recorded in attributed_author, not in author, because no authorship is established for this or any other witness of the text, and the attribution is itself an object of historical study rather than a fact about the book. Nothing in this record asserts that Solomon wrote it, or that the text is a translation of a Hebrew original. Extent. The source gives 142 pages; the folio count is therefore not derivable, and citing 'fol. 12v' from this record alone would be unsafe until the numbering system is confirmed against the images. Rights. No BnF terms of use have been read, so the record is metadata-only by design: the ARK and the Gallica URL are published, the images are not. See rights.md for the five questions that must be answered before that changes.",
+  "last_verified": "2026-12-09"
+}

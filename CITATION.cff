@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use ARCANA records, transcriptions or translations in your work, please cite the project and the holding institution of each manuscript."
+title: "ARCANA — The Open Digital Library of Esoteric Manuscripts"
+abstract: >-
+  ARCANA is an open digital humanities project for the cataloguing,
+  transcription, translation, collation and study of historical esoteric
+  literature, including ritual magic, alchemy, Hermeticism, Kabbalah and
+  historical astrology. This release contains the project framework and a
+  single pilot manuscript record; it is not a complete digital library.
+version: "0.1.0"
+date-released: "2026-12-09"
+type: software
+repository-code: "https://github.com/LuciusGE/ARCANA"
+url: "https://github.com/LuciusGE/ARCANA"
+keywords:
+  - digital humanities
+  - manuscript studies
+  - esoteric literature
+  - history of magic
+  - alchemy
+  - Hermeticism
+  - Kabbalah
+  - historical astrology
+  - TEI-XML
+  - IIIF
+  - transcription
+  - open access
+authors:
+  - name: "The ARCANA Project"
+    type: organization
+# No `license:` field is declared here on purpose. ARCANA does not use a single
+# repository-wide licence: code is MIT, original metadata/transcriptions are
+# CC0 or CC BY 4.0 per file, and third-party facsimiles keep the terms of their
+# holding institution. See RIGHTS_POLICY.md and LICENSES/README.md.
+# No DOI is registered for v0.1.0; do not cite one.

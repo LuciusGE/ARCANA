@@ -1,0 +1,91 @@
+# ---------------------------------------------------------------------------
+# ARCANA .gitignore
+#
+# Deliberate policy notes:
+# 1. Credentials, tokens and private keys are never committed. See SECURITY.md.
+# 2. Working artifacts from OCR/HTR/IIIF pipelines are ignored; only reviewed
+#    derivatives belong in the repository.
+# 3. Facsimile images are NOT blanket-ignored on purpose. Blocking them here
+#    would not make the rights question go away; it would only push contributors
+#    to bypass review. Image files must instead pass the rights review described
+#    in RIGHTS_POLICY.md before they are committed. See images/README.md.
+# ---------------------------------------------------------------------------
+
+# --- Secrets and credentials -------------------------------------------------
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+secrets.json
+credentials.json
+.npmrc
+.pypirc
+
+# --- macOS / editor ----------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.idea/
+.vscode/
+*.swp
+*~
+*.sublime-project
+*.sublime-workspace
+
+# --- Python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Node --------------------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.yarn/
+
+# --- OCR / HTR / IIIF working data ------------------------------------------
+# Intermediates are reproducible; do not bloat history with them.
+cache/
+.cache/
+tmp/
+.tmp/
+work/
+out/
+*.tmp
+*.temp
+
+# Downloaded IIIF manifests used only for local inspection
+*.manifest.local.json
+iiif-cache/
+
+# Transkribus / eScriptorium machine exports before human review
+*-trh-export.zip
+*-escriptorium-export.zip
+*.alto.xml.tmp
+/tools/**/samples/output/
+
+# --- Archives and large data packages ---------------------------------------
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+!releases/**/*.zip

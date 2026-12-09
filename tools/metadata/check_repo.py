@@ -1,0 +1,139 @@
+#!/usr/bin/env python3
+"""Repository-level checks that are not about manuscript data.
+
+Three small checks that belong in CI but not in the catalogue validator, because
+they are about the repository's shape rather than its content:
+
+    --json-syntax       every .json file parses
+    --required-files    the files the project's structure promises are present
+    --no-root-license   ARCANA has no repository-wide LICENSE, on purpose
+    --all               all of the above
+
+Standard library only. Exit code 0 when clean, 1 when a check fails.
+
+Kept as a script rather than inline YAML because a heredoc inside a YAML block
+scalar loses its indentation and produces an IndentationError; a script can also
+be run locally, which is the point of having it.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+
+SKIP_PARTS = {".git", "node_modules", ".venv", "venv", "__pycache__"}
+
+REQUIRED_FILES = [
+    "README.md",
+    "CONTRIBUTING.md",
+    "CODE_OF_CONDUCT.md",
+    "GOVERNANCE.md",
+    "CHANGELOG.md",
+    "RIGHTS_POLICY.md",
+    "AI_POLICY.md",
+    "DATA_POLICY.md",
+    "SECURITY.md",
+    "CITATION.cff",
+    ".gitignore",
+    "LICENSES/README.md",
+    "LICENSES/MIT.txt",
+    "LICENSES/CC-BY-4.0.txt",
+    "LICENSES/CC0-1.0.txt",
+    "catalog/catalog.json",
+    "catalog/categories.json",
+    "catalog/languages.json",
+    "catalog/schema/manuscript.schema.json",
+    "catalog/schema/edition.schema.json",
+    "catalog/schema/rights.schema.json",
+    "documentation/workflow.md",
+    "documentation/transcription-guidelines.md",
+    "documentation/translation-guidelines.md",
+    "documentation/metadata-guidelines.md",
+    "documentation/citation-guidelines.md",
+    "documentation/quality-control.md",
+    "releases/README.md",
+    "tools/metadata/validate_catalog.py",
+    ".github/PULL_REQUEST_TEMPLATE.md",
+    ".github/workflows/validate-metadata.yml",
+]
+
+# A root licence would be read as covering the manuscripts and third-party
+# facsimiles too. See LICENSES/README.md.
+FORBIDDEN_ROOT_LICENSES = ["LICENSE", "LICENSE.md", "LICENSE.txt", "COPYING", "COPYING.md"]
+
+
+def rel(path: Path) -> str:
+    try:
+        return str(path.relative_to(REPO_ROOT))
+    except ValueError:
+        return str(path)
+
+
+def check_json_syntax() -> list[str]:
+    problems: list[str] = []
+    checked = 0
+    for path in sorted(REPO_ROOT.rglob("*.json")):
+        if SKIP_PARTS & set(path.parts):
+            continue
+        checked += 1
+        try:
+            json.loads(path.read_text(encoding="utf-8"))
+        except Exception as exc:  # noqa: BLE001 - report every failure, not the first
+            problems.append(f"{rel(path)}: JSON does not parse: {exc}")
+    print(f"JSON syntax: {checked} file(s) checked")
+    return problems
+
+
+def check_required_files() -> list[str]:
+    problems = [
+        f"{item}: required file is missing" for item in REQUIRED_FILES if not (REPO_ROOT / item).exists()
+    ]
+    print(f"required files: {len(REQUIRED_FILES) - len(problems)}/{len(REQUIRED_FILES)} present")
+    return problems
+
+
+def check_no_root_license() -> list[str]:
+    problems = [
+        f"{name}: repository-wide licence file present, but ARCANA uses layered licensing "
+        f"(see LICENSES/README.md). Remove it, or change the policy on purpose."
+        for name in FORBIDDEN_ROOT_LICENSES
+        if (REPO_ROOT / name).exists()
+    ]
+    print("root licence: none (correct for layered licensing)" if not problems else "root licence: FOUND")
+    return problems
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="ARCANA repository-level checks.")
+    parser.add_argument("--json-syntax", action="store_true")
+    parser.add_argument("--required-files", action="store_true")
+    parser.add_argument("--no-root-license", action="store_true")
+    parser.add_argument("--all", action="store_true", help="run every check")
+    args = parser.parse_args()
+
+    run_all = args.all or not (args.json_syntax or args.required_files or args.no_root_license)
+
+    problems: list[str] = []
+    if run_all or args.json_syntax:
+        problems += check_json_syntax()
+    if run_all or args.required_files:
+        problems += check_required_files()
+    if run_all or args.no_root_license:
+        problems += check_no_root_license()
+
+    if problems:
+        for problem in problems:
+            print(f"ERROR {problem}")
+        print(f"\n{len(problems)} problem(s) found.")
+        return 1
+
+    print("\nRepository checks passed.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,107 @@
+name: Transcription error
+description: Report an error in a transcription published by ARCANA.
+title: "[Transcription] <manuscript-id> <folio/page> <brief description>"
+labels: ["transcription", "correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Transcription errors are the most valuable reports this project receives. A
+        correction with a page reference can be applied; a general impression that
+        something is wrong cannot.
+
+        Please report **one issue per page or per related group of errors**, so that each
+        can be checked and closed independently.
+
+  - type: input
+    id: manuscript-id
+    attributes:
+      label: Manuscript id
+      description: The record id, e.g. clavicula-salomonis-bnf14783.
+      placeholder: "clavicula-salomonis-bnf14783"
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: Page or folio, and line
+      description: Use the numbering stated in the transcription file's header.
+      placeholder: "p. 37, line 12 / fol. 12v, line 3"
+    validations:
+      required: true
+
+  - type: input
+    id: file
+    attributes:
+      label: File
+      description: Which transcription file contains the error.
+      placeholder: "transcription/diplomatic.md"
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: What the transcription currently says
+      description: Quote the passage exactly as it appears, including any markers.
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: correction
+    attributes:
+      label: What it should say
+      description: |
+        Give the corrected reading. If you are proposing an expansion of an abbreviation,
+        show both forms — the manuscript's mark and your proposed resolution.
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: basis
+    attributes:
+      label: On what basis?
+      description: |
+        What have you looked at — the digital surrogate at a stated URL, the physical
+        object, a photograph of your own, a parallel witness? If you read it from a modern
+        edition, say so, because that is a different kind of evidence.
+    validations:
+      required: true
+
+  - type: textarea
+    id: image-reference
+    attributes:
+      label: Image reference (optional)
+      description: |
+        A direct link to the institution's viewer at the right page, or the IIIF image
+        identifier. Do not upload images to this issue.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: error-type
+    attributes:
+      label: Type of error
+      options:
+        - Misread letter or word
+        - Wrong expansion of an abbreviation
+        - Missing or spurious line/page break
+        - Missing or misattributed uncertainty marker
+        - Wrong folio or page reference
+        - Text that is not in the manuscript
+        - Something else
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: I have checked the page myself and am not reporting a guess.
+          required: true
+        - label: I have not uploaded images or scans to this issue.
+          required: true

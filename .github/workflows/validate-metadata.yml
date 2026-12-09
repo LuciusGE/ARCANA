@@ -1,0 +1,88 @@
+name: Validate metadata
+
+# Quality gate for the machine-readable catalogue.
+#
+# What this workflow does NOT do, on purpose:
+#   * it does not fetch anything from a library or archive;
+#   * it does not download images;
+#   * it does not generate or modify text;
+#   * it does not run pull-request code with repository secrets. Pull requests
+#     from forks receive a read-only token, and this workflow needs neither
+#     write access nor secrets.
+#
+# A green run means the data is consistent and complete. It does not mean the
+# data is true: that needs a person looking at a page. See
+# documentation/quality-control.md section 9.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-metadata-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: JSON, schema, rights and index checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Check out repository
+        # Pinned to a major version. SHA pinning is adopted before the first
+        # public release; see SECURITY.md section 7.
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Repository checks (JSON syntax, required files, no root licence)
+        run: python3 tools/metadata/check_repo.py --all
+
+      - name: Install validation dependencies
+        # Two dependencies, both pinned. jsonschema does the real work; pyyaml
+        # only lints the issue forms and this workflow.
+        run: |
+          python3 -m pip install --disable-pip-version-check --quiet \
+            "jsonschema==4.26.0" "pyyaml==6.0.2"
+
+      - name: Validate catalogue against schemas and policies
+        run: python3 tools/metadata/validate_catalog.py --strict
+
+      - name: Print machine-readable report on failure
+        if: failure()
+        run: python3 tools/metadata/validate_catalog.py --json || true
+
+      - name: Validate issue forms and workflow YAML
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          import sys
+
+          try:
+              import yaml
+          except ImportError:
+              print("pyyaml not installed; skipping YAML lint (not a policy requirement)")
+              sys.exit(0)
+
+          problems = []
+          for path in sorted(pathlib.Path(".github").rglob("*.yml")):
+              try:
+                  yaml.safe_load(path.read_text(encoding="utf-8"))
+              except Exception as exc:
+                  problems.append(f"{path}: YAML does not parse: {exc}")
+
+          for problem in problems:
+              print(f"::error::{problem}")
+          sys.exit(1 if problems else 0)
+          PY
