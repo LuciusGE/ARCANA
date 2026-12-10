@@ -33,13 +33,9 @@ jobs:
         run: |
           python3 scripts/generate_atlas_reports.py
           git diff --exit-code reports || (echo "::error::reports are stale" && exit 1)
-      - name: No unchecked DOI, no invented access
-        run: |
-          python3 - <<'PY'
-          import json, pathlib, sys
-          pubs = json.loads(pathlib.Path("scholarship/publications.json").read_text(encoding="utf-8"))
-          bad = [p["publication_id"] for p in pubs["publications"]
-                 if p.get("doi") and p.get("citation_status") != "verified"]
-          for b in bad: print(f"::error::{b} carries a DOI but is not verified")
-          sys.exit(1 if bad else 0)
-          PY
+      # The DOI rule used to live here as an inline copy. It drifted from
+      # scripts/validate_atlas.py the moment citation_status gained
+      # 'metadata_verified', and this job failed on nine legitimate records.
+      # A duplicated rule is a second source of truth; the validator is the first.
+      # The DOI rules (DOI only on verified/read/metadata_verified, and a
+      # verification_note on every metadata_verified record) are enforced there.
