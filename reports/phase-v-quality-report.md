@@ -7,7 +7,7 @@
 | Check | Result |
 |---|---|
 | Work ids unique, unchanged | pass (20) |
-| Resource ids unique, work and institution resolve | pass (13) |
+| Resource ids unique, work and institution resolve | pass (23) |
 | Publication ids unique, related works resolve | pass (18) |
 | Institution ids unique | pass (35) |
 | Every dossier exists for every work | pass (20) |
@@ -27,7 +27,7 @@
 
 ## 3. Known defects, listed rather than hidden
 
-1. 10 works have no digital object.
+1. 6 works have no digital object.
 2. `read_count: 0` in the scholarship layer. The literature review is a target list, not a review.
 3. The BnF object's two ARKs remain unreconciled.
 4. `INSTITUTION_TERMS.md` covers 4 institutions read; 35 are listed in the directory, so most

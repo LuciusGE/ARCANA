@@ -14,6 +14,27 @@ project releases.
 
 ## [Unreleased]
 
+### Added — 2026-12-10 (final): resource search for the empty works, and a scope decision
+
+**Resource search.** Ten works without any digital object were searched systematically against the
+Wellcome catalogue API (the only working bibliographic endpoint from this machine; Harvard 403,
+e-rara SRU 404, Gallica/LOC/NLI/Europeana/IA/HathiTrust blocked). Result: **ten catalogue records
+added** (`DRES-000014`–`000023`) for ARCANA-007, 008, 013, 016, 020 — all `metadata_only`, because the
+API exposes no digitised item for them. ARCANA-004, 010, 011, 012 still have nothing: the log records
+the queries and says why, and distinguishes "no hit" from "false positives" (the Zohar query returns
+Danah Zohar and Noam Zohar) and from "rejected" (a generic 'Hermes Trismegistus.' record whose identity
+with the Asclepius could not be established).
+
+`digital-resources/search-log-2026-12-10.json` records sources, endpoints, queries and the outcome per
+work; `works.json` gains `resource_search` and the dossiers print it under §11, so a work with no
+object now says *what was tried*, not just that something is missing.
+
+**Scope decision.** `digitization/` is re-positioned from a workstream to a tool: `PROJECT_CHARTER.md`
+§2.1 makes the limitation binding, `DIGITIZATION_POLICY.md` §1.0 states the three conditions an object
+must meet before the pipeline may touch it, and both READMEs carry the notice. Page counts stop being a
+progress metric. This is the written form of what the audit showed: four phases, 205 indexed pages, zero
+transcriptions — the bottleneck was the premise.
+
 ### Added — 2026-12-10 (later): two more notes, and a new category of "not read"
 
 - `scholarship/reading-notes/PUB-000004-boudet.md` and `PUB-000017-broedel.md`. For both, the book and

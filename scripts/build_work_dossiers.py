@@ -125,6 +125,10 @@ def main() -> int:
                              f"`{r['access_type']}` | `{r['verification_status']}` |")
         else:
             lines += ["本阶段未登记到可核实的数字对象。"]
+        rs = w.get("resource_search")
+        if rs:
+            lines += ["", f"**资源检索记录（{rs['last_searched']}）**：`{rs['outcome']}` — {rs['note']}",
+                      f"检索式：{' / '.join(rs.get('queries') or [])} ｜ 日志：`{rs['log']}`"]
         lines += ["", "## 12. 关联与旧的成果", "",
                   f"- 旧目录条目：`catalog/core-20/individual/{src[0].name if src else '—'}`",
                   "- 见证登记：`editorial/collation/witnesses.json`",

@@ -107,6 +107,9 @@
 
 本阶段未登记到可核实的数字对象。
 
+**资源检索记录（2026-12-10）**：`false_positives` — All hits were modern authors surnamed Zohar (Danah Zohar, Noam Zohar). None is the book. Recorded as no match.
+检索式：Zohar / Sohar ｜ 日志：`digital-resources/search-log-2026-12-10.json`
+
 ## 12. 关联与旧的成果
 
 - 旧目录条目：`catalog/core-20/individual/11-zohar.md`

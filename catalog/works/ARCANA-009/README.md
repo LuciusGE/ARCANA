@@ -102,6 +102,9 @@
 
 本阶段未登记到可核实的数字对象。
 
+**资源检索记录（2026-12-10）**：`rejected` — Candidates were generic Hermes items ('Hermes Trismegistus.', 'The way of Hermes') whose identity with the Asclepius could not be established from the record. Rejected rather than guessed.
+检索式：Asclepius Hermes / Asclepius Trismegistus ｜ 日志：`digital-resources/search-log-2026-12-10.json`
+
 ## 12. 关联与旧的成果
 
 - 旧目录条目：`catalog/core-20/individual/09-asclepius.md`

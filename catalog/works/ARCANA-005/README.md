@@ -105,6 +105,9 @@
 
 本阶段未登记到可核实的数字对象。
 
+**资源检索记录（2026-12-10）**：`indirect` — No direct record. One edition of Agrippa's Opera containing the spurious fourth book was found and is registered under ARCANA-007; the identification of that book with the Heptameron is not established.
+检索式：Heptameron / elementa magica Abano ｜ 日志：`digital-resources/search-log-2026-12-10.json`
+
 ## 12. 关联与旧的成果
 
 - 旧目录条目：`catalog/core-20/individual/05-heptameron.md`

@@ -6,23 +6,23 @@
 
 | Measure | Value |
 |---|---|
-| Resources registered | 13 |
-| Verified (page read) | 5 |
+| Resources registered | 23 |
+| Verified (page read) | 15 |
 | Unverified | 4 |
 | Unreachable when checked | 4 |
-| Works with at least one resource | 10 of 20 |
+| Works with at least one resource | 14 of 20 |
 
 ### Access types
 
+- `metadata_only`: 11
 - `access_status_unknown`: 6
 - `open_access_online_viewing`: 4
 - `open_access_full_download`: 1
 - `restricted_access`: 1
-- `metadata_only`: 1
 
 ## 2. What could not be found
 
-**10 works have no registered digital object at all.** For each, the obstacle is recorded
+**6 works have no registered digital object at all.** For each, the obstacle is recorded
 in its dossier — usually that the object was never identified, not that a search was abandoned.
 
 ## 3. The access distinction that matters

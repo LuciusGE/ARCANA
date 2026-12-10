@@ -242,6 +242,50 @@
     "next_review_date": {
       "type": "string",
       "format": "date"
+    },
+    "resource_search": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "Outcome of the last systematic digital-resource search for this work. An outcome of no_hit is a finding, not an omission.",
+      "additionalProperties": false,
+      "required": [
+        "last_searched",
+        "outcome",
+        "note",
+        "log"
+      ],
+      "properties": {
+        "last_searched": {
+          "type": "string",
+          "format": "date"
+        },
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "hit",
+            "indirect",
+            "no_hit",
+            "false_positives",
+            "rejected",
+            "not_searched"
+          ]
+        },
+        "queries": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "note": {
+          "type": "string",
+          "minLength": 20
+        },
+        "log": {
+          "type": "string"
+        }
+      }
     }
   }
 }

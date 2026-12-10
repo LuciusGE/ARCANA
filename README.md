@@ -11,6 +11,8 @@
 > 定位见 [`PROJECT_CHARTER.md`](PROJECT_CHARTER.md)，规则见
 > [`SOURCE_POLICY.md`](SOURCE_POLICY.md) 与 [`RESEARCH_POLICY.md`](RESEARCH_POLICY.md)。
 >
+> **范围限定（2026-12-10）：** 本项目**不作大规模数字化与转录**；`digitization/` 降为"仅供已授权对象的处理工具"。
+>
 > **现状摘要：** 20 部作品有完整档案与开放问题；13 个数字对象登记；205 页已索引；**0 份转录、0 部译著**；
 > 18 条出版目标**全部尚未阅读**。空白处均写着原因，不用推测填补。
 

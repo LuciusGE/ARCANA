@@ -1,5 +1,18 @@
 # digitization/
 
+> ## 定位：工具，不是纲领
+>
+> **自 2026-12-10 起，本目录不是项目的工作重心。** ARCANA 不作大规模采集、不作大规模 OCR/HTR、不把
+> "转录多少页"当作进度指标。此处保留的是一套**处理工具**，只在下列条件全部满足时用于单个对象：
+>
+> 1. 该对象在 `rights/register/` 有独立的权利行，且本步骤所需的每一项行为都不是 `unknown`；
+> 2. 处理目的明确（例如核实页数、建立索引、为某篇研究提供证据），而不是"把馆藏数字化"；
+> 3. 处理结果写在对象档案里，作为该作品研究档案的一部分。
+>
+> 结论的依据见 `../reports/strategic-transformation-audit.md`：四个阶段、205 页索引、**0 份转录**——
+> 瓶颈是前提而非投入。项目的人力改投到资源发现（`../digital-resources/`）与学术层（`../scholarship/`）。
+
+
 The bulk digitization and AI-assisted transcription infrastructure. Phase III.
 
 This folder is the **processing layer**: it takes a rights-cleared digital object, acquires and

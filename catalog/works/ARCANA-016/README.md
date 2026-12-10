@@ -102,7 +102,13 @@
 
 ## 11. 数字资源（汇总）
 
-本阶段未登记到可核实的数字对象。
+| Resource ID | 机构 | 馆藏号 | 访问状态 | 核实 |
+|---|---|---|---|---|
+| `DRES-000014` | Wellcome Collection | None | `metadata_only` | `verified` |
+| `DRES-000015` | Wellcome Collection | None | `metadata_only` | `verified` |
+
+**资源检索记录（2026-12-10）**：`hit` — Two catalogue records for the same title, neither with an exposed edition date or digitised item.
+检索式：Compendium maleficarum ｜ 日志：`digital-resources/search-log-2026-12-10.json`
 
 ## 12. 关联与旧的成果
 

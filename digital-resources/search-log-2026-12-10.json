@@ -1,0 +1,142 @@
+{
+  "generated": "2026-12-10",
+  "description": "Record of the resource search performed for the works that had no digital object. The outcome for a work with no hit is a finding, not an omission.",
+  "sources_queried": [
+    {
+      "source": "Wellcome Collection catalogue API",
+      "endpoint": "https://api.wellcomecollection.org/catalogue/v2/works?query=",
+      "result": "working"
+    },
+    {
+      "source": "Harvard LibraryCloud API",
+      "endpoint": "https://api.lib.harvard.edu/v2/items.json",
+      "result": "403 — not usable from this machine"
+    },
+    {
+      "source": "e-rara SRU",
+      "endpoint": "https://www.e-rara.ch/i3f/sru",
+      "result": "404 — endpoint not at the documented path"
+    },
+    {
+      "source": "Crossref / OpenAlex",
+      "result": "book metadata only; no manuscript records"
+    },
+    {
+      "source": "Gallica, Library of Congress, NLI, Europeana, Internet Archive, HathiTrust",
+      "result": "blocked or timed out (see digital-resources/repositories/repositories.json)"
+    }
+  ],
+  "works": [
+    {
+      "work_id": "ARCANA-004",
+      "outcome": "no_hit",
+      "queries": [
+        "Liber iuratus Honorii",
+        "Sworn Book Honorius"
+      ],
+      "note": "No catalogue record. The 13th-century Latin text is not among Wellcome's holdings as indexed.",
+      "records_added": []
+    },
+    {
+      "work_id": "ARCANA-005",
+      "outcome": "indirect",
+      "queries": [
+        "Heptameron",
+        "elementa magica Abano"
+      ],
+      "note": "No direct record. One edition of Agrippa's Opera containing the spurious fourth book was found and is registered under ARCANA-007; the identification of that book with the Heptameron is not established.",
+      "records_added": []
+    },
+    {
+      "work_id": "ARCANA-008",
+      "outcome": "hit",
+      "queries": [
+        "Corpus Hermeticum",
+        "Pimander Ficino"
+      ],
+      "note": "Three translations and one critical edition located. All are modern books, not witnesses.",
+      "records_added": [
+        "DRES-000018",
+        "DRES-000019",
+        "DRES-000020"
+      ]
+    },
+    {
+      "work_id": "ARCANA-009",
+      "outcome": "rejected",
+      "queries": [
+        "Asclepius Hermes",
+        "Asclepius Trismegistus"
+      ],
+      "note": "Candidates were generic Hermes items ('Hermes Trismegistus.', 'The way of Hermes') whose identity with the Asclepius could not be established from the record. Rejected rather than guessed.",
+      "records_added": []
+    },
+    {
+      "work_id": "ARCANA-010",
+      "outcome": "no_hit",
+      "queries": [
+        "Sefer Yetzirah",
+        "Sepher Jezirah"
+      ],
+      "note": "No record in the Wellcome catalogue. Hebrew kabbalistic literature is thinly held there; the right catalogues are NLI and Bodleian, both unreachable.",
+      "records_added": []
+    },
+    {
+      "work_id": "ARCANA-011",
+      "outcome": "false_positives",
+      "queries": [
+        "Zohar",
+        "Sohar"
+      ],
+      "note": "All hits were modern authors surnamed Zohar (Danah Zohar, Noam Zohar). None is the book. Recorded as no match.",
+      "records_added": []
+    },
+    {
+      "work_id": "ARCANA-012",
+      "outcome": "false_positives",
+      "queries": [
+        "Sefer Raziel",
+        "Book of Raziel"
+      ],
+      "note": "One unrelated medical-history record. No match.",
+      "records_added": []
+    },
+    {
+      "work_id": "ARCANA-013",
+      "outcome": "hit",
+      "queries": [
+        "Tetrabiblos Ptolemy",
+        "Quadripartitum"
+      ],
+      "note": "Two English translations located, plus a paraphrase of the Tetrabiblos by Proclus — a different work, not recorded.",
+      "records_added": [
+        "DRES-000021",
+        "DRES-000022"
+      ]
+    },
+    {
+      "work_id": "ARCANA-016",
+      "outcome": "hit",
+      "queries": [
+        "Compendium maleficarum"
+      ],
+      "note": "Two catalogue records for the same title, neither with an exposed edition date or digitised item.",
+      "records_added": [
+        "DRES-000014",
+        "DRES-000015"
+      ]
+    },
+    {
+      "work_id": "ARCANA-020",
+      "outcome": "hit",
+      "queries": [
+        "Atalanta fugiens"
+      ],
+      "note": "One catalogue record of the book and one image-level record of its 1618 title page.",
+      "records_added": [
+        "DRES-000016",
+        "DRES-000017"
+      ]
+    }
+  ]
+}

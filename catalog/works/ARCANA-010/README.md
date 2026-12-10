@@ -102,6 +102,9 @@
 
 本阶段未登记到可核实的数字对象。
 
+**资源检索记录（2026-12-10）**：`no_hit` — No record in the Wellcome catalogue. Hebrew kabbalistic literature is thinly held there; the right catalogues are NLI and Bodleian, both unreachable.
+检索式：Sefer Yetzirah / Sepher Jezirah ｜ 日志：`digital-resources/search-log-2026-12-10.json`
+
 ## 12. 关联与旧的成果
 
 - 旧目录条目：`catalog/core-20/individual/10-sefer-yetzirah.md`

@@ -8,6 +8,14 @@ corrected.
 
 ## 1. Scope
 
+**1.0 Binding limitation (adopted 2026-12-10).** This policy governs a *tool*, not a programme.
+ARCANA does not pursue bulk acquisition, bulk OCR/HTR, or page-count as a progress measure. The
+pipeline is applied to a single object only when: (a) the object has its own rights row and every
+act the step requires is something other than `unknown`; (b) the purpose is specific and stated
+(verify extent, build an index, evidence for a study); and (c) the output is filed into that work's
+research dossier. Any proposal that begins "digitise the collection" is out of scope by this clause
+and requires a governance decision to reopen it.
+
 Applies to every digital object that enters ARCANA's processing pipeline, whatever its format
 (PDF, TIFF, JPEG, JP2, IIIF image service) and whoever holds it.
 

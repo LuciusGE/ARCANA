@@ -116,6 +116,9 @@
 
 本阶段未登记到可核实的数字对象。
 
+**资源检索记录（2026-12-10）**：`false_positives` — One unrelated medical-history record. No match.
+检索式：Sefer Raziel / Book of Raziel ｜ 日志：`digital-resources/search-log-2026-12-10.json`
+
 ## 12. 关联与旧的成果
 
 - 旧目录条目：`catalog/core-20/individual/12-sefer-raziel.md`

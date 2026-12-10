@@ -212,7 +212,17 @@
       "legacy_assets": {},
       "dossier": "catalog/works/ARCANA-004/README.md",
       "last_researched": "2026-12-10",
-      "next_review_date": "2027-06-10"
+      "next_review_date": "2027-06-10",
+      "resource_search": {
+        "last_searched": "2026-12-10",
+        "outcome": "no_hit",
+        "queries": [
+          "Liber iuratus Honorii",
+          "Sworn Book Honorius"
+        ],
+        "note": "No catalogue record. The 13th-century Latin text is not among Wellcome's holdings as indexed.",
+        "log": "digital-resources/search-log-2026-12-10.json"
+      }
     },
     {
       "work_id": "ARCANA-005",
@@ -265,7 +275,17 @@
       "legacy_assets": {},
       "dossier": "catalog/works/ARCANA-005/README.md",
       "last_researched": "2026-12-10",
-      "next_review_date": "2027-06-10"
+      "next_review_date": "2027-06-10",
+      "resource_search": {
+        "last_searched": "2026-12-10",
+        "outcome": "indirect",
+        "queries": [
+          "Heptameron",
+          "elementa magica Abano"
+        ],
+        "note": "No direct record. One edition of Agrippa's Opera containing the spurious fourth book was found and is registered under ARCANA-007; the identification of that book with the Heptameron is not established.",
+        "log": "digital-resources/search-log-2026-12-10.json"
+      }
     },
     {
       "work_id": "ARCANA-006",
@@ -427,7 +447,17 @@
       "legacy_assets": {},
       "dossier": "catalog/works/ARCANA-008/README.md",
       "last_researched": "2026-12-10",
-      "next_review_date": "2027-06-10"
+      "next_review_date": "2027-06-10",
+      "resource_search": {
+        "last_searched": "2026-12-10",
+        "outcome": "hit",
+        "queries": [
+          "Corpus Hermeticum",
+          "Pimander Ficino"
+        ],
+        "note": "Three translations and one critical edition located. All are modern books, not witnesses.",
+        "log": "digital-resources/search-log-2026-12-10.json"
+      }
     },
     {
       "work_id": "ARCANA-009",
@@ -481,7 +511,17 @@
       "legacy_assets": {},
       "dossier": "catalog/works/ARCANA-009/README.md",
       "last_researched": "2026-12-10",
-      "next_review_date": "2027-06-10"
+      "next_review_date": "2027-06-10",
+      "resource_search": {
+        "last_searched": "2026-12-10",
+        "outcome": "rejected",
+        "queries": [
+          "Asclepius Hermes",
+          "Asclepius Trismegistus"
+        ],
+        "note": "Candidates were generic Hermes items ('Hermes Trismegistus.', 'The way of Hermes') whose identity with the Asclepius could not be established from the record. Rejected rather than guessed.",
+        "log": "digital-resources/search-log-2026-12-10.json"
+      }
     },
     {
       "work_id": "ARCANA-010",
@@ -532,7 +572,17 @@
       "legacy_assets": {},
       "dossier": "catalog/works/ARCANA-010/README.md",
       "last_researched": "2026-12-10",
-      "next_review_date": "2027-06-10"
+      "next_review_date": "2027-06-10",
+      "resource_search": {
+        "last_searched": "2026-12-10",
+        "outcome": "no_hit",
+        "queries": [
+          "Sefer Yetzirah",
+          "Sepher Jezirah"
+        ],
+        "note": "No record in the Wellcome catalogue. Hebrew kabbalistic literature is thinly held there; the right catalogues are NLI and Bodleian, both unreachable.",
+        "log": "digital-resources/search-log-2026-12-10.json"
+      }
     },
     {
       "work_id": "ARCANA-011",
@@ -584,7 +634,17 @@
       "legacy_assets": {},
       "dossier": "catalog/works/ARCANA-011/README.md",
       "last_researched": "2026-12-10",
-      "next_review_date": "2027-06-10"
+      "next_review_date": "2027-06-10",
+      "resource_search": {
+        "last_searched": "2026-12-10",
+        "outcome": "false_positives",
+        "queries": [
+          "Zohar",
+          "Sohar"
+        ],
+        "note": "All hits were modern authors surnamed Zohar (Danah Zohar, Noam Zohar). None is the book. Recorded as no match.",
+        "log": "digital-resources/search-log-2026-12-10.json"
+      }
     },
     {
       "work_id": "ARCANA-012",
@@ -637,7 +697,17 @@
       "legacy_assets": {},
       "dossier": "catalog/works/ARCANA-012/README.md",
       "last_researched": "2026-12-10",
-      "next_review_date": "2027-06-10"
+      "next_review_date": "2027-06-10",
+      "resource_search": {
+        "last_searched": "2026-12-10",
+        "outcome": "false_positives",
+        "queries": [
+          "Sefer Raziel",
+          "Book of Raziel"
+        ],
+        "note": "One unrelated medical-history record. No match.",
+        "log": "digital-resources/search-log-2026-12-10.json"
+      }
     },
     {
       "work_id": "ARCANA-013",
@@ -692,7 +762,17 @@
       "legacy_assets": {},
       "dossier": "catalog/works/ARCANA-013/README.md",
       "last_researched": "2026-12-10",
-      "next_review_date": "2027-06-10"
+      "next_review_date": "2027-06-10",
+      "resource_search": {
+        "last_searched": "2026-12-10",
+        "outcome": "hit",
+        "queries": [
+          "Tetrabiblos Ptolemy",
+          "Quadripartitum"
+        ],
+        "note": "Two English translations located, plus a paraphrase of the Tetrabiblos by Proclus — a different work, not recorded.",
+        "log": "digital-resources/search-log-2026-12-10.json"
+      }
     },
     {
       "work_id": "ARCANA-014",
@@ -848,7 +928,16 @@
       "legacy_assets": {},
       "dossier": "catalog/works/ARCANA-016/README.md",
       "last_researched": "2026-12-10",
-      "next_review_date": "2027-06-10"
+      "next_review_date": "2027-06-10",
+      "resource_search": {
+        "last_searched": "2026-12-10",
+        "outcome": "hit",
+        "queries": [
+          "Compendium maleficarum"
+        ],
+        "note": "Two catalogue records for the same title, neither with an exposed edition date or digitised item.",
+        "log": "digital-resources/search-log-2026-12-10.json"
+      }
     },
     {
       "work_id": "ARCANA-017",
@@ -1052,7 +1141,16 @@
       "legacy_assets": {},
       "dossier": "catalog/works/ARCANA-020/README.md",
       "last_researched": "2026-12-10",
-      "next_review_date": "2027-06-10"
+      "next_review_date": "2027-06-10",
+      "resource_search": {
+        "last_searched": "2026-12-10",
+        "outcome": "hit",
+        "queries": [
+          "Atalanta fugiens"
+        ],
+        "note": "One catalogue record of the book and one image-level record of its 1618 title page.",
+        "log": "digital-resources/search-log-2026-12-10.json"
+      }
     }
   ]
 }

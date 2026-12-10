@@ -123,6 +123,7 @@ REQUIRED_FILES = [
     "catalog/works/ARCANA-020/README.md",
     "digital-resources/repositories/repositories.json",
     "digital-resources/digitized-objects/digital-resources.json",
+    "digital-resources/search-log-2026-12-10.json",
     "scholarship/publications.json",
     "schemas/work.schema.json",
     "schemas/digital-resource.schema.json",

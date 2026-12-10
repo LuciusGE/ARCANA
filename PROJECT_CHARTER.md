@@ -34,6 +34,15 @@ Phase V therefore changes the objective, not the standards:
 the knowledge graph are re-positioned as *resources inside the atlas*, not discarded
 (`reports/legacy-assets-integration.md`).
 
+## 2.1 Scope limitation (binding)
+
+**ARCANA does not run a bulk digitisation or transcription programme.** `digitization/` is retained
+as a tool for individual objects that have been cleared act by act; it is not a workstream, and page
+counts are not a progress metric. Effort goes to the two layers where the atlas is actually thin:
+verified digital resources (`digital-resources/`) and scholarship that has been read (`scholarship/`).
+
+Reopening this would be a governance decision, not an implementation detail.
+
 ## 3. Mission
 
 To make it possible for a researcher, a student, or a curious reader to answer, with sources:

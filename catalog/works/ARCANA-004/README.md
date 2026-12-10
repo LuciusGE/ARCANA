@@ -103,6 +103,9 @@
 
 本阶段未登记到可核实的数字对象。
 
+**资源检索记录（2026-12-10）**：`no_hit` — No catalogue record. The 13th-century Latin text is not among Wellcome's holdings as indexed.
+检索式：Liber iuratus Honorii / Sworn Book Honorius ｜ 日志：`digital-resources/search-log-2026-12-10.json`
+
 ## 12. 关联与旧的成果
 
 - 旧目录条目：`catalog/core-20/individual/04-liber-iuratus-honorii.md`

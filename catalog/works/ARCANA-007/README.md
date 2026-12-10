@@ -104,6 +104,7 @@
 | Resource ID | 机构 | 馆藏号 | 访问状态 | 核实 |
 |---|---|---|---|---|
 | `DRES-000011` | Library of Congress | LC item 20007812 | `access_status_unknown` | `unreachable` |
+| `DRES-000023` | Wellcome Collection | None | `metadata_only` | `verified` |
 
 ## 12. 关联与旧的成果
 
