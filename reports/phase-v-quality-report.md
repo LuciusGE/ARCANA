@@ -8,7 +8,7 @@
 |---|---|
 | Work ids unique, unchanged | pass (20) |
 | Resource ids unique, work and institution resolve | pass (23) |
-| Publication ids unique, related works resolve | pass (19) |
+| Publication ids unique, related works resolve | pass (26) |
 | Institution ids unique | pass (35) |
 | Every dossier exists for every work | pass (20) |
 | Every digital resource points to a rights row | pass |
@@ -19,7 +19,7 @@
 
 ## 2. What was not checked, and cannot be
 
-- Whether any publication exists as described. **No entry has been read**; all 19 are
+- Whether any publication exists as described. **No entry has been read**; all 26 are
   `to_obtain`, and the file says so.
 - Whether the shelfmarks in third-party witness lists are correct.
 - Whether the historical summaries are right. They are the project author's prose, sourced where a

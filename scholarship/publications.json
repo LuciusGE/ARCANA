@@ -1,9 +1,9 @@
 {
   "$schema_version": "1.0.0",
   "generated": "2026-12-10",
-  "description": "Scholarly publications relevant to the twenty works. read_count is now 1: Boudet's 2019 chapter on Centiloquium proposition 51, read in full from its open-access HAL deposit. The monograph on Boudet's list (PUB-000004) remains unread; so does everything else. Klaassen has a note built on a full review; Boudet 2006 and Broedel have notes built on bibliographic records and reconstructed tables of contents. Each note states which it is.",
-  "read_count": 1,
-  "publication_count": 19,
+  "description": "Scholarly publications relevant to the twenty works. read_count is 6: Boudet's Centiloquium chapter and five further Boudet texts from HAL, all read in full or in head-and-tail. Two more were downloaded but truncated and are marked to_obtain, not summarised. Nothing else has been read.",
+  "read_count": 6,
+  "publication_count": 26,
   "publications": [
     {
       "publication_id": "PUB-000001",
@@ -617,9 +617,268 @@
       "reading_note": "scholarship/reading-notes/PUB-000019-boudet-2019.md",
       "secondary_reading": null,
       "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000020",
+      "title": "Sur quelques mots clefs du vocabulaire de la magie en français médiéval",
+      "authors": [
+        "Jean-Patrice Boudet"
+      ],
+      "publication_type": "book_chapter",
+      "journal": "Ad placitum. Pour Irène Rosier-Catach, t. I",
+      "publisher": "Aracne editrice",
+      "publication_year": "2021",
+      "volume": null,
+      "issue": null,
+      "pages": "97-104",
+      "doi": null,
+      "isbn": null,
+      "url": "https://hal.science/hal-03388348",
+      "open_access_url": "https://hal.science/hal-03388348/document",
+      "abstract": null,
+      "languages": [
+        "fr"
+      ],
+      "related_work_ids": [
+        "ARCANA-001",
+        "ARCANA-006"
+      ],
+      "research_topics": [
+        "medieval magic",
+        "terminology",
+        "astrology"
+      ],
+      "research_contribution": "Read in full. Grounds thirteen medieval-French terms now in the glossary: the noun 'magie' does not exist in the period, 'nigromance' has two senses, and 'gramaire' means grimoire.",
+      "citation_status": "read",
+      "verification_note": "Full text read 2026-12-10; see the corpus note.",
+      "reading_note": "scholarship/reading-notes/boudet-hal-corpus-2026-12-10.md",
+      "secondary_reading": null,
+      "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000021",
+      "title": "Le « pape de la lune » et la magie",
+      "authors": [
+        "Jean-Patrice Boudet"
+      ],
+      "publication_type": "book_chapter",
+      "journal": "Le concile de Perpignan (1408-1409), Études Roussillonnaises XXIV",
+      "publisher": "—",
+      "publication_year": "2010",
+      "volume": null,
+      "issue": null,
+      "pages": "177-184",
+      "doi": null,
+      "isbn": null,
+      "url": "https://hal.science/hal-03470250",
+      "open_access_url": "https://hal.science/hal-03470250/document",
+      "abstract": null,
+      "languages": [
+        "fr"
+      ],
+      "related_work_ids": [
+        "ARCANA-001",
+        "ARCANA-006"
+      ],
+      "research_topics": [
+        "medieval magic",
+        "terminology",
+        "astrology"
+      ],
+      "research_contribution": "Read (head and tail). Astrological argument as a political weapon against Pedro de Luna; includes a documented debunking of a famous Gerson quotation.",
+      "citation_status": "read",
+      "verification_note": "Full text read 2026-12-10; see the corpus note.",
+      "reading_note": "scholarship/reading-notes/boudet-hal-corpus-2026-12-10.md",
+      "secondary_reading": null,
+      "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000022",
+      "title": "Miscellanées magico-scientifiques en Italie au Quattrocento : l'exemple du manuscrit Paris, BnF, italien 1524",
+      "authors": [
+        "Jean-Patrice Boudet"
+      ],
+      "publication_type": "journal_article",
+      "journal": "Micrologus XXVII",
+      "publisher": "—",
+      "publication_year": "2019",
+      "volume": null,
+      "issue": null,
+      "pages": "399-428",
+      "doi": null,
+      "isbn": null,
+      "url": "https://hal.science/halshs-02071348",
+      "open_access_url": "https://hal.science/halshs-02071348/document",
+      "abstract": null,
+      "languages": [
+        "fr"
+      ],
+      "related_work_ids": [
+        "ARCANA-001",
+        "ARCANA-006"
+      ],
+      "research_topics": [
+        "medieval magic",
+        "terminology",
+        "astrology"
+      ],
+      "research_contribution": "Read (head and tail). With Moulinier-Brogi: a 1446 Milanese compilation of fifteen units by an anonymous compiler-translator, and an argument against the 'popular magic' category.",
+      "citation_status": "read",
+      "verification_note": "Full text read 2026-12-10; see the corpus note.",
+      "reading_note": "scholarship/reading-notes/boudet-hal-corpus-2026-12-10.md",
+      "secondary_reading": null,
+      "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000023",
+      "title": "Introduction [Textes et savoirs scientifiques et magiques médiévaux entre Orient et Occident]",
+      "authors": [
+        "Jean-Patrice Boudet"
+      ],
+      "publication_type": "journal_article",
+      "journal": "Cahiers de recherches médiévales et humanistes 33",
+      "publisher": "—",
+      "publication_year": "2017",
+      "volume": null,
+      "issue": null,
+      "pages": "13-15",
+      "doi": null,
+      "isbn": null,
+      "url": "https://hal.science/halshs-02090989",
+      "open_access_url": "https://hal.science/halshs-02090989/document",
+      "abstract": null,
+      "languages": [
+        "fr"
+      ],
+      "related_work_ids": [
+        "ARCANA-001",
+        "ARCANA-006"
+      ],
+      "research_topics": [
+        "medieval magic",
+        "terminology",
+        "astrology"
+      ],
+      "research_contribution": "Read in full. Programmatic: science and magic must be studied together, since ideological separations are anachronistic for the Middle Ages.",
+      "citation_status": "read",
+      "verification_note": "Full text read 2026-12-10; see the corpus note.",
+      "reading_note": "scholarship/reading-notes/boudet-hal-corpus-2026-12-10.md",
+      "secondary_reading": null,
+      "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000024",
+      "title": "Une astrologie rurale et populaire ? Le Calendrier des bergers et celui des bergères",
+      "authors": [
+        "Jean-Patrice Boudet"
+      ],
+      "publication_type": "book_chapter",
+      "journal": "Ruralités. Mélanges en l'honneur de Jean Tricard",
+      "publisher": "PULIM",
+      "publication_year": "2015",
+      "volume": null,
+      "issue": null,
+      "pages": "91-102",
+      "doi": null,
+      "isbn": null,
+      "url": "https://hal.science/hal-02487824",
+      "open_access_url": "https://hal.science/hal-02487824/document",
+      "abstract": null,
+      "languages": [
+        "fr"
+      ],
+      "related_work_ids": [
+        "ARCANA-001",
+        "ARCANA-006"
+      ],
+      "research_topics": [
+        "medieval magic",
+        "terminology",
+        "astrology"
+      ],
+      "research_contribution": "Read (head and tail). Print history of the Shepherds' Calendar, and 'popular culture is a scholarly category'.",
+      "citation_status": "read",
+      "verification_note": "Full text read 2026-12-10; see the corpus note.",
+      "reading_note": "scholarship/reading-notes/boudet-hal-corpus-2026-12-10.md",
+      "secondary_reading": null,
+      "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000025",
+      "title": "Le roi-soleil dans la France médiévale",
+      "authors": [
+        "Jean-Patrice Boudet"
+      ],
+      "publication_type": "journal_article",
+      "journal": "Micrologus 12",
+      "publisher": "—",
+      "publication_year": "2004",
+      "volume": null,
+      "issue": null,
+      "pages": "455-478",
+      "doi": null,
+      "isbn": null,
+      "url": "https://hal.science/hal-02487826",
+      "open_access_url": null,
+      "abstract": null,
+      "languages": [
+        "fr"
+      ],
+      "related_work_ids": [
+        "ARCANA-001",
+        "ARCANA-006"
+      ],
+      "research_topics": [
+        "medieval magic",
+        "terminology",
+        "astrology"
+      ],
+      "research_contribution": "NOT read: the HAL PDF download was truncated (571 KB, 'Stream has ended unexpectedly'). Retry possible; the failure was bandwidth, not permission.",
+      "citation_status": "to_obtain",
+      "verification_note": "NOT read: the HAL PDF download was truncated (571 KB, 'Stream has ended unexpectedly'). Retry possible; the failure was bandwidth, not permission. A deposit URL is recorded in 'url' as the landing notice, but the open-access full-text URL is left null: the file could not be retrieved intact, so availability is not asserted.",
+      "reading_note": "scholarship/reading-notes/boudet-hal-corpus-2026-12-10.md",
+      "secondary_reading": null,
+      "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000026",
+      "title": "Des savoirs en question sous le règne de Charles V : astrologie et sorcellerie dans le Songe de Pestilence",
+      "authors": [
+        "Jean-Patrice Boudet"
+      ],
+      "publication_type": "book_chapter",
+      "journal": "—",
+      "publisher": "—",
+      "publication_year": "2015",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "isbn": null,
+      "url": "https://hal.science/halshs-01622414",
+      "open_access_url": null,
+      "abstract": null,
+      "languages": [
+        "fr"
+      ],
+      "related_work_ids": [
+        "ARCANA-001",
+        "ARCANA-006"
+      ],
+      "research_topics": [
+        "medieval magic",
+        "terminology",
+        "astrology"
+      ],
+      "research_contribution": "NOT read: HAL PDF truncated (458 KB). No content judgement made.",
+      "citation_status": "to_obtain",
+      "verification_note": "NOT read: HAL PDF truncated (458 KB). No content judgement made. A deposit URL is recorded in 'url' as the landing notice, but the open-access full-text URL is left null: the file could not be retrieved intact, so availability is not asserted.",
+      "reading_note": "scholarship/reading-notes/boudet-hal-corpus-2026-12-10.md",
+      "secondary_reading": null,
+      "last_checked": "2026-12-10"
     }
   ],
   "metadata_verified_count": 9,
   "review_read_count": 1,
-  "reading_notes_count": 4
+  "reading_notes_count": 5
 }

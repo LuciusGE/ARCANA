@@ -20,7 +20,7 @@ Phase V layers as resources of the works they belong to.
 | 56 graph relations | the connection layer | `editorial/knowledge-graph/` |
 | 20 witnesses | collation registry | `editorial/collation/witnesses.json` |
 | Rights register, 13 rows | access and redistribution verdicts | all digital resource records point here |
-| 16 bibliography entries (editorial) + 19 publication targets (scholarship) | source layer | `sources/`, dossiers §10 |
+| 16 bibliography entries (editorial) + 26 publication targets (scholarship) | source layer | `sources/`, dossiers §10 |
 
 ## 3. Status of the translation
 

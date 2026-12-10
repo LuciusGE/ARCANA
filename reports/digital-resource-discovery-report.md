@@ -56,5 +56,5 @@ would succeed. It is recorded because the next reviewer needs to know which rout
 6. British Library: confirm whether Sloane 3648 / Harley 3469 have viewer pages at all.
 7. Wellcome: the item licence panel behind the catalogue API.
 8. NLI: any Zohar witness record.
-9. OpenAlex/Crossref: verify DOIs for the 19 publication targets.
+9. OpenAlex/Crossref: verify DOIs for the 26 publication targets.
 10. Warburg Institute: its manuscript and rare-book digital provision.

@@ -1,8 +1,8 @@
 {
   "$schema_version": "1.0.0",
   "generated": "2026-12-10",
-  "term_count": 20,
-  "policy_note": "Definitions marked 'conjectural' are working definitions drafted from standard lexicographic knowledge; the cited dictionaries are recorded as 'to_obtain' and have not been consulted in this project. Verify before any of them is quoted as authority.",
+  "term_count": 33,
+  "policy_note": "Definitions marked 'conjectural' are working definitions drafted from lexicographic knowledge whose sources are recorded as to_obtain. Terms TERM-000021 to TERM-000033 are 'strongly_supported': their period senses come from a peer-reviewed article read in full (BIB-000017), which quotes the editions and manuscripts. None is 'verified', because ARCANA has not read the manuscripts those quotations come from.",
   "terms": [
     {
       "term_id": "TERM-000001",
@@ -585,6 +585,388 @@
         "BIB-000013"
       ],
       "certainty": "conjectural",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000021",
+      "original_form": "magie",
+      "normalized_form": "magie",
+      "original_language": "frm",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "魔法（名词）",
+      "english_preferred_label": "magic (noun)",
+      "alternative_labels": [],
+      "categories": [
+        "ritual_magic",
+        "medieval_scholastic"
+      ],
+      "historical_meaning": "The noun does not exist in medieval French; magia is likewise quasi-absent before the end of the 15th century. The concept is carried by the adjective 'magique', often substantivised.",
+      "contextual_meaning": null,
+      "linguistic_origin": "Latin magia, from Greek mageia",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000017"
+      ],
+      "certainty": "strongly_supported",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000022",
+      "original_form": "magique",
+      "normalized_form": "magique",
+      "original_language": "frm",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "魔法的（形容词，可名词化）",
+      "english_preferred_label": "magical",
+      "alternative_labels": [],
+      "categories": [
+        "ritual_magic",
+        "medieval_scholastic"
+      ],
+      "historical_meaning": "Attested from the 12th century and omnipresent; like Latin magica it can take substantival value. Évrart de Conty (c. 1400) divides the 'art magique' into a spiritual part (properly 'nigromance') and a natural part (properly 'magique').",
+      "contextual_meaning": null,
+      "linguistic_origin": "Latin magica",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000017"
+      ],
+      "certainty": "strongly_supported",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000023",
+      "original_form": "nigromance",
+      "normalized_form": "nigromance",
+      "original_language": "frm",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "巫术／召灵术",
+      "english_preferred_label": "necromancy, nigromancy",
+      "alternative_labels": [],
+      "categories": [
+        "ritual_magic",
+        "demonology",
+        "medieval_scholastic"
+      ],
+      "historical_meaning": "At least two senses: etymologically, divination by invoking the dead (Songe du vergier, 1378); more frequently, a magical and divinatory art based on the invocation of demons (Oresme, Livre de divinacions, c. 1356; Jean Tinctor, c. 1460-67). Illegitimate by essence, being opposed to divine omnipotence.",
+      "contextual_meaning": null,
+      "linguistic_origin": "medieval Latin nigromantia, a blend of niger with Greek manteia",
+      "source_work_ids": [
+        "ARCANA-001"
+      ],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000017"
+      ],
+      "certainty": "strongly_supported",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000024",
+      "original_form": "incantacion",
+      "normalized_form": "incantacion",
+      "original_language": "frm",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "咒语（可为中性或褒义）",
+      "english_preferred_label": "incantation",
+      "alternative_labels": [],
+      "categories": [
+        "ritual_magic",
+        "religious_terminology"
+      ],
+      "historical_meaning": "Not necessarily pejorative: following Urso of Salerno, its effect depends on 'la vertu de la foy et du merite de l'enchanteour et de l'enchanté'.",
+      "contextual_meaning": null,
+      "linguistic_origin": "Latin incantatio",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000017"
+      ],
+      "certainty": "strongly_supported",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000025",
+      "original_form": "enchantement",
+      "normalized_form": "enchantement",
+      "original_language": "frm",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "附魔／魅惑（褒贬两可）",
+      "english_preferred_label": "enchantment",
+      "alternative_labels": [],
+      "categories": [
+        "ritual_magic",
+        "magical_symbol"
+      ],
+      "historical_meaning": "Equivocal, and able to be laudatory: Jean d'Antioche's translation of the Otia imperialia applies it to Virgil's bronze fly at Naples, a talisman of such virtue that no fly could enter the city.",
+      "contextual_meaning": null,
+      "linguistic_origin": "Latin incantamentum",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000017"
+      ],
+      "certainty": "strongly_supported",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000026",
+      "original_form": "fascinacion",
+      "normalized_form": "fascinacion",
+      "original_language": "frm",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "蛊惑",
+      "english_preferred_label": "fascination",
+      "alternative_labels": [],
+      "categories": [
+        "ritual_magic",
+        "demonology"
+      ],
+      "historical_meaning": "The disturbance or bewilderment of a person or animal caused by a fascinum, i.e. an enchantment or spell.",
+      "contextual_meaning": null,
+      "linguistic_origin": "Latin fascinatio, from fascinum",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000017"
+      ],
+      "certainty": "strongly_supported",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000027",
+      "original_form": "ligacion",
+      "normalized_form": "ligacion",
+      "original_language": "frm",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "系缚（以束缚施术）",
+      "english_preferred_label": "ligation",
+      "alternative_labels": [],
+      "categories": [
+        "ritual_magic"
+      ],
+      "historical_meaning": "A magical constraint worked notably by binding objects together, by which the will or a bodily function of the victim is suspended.",
+      "contextual_meaning": null,
+      "linguistic_origin": "Latin ligatio",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000017"
+      ],
+      "certainty": "strongly_supported",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000028",
+      "original_form": "prestige",
+      "normalized_form": "prestige",
+      "original_language": "frm",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "幻术（魔鬼所致幻象）",
+      "english_preferred_label": "prestige, illusion",
+      "alternative_labels": [],
+      "categories": [
+        "ritual_magic",
+        "demonology"
+      ],
+      "historical_meaning": "From Latin praestigium; in this period it designates principally an illusion caused by a spell of diabolical origin (Laurent Pignon, Contre les devineurs, 1411). The modern sense of 'prestige' is later and unrelated.",
+      "contextual_meaning": null,
+      "linguistic_origin": "Latin praestigium",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000017"
+      ],
+      "certainty": "strongly_supported",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000029",
+      "original_form": "sortilege",
+      "normalized_form": "sortilege",
+      "original_language": "frm",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "咒术／行咒",
+      "english_preferred_label": "sortilege",
+      "alternative_labels": [],
+      "categories": [
+        "ritual_magic",
+        "religious_terminology"
+      ],
+      "historical_meaning": "Laurent Pignon's apologetic definition: making certain signs on persons or beasts, or saying words that have no meaning in order to cure illnesses, or giving written brevez to be carried, whose characters are unknown and of no efficacy save the bad faith of those who give and write them.",
+      "contextual_meaning": null,
+      "linguistic_origin": "Latin sortilegium, from sors",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000017"
+      ],
+      "certainty": "strongly_supported",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000030",
+      "original_form": "charme",
+      "normalized_form": "charme",
+      "original_language": "frm",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "咒／咒语",
+      "english_preferred_label": "charm",
+      "alternative_labels": [],
+      "categories": [
+        "ritual_magic"
+      ],
+      "historical_meaning": "From Latin carmen (song, verse, spell-formula); 'charmer' is to pronounce a magical formula held to change the natural order, used defensively or curatively. The registers of 1444 and 1442 show it in ordinary lay use.",
+      "contextual_meaning": null,
+      "linguistic_origin": "Latin carmen",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000017"
+      ],
+      "certainty": "strongly_supported",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000031",
+      "original_form": "brevet",
+      "normalized_form": "brevet",
+      "original_language": "frm",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "书面护符",
+      "english_preferred_label": "written charm (brevet)",
+      "alternative_labels": [],
+      "categories": [
+        "ritual_magic",
+        "magical_symbol"
+      ],
+      "historical_meaning": "A written document held to have protective value, used in peril of death, notably at childbirth. A Parlement de Paris case of 1442 tries to distinguish good from bad brevets.",
+      "contextual_meaning": null,
+      "linguistic_origin": "Old French bref, from Latin brevis",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000017"
+      ],
+      "certainty": "strongly_supported",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000032",
+      "original_form": "gramaire",
+      "normalized_form": "gramaire",
+      "original_language": "frm",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "魔法书（俗语称谓）",
+      "english_preferred_label": "grimoire (as the unlearned called it)",
+      "alternative_labels": [],
+      "categories": [
+        "ritual_magic",
+        "manuscript_terminology"
+      ],
+      "historical_meaning": "In the Second Lucidaire (14th c.), 'gramaire' is synonymous with grimoire, the book of magic: 'que la simple gent appellent le gramaire'. Not the school subject.",
+      "contextual_meaning": null,
+      "linguistic_origin": "Latin grammatica, by a shift of sense",
+      "source_work_ids": [
+        "ARCANA-001"
+      ],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000017"
+      ],
+      "certainty": "strongly_supported",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000033",
+      "original_form": "caraux",
+      "normalized_form": "caraux",
+      "original_language": "frm",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "圆形符咒操作／刻符",
+      "english_preferred_label": "caraux (ritual circles/figures)",
+      "alternative_labels": [],
+      "categories": [
+        "ritual_magic",
+        "magical_symbol"
+      ],
+      "historical_meaning": "Found in Godefroy and in the FEW (s.v. caragius). Legitimate only within an imaginative frame -- romance, or when the operator is Solomon, who is said to have enclosed a demon in a ring 'par conjurement et par karaudes' (Jean de Vignay, c. 1330). Otherwise a harmful sortilege.",
+      "contextual_meaning": null,
+      "linguistic_origin": "obscure; cf. FEW II-1, 354a caragius",
+      "source_work_ids": [
+        "ARCANA-001"
+      ],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000017"
+      ],
+      "certainty": "strongly_supported",
       "review_status": "pending"
     }
   ]

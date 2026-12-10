@@ -14,11 +14,11 @@
 | Machine drafts | 0 |
 | Human-corrected transcriptions | 0 |
 | Translated segments (demonstration only) | 4 |
-| Glossary terms | 20 |
+| Glossary terms | 33 |
 | Knowledge-graph entities / relations | 62 / 56 |
 | Witnesses registered | 20 |
 | Variants recorded | 0 |
-| Bibliography entries read by the project | 1 |
+| Bibliography entries read by the project | 6 |
 
 ## 2. Asset classes
 
@@ -26,7 +26,7 @@
 |---|---|---|
 | **A Core** | work ids, metadata, rights system, source records, schemas | sound; 20 works registered |
 | **B Digital** | 13 object records, 205 indexed pages, 5 inspected images, 0 committed files | thin but honest |
-| **C Scholarly** | 4 translated segments, 4 annotations, 20 terms, 56 relations, 19 publication targets (0 read) | seed level |
+| **C Scholarly** | 4 translated segments, 4 annotations, 20 terms, 56 relations, 26 publication targets (0 read) | seed level |
 | **D Infrastructure** | 4 validators + 2 report generators + 3 CI workflows | in service |
 
 ## 3. The conclusion the audit forces

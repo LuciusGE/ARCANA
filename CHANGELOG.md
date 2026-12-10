@@ -14,6 +14,27 @@ project releases.
 
 ## [Unreleased]
 
+### Read — 2026-12-10 (later): the rest of Boudet's open full texts
+
+HAL holds 132 Boudet records; **eight** have a full-text file. One was read earlier today; of the remaining seven,
+**five were read** and **two were downloaded but arrived truncated** and are marked `to_obtain` rather than summarised.
+
+- **`hal-03388348`** (2021, *Ad placitum*, pp. 97–104), read in full, and the most useful thing found today: the noun
+  *magie* **does not exist in medieval French**, while the adjective *magique* is everywhere from the 12th century;
+  Évrart de Conty's c. 1400 division of the magical art into a spiritual part (*nigromance*) and a natural part
+  (*magique*); *nigromance* in two senses (necromancy proper, and demon-invoking magic); and the vernacular vocabulary
+  this project had been missing — *incantacion*, *enchantement* (laudatory when Virgil's bronze fly is meant),
+  *fascinacion*, *ligacion*, *prestige*, *sortilege*, *charme*, *brevet*, *gramaire* = grimoire, *caraux*.
+  **Thirteen `frm` terms added** (`TERM-000021`–`000033`), all `strongly_supported`, none `verified` — the senses come from a
+  peer-reviewed article quoting editions, not from manuscripts ARCANA has read.
+- **`hal-03470250`**, **`halshs-02071348`**, **`halshs-02090989`**, **`hal-02487824`**: read (head and tail, one in full).
+  Astrological argument as a political weapon against Pedro de Luna, with a documented debunking of a famous Gerson
+  quotation; a 1446 Milanese compilation arguing against the "popular magic" category; the methodological claim that
+  science and magic must be studied together; and the print history of the Shepherds' Calendar.
+- **`hal-02487826`** and **`halshs-01622414`**: PDFs truncated at 571 KB and 458 KB. Not read, not summarised, and their
+  `open_access_url` set to null — the file could not be retrieved intact, so availability is not asserted.
+- `read_count` is now **6**; `publication_count` 26; glossary 20 → **33 terms**.
+
 ### Read — 2026-12-10: the first text actually read, and it is Boudet
 
 Boudet's *Entre science et nigromance* remains unobtainable (OpenEdition times out, the archive mirror unavailable,

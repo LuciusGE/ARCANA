@@ -1,7 +1,7 @@
 {
   "$schema_version": "1.0.0",
   "generated": "2026-12-10",
-  "entry_count": 16,
+  "entry_count": 17,
   "entries": [
     {
       "source_id": "BIB-000001",
@@ -338,6 +338,27 @@
       "accessed_at": "2026-12-10",
       "rights_note": null,
       "notes": "Read by the project on 2026-12-10."
+    },
+    {
+      "source_id": "BIB-000017",
+      "title": "Boudet, « Sur quelques mots clefs du vocabulaire de la magie en français médiéval », dans Ad placitum. Pour Irène Rosier-Catach, t. I (Aracne, 2021), p. 97-104",
+      "author": "Jean-Patrice Boudet",
+      "editor": null,
+      "publisher": "Aracne editrice",
+      "publication_place": "Canterano",
+      "publication_year": "2021",
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": "97-104",
+      "doi": null,
+      "isbn": null,
+      "url": "https://hal.science/hal-03388348",
+      "accessed_at": "2026-12-10",
+      "source_type": "scholarly_publication",
+      "citation_status": "read",
+      "rights_note": "Author deposit on HAL under HAL authorisation.",
+      "notes": "Read in full 2026-12-10 (19,705 characters). Grounds the frq-medieval terms TERM-000021 to TERM-000033."
     }
   ]
 }
