@@ -1,10 +1,9 @@
 # ARCANA
 
-### The Open Digital Library of Esoteric Manuscripts
-### 开放神秘学数字典籍计划
+### The Esoteric Manuscripts & Scholarship Research Atlas
+### 神秘学历史文献与学术研究知识库
 
-**现名 / Current name:** ARCANA — The Esoteric Manuscripts & Scholarship Research Atlas
-**中文名:** ARCANA — 神秘学历史文献与学术研究知识库
+*Formerly described as "The Open Digital Library of Esoteric Manuscripts" / 原称「开放神秘学数字典籍计划」——that framing was superseded on 2026-12-10 and is kept only as history.*
 
 > **2026-12-10 · Phase V 战略转型。** 项目重心已从「自行数字化与翻译」转为「系统发现、核实与关联
 > 全球已有的数字化资源与学术研究」。四个阶段的全部成果保留，并被重新定位为本图集所索引的资源。
