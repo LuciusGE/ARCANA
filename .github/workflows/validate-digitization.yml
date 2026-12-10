@@ -1,0 +1,77 @@
+name: Validate digitization
+
+# Phase III gate: manifests, state consistency, and the rules that keep the
+# pipeline honest.
+#
+# What this does NOT do:
+#   * fetch anything from a library;
+#   * run OCR or HTR (no engine is installed in CI, and this job must not depend
+#     on a commercial AI service to pass);
+#   * validate external URLs (network flakiness must not block a structural PR).
+#
+# A green run means: the manifests agree with each other and with the rights
+# register, no state is claimed beyond what the files support, and no scan has
+# been committed. It does not mean any text is correct.
+
+on:
+  push:
+    branches: [main, "digitization/**"]
+  pull_request:
+    paths:
+      - "digitization/**"
+      - "manuscripts/**"
+      - "rights/register/**"
+      - "catalog/**"
+      - ".github/workflows/validate-digitization.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-digitization-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  manifests:
+    name: Manifests, state consistency, rights linkage
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install validation dependencies
+        # Pinned. jsonschema validates the manifests; Pillow is not installed
+        # because no image is committed, so inspect_images.py is not run here.
+        run: |
+          python3 -m pip install --disable-pip-version-check --quiet \
+            "jsonschema==4.26.0"
+
+      - name: Validate digitization manifests
+        run: python3 digitization/scripts/validate_manifest.py --strict
+
+      - name: Check generated reports and dashboard are current
+        # The dashboard and reports are derived from the manifests. If they are
+        # stale, a reader is looking at numbers that no manifest supports.
+        run: python3 digitization/scripts/generate_reports.py --check
+
+      - name: Validate any committed TEI
+        run: |
+          if compgen -G "manuscripts/**/transcription/*.xml" > /dev/null; then
+            python3 digitization/scripts/validate_tei.py manuscripts/**/transcription/*.xml
+          else
+            echo "No TEI files present — nothing to validate (this is expected: no transcription exists)."
+          fi
+
+      - name: Print machine-readable report on failure
+        if: failure()
+        run: python3 digitization/scripts/validate_manifest.py --json || true

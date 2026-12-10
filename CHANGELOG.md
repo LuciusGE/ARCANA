@@ -14,6 +14,44 @@ project releases.
 
 ## [Unreleased]
 
+### Added — Phase III (2026-12-10)
+
+**Digitization infrastructure (`digitization/`)**
+- `DIGITIZATION_POLICY.md`: the processing gate (rights row per object, per act), source hierarchy,
+  file-handling rules, the four transcription layers, the five verification statuses, and eleven
+  explicit prohibitions.
+- `PIPELINE_OVERVIEW.md`: thirteen stages (S0 discovery → S13 publication), an earned-transition state
+  machine, and the recorded stop point for every object.
+- `acquisition/`: protocol (identify → check permission → log → fetch), source register (9 sources with
+  observed reachability), acquisition log (6 attempts, 4 successful).
+- `manifests/`: object manifest (12 objects), page manifest (53 pages indexed for one object, 3
+  inspected), page-manifest schema, and a checksum file.
+- `image-processing/`: preprocessing policy and a full parameter set with `applied_to: []` — no image
+  has been processed, and the file says why each operation would be used.
+- `transcription/`: the four-layer standard, diplomatic conventions for the pipeline, and a
+  normalization policy whose constraint is reversibility.
+- `models/`: model register (six records, all `processing_mode: not_run`) and the tool comparison.
+- `quality-control/`: CER/WER policy with explicit comparison modes, a 13-category error taxonomy
+  built for this corpus (abbreviation marks, sigilla, mixed script, hand confusion), and an
+  evaluation-report convention with no reports yet.
+- `scripts/`: seven working tools, each tested against real or fixture input.
+- `.github/workflows/validate-digitization.yml`: 1365 checks covering manifest consistency, state
+  claims, rights linkage, no-committed-images, file size and secret patterns.
+
+### Phase III findings worth recording
+- **No OCR/HTR engine exists in the build environment** and none could be installed (no tesseract, no
+  package manager, no compiled wheels obtainable). No machine draft, CER or WER was produced, and no
+  tool was compared on this corpus's own pages. Recorded as `MODEL-0006` rather than glossed over.
+- **The project's own pilot could not be digitized**: `gallica.bnf.fr` returns HTTP 403 for the object
+  page and for `/iiif/ark:/12148/…/manifest.json`. The pilot remains `rights_blocked` at acquisition.
+- **A substitute object was carried to S7**: BSB Clm 30010, IIIF v2 manifest read (53 canvases;
+  metadata `14. Jh.`, `20 Bl. - Pergament`, `21 x 15 cm`), three pages fetched at 1200 px, checksummed
+  and inspected (867×1199, 848×1199, 848×1199, RGB JPEG), all 53 canvases indexed.
+- **53 canvases against 20 described leaves (40 sides)** is an unexplained surplus of 13 images,
+  recorded as a discrepancy rather than resolved by assuming targets and covers.
+- **No image is committed.** Three files exist only in an ephemeral working directory, with their
+  SHA-256 values recorded so a re-acquisition can be compared byte for byte.
+
 ### Added — Phase II (2026-12-09)
 
 **Rights review system (`rights/`)**

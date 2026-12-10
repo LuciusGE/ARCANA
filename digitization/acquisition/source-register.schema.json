@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/LuciusGE/ARCANA/digitization/acquisition/source-register.schema.json",
+  "title": "ARCANA Source Register",
+  "description": "The institutions and platforms ARCANA may approach for files, what each can deliver, and what was actually reachable. This is a source inventory, not a rights determination: permission lives in rights/register/rights-register.json and is evaluated per object.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["$schema_version", "generated", "source_count", "sources"],
+  "properties": {
+    "$schema_version": { "type": "string", "const": "1.0.0" },
+    "generated": { "type": "string", "format": "date" },
+    "source_count": { "type": "integer", "minimum": 0 },
+    "description": { "type": "string" },
+    "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_id",
+        "name",
+        "portal",
+        "source_type",
+        "iiif_version",
+        "terms_url",
+        "terms_read_on",
+        "reachable_2026_12_10",
+        "objects_acquired",
+        "notes"
+      ],
+      "properties": {
+        "source_id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+        "name": { "type": "string", "minLength": 1 },
+        "portal": { "type": "string", "format": "uri" },
+        "source_type": {
+          "type": "string",
+          "enum": ["national_library", "university_library", "monastic_library", "consortium", "aggregator", "api", "other"],
+          "description": "'aggregator' sources are pointers, never rights bases: their terms govern their own copies, not the holder's files."
+        },
+        "country": { "type": ["string", "null"], "pattern": "^[A-Z]{2}$" },
+        "iiif_version": { "type": "string", "enum": ["2", "3", "2+3", "none", "unknown"] },
+        "iiif_manifest_pattern": { "type": ["string", "null"], "description": "Documented pattern, only if observed in a real response. Never invented from a plausible-looking URL shape." },
+        "terms_url": { "type": ["string", "null"], "format": "uri" },
+        "terms_read_on": { "type": ["string", "null"], "format": "date" },
+        "bulk_access": { "type": "string", "enum": ["api", "iiif", "download_form", "manual", "none_known", "unknown"] },
+        "reachable_2026_12_10": {
+          "type": "string",
+          "enum": ["yes", "partial", "no_403", "no_timeout", "no_challenge"],
+          "description": "Observed reachability from the machine that performed the audit. A property of this network, not of the institution."
+        },
+        "objects_acquired": { "type": "integer", "minimum": 0 },
+        "notes": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

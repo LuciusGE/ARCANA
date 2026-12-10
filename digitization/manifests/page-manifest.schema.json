@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/LuciusGE/ARCANA/digitization/manifests/page-manifest.schema.json",
+  "title": "ARCANA Page Manifest",
+  "description": "Page-level index for every digitized object. Three identifiers are kept separate and never substituted for one another: the scan sequence (position in delivered order), the institutional label (a folio number, plate number or scan counter, verbatim) and the ARCANA page id (stable internal identifier). Treating a scan sequence as a folio number produces citations no reader can follow, so folio_label is null when unknown rather than derived.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["$schema_version", "generated", "objects"],
+  "properties": {
+    "$schema_version": { "type": "string", "const": "1.0.0" },
+    "generated": { "type": "string", "format": "date" },
+    "objects": { "type": "array", "items": { "$ref": "#/$defs/objectPages" } }
+  },
+  "$defs": {
+    "objectPages": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["object_id", "page_count", "pages_source", "pages"],
+      "properties": {
+        "object_id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+        "page_count": { "type": ["integer", "null"], "minimum": 0, "description": "Number of pages in the page index. Null when the object cannot be enumerated (for example, no manifest obtained)." },
+        "pages_source": { "type": "string", "enum": ["iiif_manifest_v2", "iiif_manifest_v3", "pdf", "image_sequence", "none"], "description": "Where the order came from. 'none' means the object could not be enumerated and pages is empty." },
+        "count_discrepancy_note": { "type": ["string", "null"], "description": "How the count relates to the catalogue's physical extent, and what remains unexplained." },
+        "pages": { "type": "array", "items": { "$ref": "#/$defs/page" } }
+      }
+    },
+    "page": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "page_id",
+        "sequence_number",
+        "source_canvas_id",
+        "source_image_url",
+        "folio_label",
+        "image_width",
+        "image_height",
+        "image_quality",
+        "ocr_status",
+        "htr_status",
+        "transcription_status",
+        "human_review_status"
+      ],
+      "properties": {
+        "page_id": { "type": "string", "pattern": "^p[0-9]{4}$", "description": "ARCANA page id, assigned once from sequence position. Stable for the life of the object." },
+        "sequence_number": { "type": "integer", "minimum": 1, "description": "Position in the delivered order. Never a folio number." },
+        "source_canvas_id": { "type": ["string", "null"], "description": "IIIF canvas @id, verbatim." },
+        "source_image_url": { "type": ["string", "null"], "description": "Image resource URL from the manifest (the full-resolution service URL), not the substituted size request actually fetched." },
+        "institution_label": { "type": ["string", "null"], "description": "Label as delivered, verbatim, e.g. '(0001)'. Often a scan counter." },
+        "folio_label": { "type": ["string", "null"], "description": "Folio or page as written on the object, only when established by inspection. Null when unknown. Never derived from sequence_number." },
+        "printed_page_number": { "type": ["string", "null"] },
+        "image_width": { "type": ["integer", "null"], "minimum": 1, "description": "Width of the delivered full-resolution canvas image, from the manifest." },
+        "image_height": { "type": ["integer", "null"], "minimum": 1 },
+        "delivered_width": { "type": ["integer", "null"], "description": "Width of the bytes actually fetched, which may be a size-restricted derivative of the canvas." },
+        "delivered_height": { "type": ["integer", "null"] },
+        "image_format": { "type": ["string", "null"] },
+        "image_quality": {
+          "type": "string",
+          "enum": ["excellent", "good", "acceptable", "poor", "unusable", "not_inspected"],
+          "description": "'not_inspected' is the honest default for pages indexed from a manifest but never fetched. An unusable page is recorded, never deleted."
+        },
+        "source_checksum": { "type": ["string", "null"], "pattern": "^[a-f0-9]{64}$", "description": "SHA-256 of the bytes actually received. Null when the page was indexed but not fetched." },
+        "layout_type": { "type": ["string", "null"], "enum": ["single_column", "double_column", "multi_column", "circular", "tabular", "image_dominant", "mixed", null] },
+        "hand_id": { "type": ["string", "null"] },
+        "language": { "type": ["string", "null"] },
+        "script": { "type": ["string", "null"] },
+        "ocr_status": { "type": "string", "enum": ["not_started", "done", "failed"] },
+        "htr_status": { "type": "string", "enum": ["not_started", "done", "failed"] },
+        "transcription_status": {
+          "type": "string",
+          "enum": ["not_started", "machine_draft", "machine_reviewed", "human_corrected", "human_verified", "scholarly_reviewed"]
+        },
+        "human_review_status": {
+          "type": "string",
+          "enum": ["none", "partial", "complete"],
+          "description": "'complete' requires a named reviewer in the object's review record; CI rejects a claim without one."
+        },
+        "tei_reference": { "type": ["string", "null"] },
+        "page_xml_reference": { "type": ["string", "null"] },
+        "notes": { "type": ["string", "null"] }
+      }
+    }
+  }
+}

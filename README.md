@@ -240,6 +240,7 @@ ARCANA/
 │   └── editions/             object-level index (printings, witnesses, digital objects)
 ├── rights/                    rights review system and register (one row per object)
 ├── manuscripts/               one folder per physical object
+├── digitization/              Phase III: acquisition, manifests, transcription, QC
 │   └── clavicula-salomonis-bnf14783/   ← pilot record
 ├── research/                  contextual studies, terminology, bibliography, comparison
 ├── documentation/             the project's own methodology, in full

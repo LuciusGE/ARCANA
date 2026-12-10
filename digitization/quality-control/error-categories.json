@@ -1,0 +1,125 @@
+{
+  "$schema_version": "1.0.0",
+  "generated": "2026-12-10",
+  "description": "Error taxonomy for transcription quality control. The first seven categories are generic OCR/HTR failures; the last six exist because this corpus is not generic. Every category is countable, because 'CER 14%' tells a reviewer nothing while 'abbreviation marks wrong in 41% of cases' tells them where to look.",
+  "categories": [
+    {
+      "id": "substitution",
+      "name": "Character substitution",
+      "name_zh": "字符替换",
+      "scope": "A character the engine read as a different character.",
+      "severity": "varies",
+      "example_source": null,
+      "note": "Confusion pairs to watch in this corpus: c/t, n/u, i/j, u/v, s/f (long s read as f), rn/m."
+    },
+    {
+      "id": "insertion",
+      "name": "Inserted text",
+      "name_zh": "衍文",
+      "scope": "Characters or words produced that are not on the page — the most dangerous class, because the text reads well.",
+      "severity": "critical",
+      "example_source": null,
+      "note": "Includes hallucinated words in illegible passages. Counted separately from substitution because a text with insertions is unreliable in a way a text with substitutions is not."
+    },
+    {
+      "id": "deletion",
+      "name": "Omitted text",
+      "name_zh": "脱文",
+      "scope": "Text on the page that the engine omitted, including whole lines.",
+      "severity": "critical",
+      "example_source": null,
+      "note": "Whole-line omission is common and invisible in a CER computed over a page."
+    },
+    {
+      "id": "line_boundary",
+      "name": "Line boundary error",
+      "name_zh": "行界错误",
+      "scope": "Lines merged, split, or assembled in the wrong order.",
+      "severity": "major",
+      "example_source": null,
+      "note": null
+    },
+    {
+      "id": "reading_order",
+      "name": "Reading order error",
+      "name_zh": "阅读顺序错误",
+      "scope": "Correct characters in the wrong sequence, typically through a multi-column or circular layout.",
+      "severity": "major",
+      "example_source": null,
+      "note": "Produces high character accuracy and meaningless text."
+    },
+    {
+      "id": "page_boundary",
+      "name": "Page boundary error",
+      "name_zh": "页码/页界错误",
+      "scope": "Text assigned to the wrong page; page break misplaced.",
+      "severity": "major",
+      "example_source": null,
+      "note": "Breaks every citation downstream."
+    },
+    {
+      "id": "punctuation",
+      "name": "Punctuation",
+      "name_zh": "标点",
+      "scope": "Periods, virgules, strokes and paragraph marks inserted, dropped or substituted.",
+      "severity": "minor",
+      "example_source": null,
+      "note": "A diplomatic text's punctuation is evidence; modernising it silently is a defect."
+    },
+    {
+      "id": "abbreviation_mark",
+      "name": "Abbreviation mark misread",
+      "name_zh": "缩写符号误识",
+      "scope": "The mark itself identified wrongly — a suspension stroke read as a tilde, a barred p read as a plain p.",
+      "severity": "critical",
+      "example_source": "documentation/transcription-guidelines.md §3.2",
+      "note": "The highest-value category in this corpus: it changes the word, and the same mark recurs hundreds of times per manuscript."
+    },
+    {
+      "id": "abbreviation_expansion",
+      "name": "Abbreviation expanded wrongly or silently",
+      "name_zh": "缩写展开错误或未标注",
+      "scope": "The mark was seen but resolved to the wrong word, or resolved without a marker.",
+      "severity": "critical",
+      "example_source": null,
+      "note": "Silent expansion is a policy violation, not just an error: p[er] may not become per."
+    },
+    {
+      "id": "sigillum",
+      "name": "Sigillum or diagram mishandled",
+      "name_zh": "印记/图形处理不当",
+      "scope": "A drawn figure encoded as characters, or dropped entirely, or described without a page reference.",
+      "severity": "critical",
+      "example_source": "documentation/transcription-guidelines.md §3.3",
+      "note": "In a ritual manual the figure may be the operative content. Encoding it as 'OOOO' is not a small error."
+    },
+    {
+      "id": "mixed_script",
+      "name": "Mixed-script error",
+      "name_zh": "混用文字体系错误",
+      "scope": "Hebrew or Arabic material transliterated, reversed, or flattened into Latin characters; bidirectional text mis-ordered.",
+      "severity": "major",
+      "example_source": null,
+      "note": "A rendering problem must not be solved by reversing characters in the file."
+    },
+    {
+      "id": "marginalia",
+      "name": "Marginalia misplaced or lost",
+      "name_zh": "边注错位或丢失",
+      "scope": "Marginal or interlinear material appended to the body text, or omitted.",
+      "severity": "major",
+      "example_source": null,
+      "note": "Marginalia are often added by later hands and are separately datable."
+    },
+    {
+      "id": "hand_confusion",
+      "name": "Hand attribution error",
+      "name_zh": "笔迹归属错误",
+      "scope": "A change of hand not detected, or two hands merged into one.",
+      "severity": "major",
+      "example_source": null,
+      "note": "Affects dating, provenance and any palaeographic argument built on the file."
+    }
+  ],
+  "reporting_rule": "Every evaluation report gives a count per category, not only a total. A category with zero counts is reported as zero rather than omitted, because an omitted category is indistinguishable from an unmeasured one."
+}

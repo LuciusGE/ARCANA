@@ -1,0 +1,111 @@
+{
+  "$schema_version": "1.0.0",
+  "generated": "2026-12-10",
+  "description": "Operation set for image preprocessing. Every operation is recorded whether or not it has been applied; 'applied_to' lists the objects where it actually was. No operation has been applied to any object as of 2026-12-10, which is a statement about the corpus, not an unfinished template.",
+  "policy": "digitization/image-processing/preprocessing-policy.md",
+  "operations": [
+    {
+      "operation_id": "orient",
+      "name": "Orientation detection",
+      "parameter": "auto_detect",
+      "value": "osd",
+      "reason": "Rotation must precede deskew; a mis-oriented page double-interpolates if the order is reversed.",
+      "output_class": "scholarly_derivative",
+      "applied_to": [],
+      "tool": null,
+      "tool_version": null
+    },
+    {
+      "operation_id": "deskew",
+      "name": "Deskew",
+      "parameter": "max_angle_degrees",
+      "value": 5.0,
+      "reason": "Angles above ~5 degrees usually indicate the page edge was mis-detected, so the correction masks a segmentation error rather than fixing a scan.",
+      "output_class": "scholarly_derivative",
+      "applied_to": [],
+      "tool": null,
+      "tool_version": null
+    },
+    {
+      "operation_id": "border",
+      "name": "Page area / border analysis",
+      "parameter": "method",
+      "value": "projection_profile",
+      "reason": "Measurable and reproducible; avoids the arbitrary thresholds of edge-detection heuristics on stained parchment.",
+      "output_class": "scholarly_derivative",
+      "applied_to": [],
+      "tool": null,
+      "tool_version": null
+    },
+    {
+      "operation_id": "crop",
+      "name": "Crop to page area",
+      "parameter": "margin_keep_percent",
+      "value": 2.0,
+      "reason": "A small margin is retained because trimming to the text block destroys marginalia, signatures and evidence of trimming. Crop is always a derivative.",
+      "output_class": "scholarly_derivative",
+      "applied_to": [],
+      "tool": null,
+      "tool_version": null
+    },
+    {
+      "operation_id": "tone",
+      "name": "Tone and contrast",
+      "parameter": "mode",
+      "value": "linear_stretch_percentile",
+      "reason": "Auto-contrast clips highlights on foxed paper. A percentile stretch with recorded endpoints is reversible in the record even though the pixels are not.",
+      "output_class": "scholarly_derivative",
+      "applied_to": [],
+      "tool": null,
+      "tool_version": null
+    },
+    {
+      "operation_id": "denoise",
+      "name": "Denoise",
+      "parameter": "strength",
+      "value": 0,
+      "reason": "Applied only where noise measurably hurts recognition; at default strength it erases fine pen strokes and the hair-side texture of parchment.",
+      "output_class": "engine_derivative",
+      "applied_to": [],
+      "tool": null,
+      "tool_version": null
+    },
+    {
+      "operation_id": "binarize",
+      "name": "Binarisation",
+      "parameter": "algorithm",
+      "value": "sauvola",
+      "reason": "Local thresholding tolerates uneven lighting across a photographed page better than global Otsu. Output is an engine derivative and is never the reference image.",
+      "output_class": "engine_derivative",
+      "applied_to": [],
+      "tool": null,
+      "tool_version": null
+    },
+    {
+      "operation_id": "split",
+      "name": "Split double-page spread",
+      "parameter": "gutter_detection",
+      "value": "manual_review_required",
+      "reason": "Automatic gutter detection fails on tight bindings, and a wrong split silently renumbers every page after it.",
+      "output_class": "scholarly_derivative",
+      "applied_to": [],
+      "tool": null,
+      "tool_version": null
+    },
+    {
+      "operation_id": "rescale",
+      "name": "Rescale for engine input",
+      "parameter": "long_edge_px",
+      "value": 2000,
+      "reason": "Many HTR models expect a bounded input size. Rescaling downward never adds detail, so it is only used for the engine copy, never for the scholarly one.",
+      "output_class": "engine_derivative",
+      "applied_to": [],
+      "tool": null,
+      "tool_version": null
+    }
+  ],
+  "notes": [
+    "No operation has been applied to any object. The three inspected BSB pages are size-restricted access derivatives (867-848 x 1199 px from 1963 x 2715 canvases) and are not transcribable at that resolution, which is a reason to request larger images, not to sharpen smaller ones.",
+    "A derivative records: object id, page range, input checksum, output checksum, parameters, the defect that justified it, tool and version, date. A derivative without those is an orphan file."
+  ]
+}
