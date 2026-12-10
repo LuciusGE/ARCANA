@@ -139,6 +139,7 @@ REQUIRED_FILES = [
     "digital-resources/search-log-2026-12-10.json",
     "reports/strategic-transformation-audit.md",
     "scripts/validate_atlas.py",
+    "scripts/refresh_all.py",
     ".github/workflows/validate-atlas.yml",
     "tools/metadata/build_core20_outputs.py",
     "documentation/workflow.md",

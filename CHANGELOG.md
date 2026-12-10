@@ -14,6 +14,21 @@ project releases.
 
 ## [Unreleased]
 
+### Fixed — 2026-12-10: editorial CI red on a stale report, and a generator that could eat hand-written files
+
+Two failures with one root: three generators, five derived artefacts, and no single command to run them.
+
+- **CI was failing on `terminology-progress.md` alone.** I had edited `bibliography.json` and `terms.json` and run the
+  *atlas* report generator, not the *editorial* one. The freshness check caught it, which is what it is for.
+- **New `scripts/refresh_all.py`** runs all five generators (`--check` reports which is stale). One command, one answer.
+- **Worse, and found while fixing it:** repeated `--force` runs had silently overwritten the two hand-written dossiers
+  (ARCANA-001, ARCANA-002) with generated versions. Both are **restored from `3b94891`** and now carry section 11 pointing
+  at the newer material. The builder no longer skips by mere existence: it writes a marker into every dossier it produces,
+  and it will not overwrite a file without that marker — not on a normal run, and **not with `--force`**. Only `--adopt`
+  may take over a hand-written file.
+- Consequence: the CI job's "dossiers are current" check is now real rather than vacuous. It regenerates the eighteen
+  generated dossiers in place and diffs; the two hand-written ones are left alone by design.
+
 ### Read — 2026-12-10 (later): the rest of Boudet's open full texts
 
 HAL holds 132 Boudet records; **eight** have a full-text file. One was read earlier today; of the remaining seven,

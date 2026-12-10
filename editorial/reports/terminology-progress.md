@@ -5,12 +5,12 @@
 
 | Measure | Value |
 |---|---|
-| Terms registered | 20 |
-| With a Chinese preferred label | 20 |
-| With an English preferred label | 20 |
+| Terms registered | 33 |
+| With a Chinese preferred label | 33 |
+| With an English preferred label | 33 |
 | Certainty `probable` | 14 |
 | Certainty `conjectural` | 4 |
-| Certainty `strongly_supported` | 2 |
+| Certainty `strongly_supported` | 15 |
 | Reviewed | 0 |
 | Terms with a term-relation | 11 |
 
@@ -20,14 +20,15 @@
 | `angelology` | 4 |
 | `astrology` | 1 |
 | `ceremonial_magic` | 4 |
-| `demonology` | 4 |
+| `demonology` | 7 |
 | `hermetic_philosophy` | 3 |
 | `kabbalah` | 4 |
-| `magical_symbol` | 3 |
-| `medieval_scholastic` | 1 |
+| `magical_symbol` | 6 |
+| `manuscript_terminology` | 1 |
+| `medieval_scholastic` | 4 |
 | `planetary_correspondence` | 1 |
-| `religious_terminology` | 4 |
-| `ritual_magic` | 9 |
+| `religious_terminology` | 6 |
+| `ritual_magic` | 22 |
 
 ### What these numbers do not mean
 
