@@ -1,7 +1,7 @@
 {
   "$schema_version": "1.0.0",
   "generated": "2026-12-10",
-  "description": "Scholarly publications relevant to the twenty works. read_count is 0: no book or article has been read in full. Nine records are metadata_verified against Crossref. One record (Klaassen) additionally has a reading note built on a full open-access review, which is not the same as reading the book and is labelled accordingly.",
+  "description": "Scholarly publications relevant to the twenty works. read_count is 0: no book or article has been read in full. Nine records are metadata_verified against Crossref. Three records carry reading notes: one grounded in a full open-access review (Klaassen), two grounded only in bibliographic records and reconstructed tables of contents (Boudet, Broedel), each stating which it is.",
   "read_count": 0,
   "publication_count": 18,
   "publications": [
@@ -147,8 +147,10 @@
       "research_topics": [],
       "research_contribution": "占星、占卜与魔法在中世纪西方的交织",
       "citation_status": "metadata_verified",
-      "verification_note": "Crossref: monograph, Éditions de la Sorbonne, 2006, open access via OpenEdition Books. Not read.",
-      "last_checked": "2026-12-10"
+      "verification_note": "Crossref: monograph, Éditions de la Sorbonne, 2006, open access via OpenEdition Books. Not read: the OpenEdition host is unreachable from this machine and no full review was located. The note records the routes tried and reconstructs the table of contents from Crossref chapter records.",
+      "last_checked": "2026-12-10",
+      "reading_note": "scholarship/reading-notes/PUB-000004-boudet.md",
+      "secondary_reading": null
     },
     {
       "publication_id": "PUB-000005",
@@ -542,8 +544,10 @@
       "research_topics": [],
       "research_contribution": "文本的构成与作者问题",
       "citation_status": "metadata_verified",
-      "verification_note": "Crossref: monograph, Manchester University Press (online 2018; print 2003 per ARCANA's record — the year should be cited as the print year until confirmed). Not read.",
-      "last_checked": "2026-12-10"
+      "verification_note": "Crossref: monograph, Manchester University Press (online 2018; print 2003 per ARCANA's record). Not read: the platform returns 403 on chapter display and no full review was located. The note reconstructs the table of contents from Crossref chapter records.",
+      "last_checked": "2026-12-10",
+      "reading_note": "scholarship/reading-notes/PUB-000017-broedel.md",
+      "secondary_reading": null
     },
     {
       "publication_id": "PUB-000018",
@@ -577,5 +581,6 @@
     }
   ],
   "metadata_verified_count": 9,
-  "review_read_count": 1
+  "review_read_count": 1,
+  "reading_notes_count": 3
 }

@@ -99,7 +99,7 @@
 
 | 出版 | 类型 | 关系 | 核实状态 |
 |---|---|---|---|
-| The Malleus Maleficarum and the Construction of Witchcraft; Hans Peter Broedel | `monograph` | 文本的构成与作者问题 | `metadata_verified` |
+| The Malleus Maleficarum and the Construction of Witchcraft; Hans Peter Broedel | `monograph` | 文本的构成与作者问题 | `metadata_verified` · [读书笔记](/scholarship/reading-notes/PUB-000017-broedel.md) |
 
 ## 11. 数字资源（汇总）
 

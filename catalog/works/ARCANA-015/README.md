@@ -102,7 +102,7 @@
 
 | 出版 | 类型 | 关系 | 核实状态 |
 |---|---|---|---|
-| Entre science et nigromance: astrologie, divination et magie dans l'Occident médiéval; Jean-Patrice Boudet | `monograph` | 占星、占卜与魔法在中世纪西方的交织 | `metadata_verified` |
+| Entre science et nigromance: astrologie, divination et magie dans l'Occident médiéval; Jean-Patrice Boudet | `monograph` | 占星、占卜与魔法在中世纪西方的交织 | `metadata_verified` · [读书笔记](/scholarship/reading-notes/PUB-000004-boudet.md) |
 
 ## 11. 数字资源（汇总）
 

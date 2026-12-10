@@ -14,6 +14,21 @@ project releases.
 
 ## [Unreleased]
 
+### Added — 2026-12-10 (later): two more notes, and a new category of "not read"
+
+- `scholarship/reading-notes/PUB-000004-boudet.md` and `PUB-000017-broedel.md`. For both, the book and
+  any full review proved unreachable (OpenEdition host timeout; Manchester Hive 403 on chapters; TMR has
+  no review of either). Rather than write a plausible summary, the notes contain what can be established:
+  the bibliographic record and a **table of contents reconstructed from Crossref chapter records**, with
+  page ranges and chapter DOIs.
+- The notes separate three things explicitly: what the record establishes, what the *structure* implies
+  (e.g. Boudet's 74-page chapter on theological and juridical norms, or Broedel's 61 pages on the
+  formation of belief against 25 on origins — a book about how a belief formed, not a book history), and
+  what only the book can settle.
+- Each note ends with a fixed reading plan naming the chapters to read first for ARCANA's purposes and
+  the single question to extract from them.
+- `publications.json` gains `reading_notes_count: 3`. `read_count` remains **0**.
+
 ### Added — 2026-12-10: first reading note, and an honest refusal to fake one
 
 - **`scholarship/reading-notes/PUB-000001-klaassen.md`**: a reading note on Klaassen, *The Transformations

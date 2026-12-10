@@ -27,6 +27,8 @@ DOI 只有在能解析到真实出版物时才允许写入（校验器会拒绝�
 | 笔记 | 对象 | 读了什么 | 状态 |
 |---|---|---|---|
 | [`reading-notes/PUB-000001-klaassen.md`](reading-notes/PUB-000001-klaassen.md) | Klaassen, *The Transformations of Magic* | **一篇开放书评全文**（TMR 2013），专著未读 | `metadata_verified` + 二手阅读 |
+| [`reading-notes/PUB-000004-boudet.md`](reading-notes/PUB-000004-boudet.md) | Boudet, *Entre science et nigromance* | **仅书目与目录**（Crossref 章节记录）；全文与书评均不可达 | `metadata_verified`，未读 |
+| [`reading-notes/PUB-000017-broedel.md`](reading-notes/PUB-000017-broedel.md) | Broedel, *The Malleus Maleficarum…* | **仅书目与目录**（Crossref 章节记录）；章节展示 403 | `metadata_verified`，未读 |
 
 规则：读书笔记可以据书评写，但**必须在开头声明读了什么、没读什么**，并对每处转述署明出处。
 `read_count` 只在读完**著作本身**后才增加。

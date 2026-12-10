@@ -131,6 +131,8 @@ REQUIRED_FILES = [
     "schemas/source.schema.json",
     "sources/sources.json",
     "scholarship/reading-notes/PUB-000001-klaassen.md",
+    "scholarship/reading-notes/PUB-000004-boudet.md",
+    "scholarship/reading-notes/PUB-000017-broedel.md",
     "reports/strategic-transformation-audit.md",
     "scripts/validate_atlas.py",
     ".github/workflows/validate-atlas.yml",
