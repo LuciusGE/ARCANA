@@ -1,0 +1,103 @@
+name: Validate editorial
+
+# Phase IV gate: translations, annotations, glossary, collation, knowledge graph,
+# and the citations that tie them to sources.
+#
+# What this does NOT do:
+#   * judge whether a translation is accurate (no script can);
+#   * promote anything to 'reviewed' (only a named reader may);
+#   * reach the network to check external URLs (a flaky link must not block a PR).
+#
+# A green run means the editorial data is internally consistent and honest about its
+# own status. It does not mean the scholarship is right.
+
+on:
+  push:
+    branches: [main, "editorial/**"]
+  pull_request:
+    paths:
+      - "editorial/**"
+      - "manuscripts/**/translations/**"
+      - "catalog/core-20/**"
+      - "digitization/manifests/**"
+      - ".github/workflows/validate-editorial.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-editorial-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  editorial:
+    name: Translation, annotation, glossary, collation, graph
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    defaults:
+      run:
+        working-directory: editorial/scripts
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install validation dependency
+        run: python3 -m pip install --disable-pip-version-check --quiet "jsonschema==4.26.0"
+
+      - name: Validate translation segments
+        run: python3 validate_translation.py --strict
+
+      - name: Validate annotations
+        run: python3 validate_annotations.py --strict
+
+      - name: Validate glossary and SKOS export
+        run: python3 validate_glossary.py --strict
+
+      - name: Validate witness registry and variants
+        run: python3 validate_collation.py --strict
+
+      - name: Validate knowledge graph
+        run: python3 validate_entities.py --strict
+
+      - name: Check source references
+        run: python3 check_source_references.py --strict
+
+      - name: Check generated reports are current
+        run: python3 generate_editorial_report.py --check
+
+      - name: Validate committed TEI
+        working-directory: .
+        run: |
+          mapfile -t files < <(find manuscripts -path '*/translations/*' -name '*.xml' -o -path '*/transcription/*' -name '*.xml')
+          if [ ${#files[@]} -gt 0 ]; then
+            python3 digitization/scripts/validate_tei.py "${files[@]}"
+          else
+            echo "No TEI files to validate."
+          fi
+
+      - name: Reject a machine draft presented as a published translation
+        working-directory: .
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, sys
+          bad = []
+          for path in pathlib.Path("manuscripts").rglob("translation-segments.json"):
+              doc = json.loads(path.read_text(encoding="utf-8"))
+              if doc.get("source_text_status") == "machine_draft" and not doc.get("pipeline_demonstration"):
+                  bad.append(str(path))
+              if doc.get("quality") in {"editorially_reviewed", "scholarly_reviewed"} and not doc.get("reviewer"):
+                  bad.append(f"{path} (claims {doc.get('quality')} with no named reviewer)")
+          for item in bad:
+              print(f"::error file={item}::translation claims more than its evidence supports")
+          sys.exit(1 if bad else 0)
+          PY

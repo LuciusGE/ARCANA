@@ -1,0 +1,5 @@
+segment_id,page_id,reviewer,review_date,review_status,second_reader,changes_made,note
+bnf-fr14783-pdf-p0001-s01,p0001,ARCANA maintainer (@LuciusGE),2026-12-10,draft,none,none,"source statement; mechanical rendering, no judgement required"
+bnf-fr14783-pdf-p0001-s02,p0001,ARCANA maintainer (@LuciusGE),2026-12-10,draft,none,"added shelfmark quotation alongside the explanation","shelfmark kept in the original form; Chinese only explains the collection name"
+bnf-fr14783-pdf-p0001-s03,p0001,ARCANA maintainer (@LuciusGE),2026-12-10,draft,none,"chose 钥匙 over 小钥匙; kept (sic) as 原文如此","ambiguous by design; alternatives recorded in ANN-000001"
+bnf-fr14783-pdf-p0002-s01,p0002,ARCANA maintainer (@LuciusGE),2026-12-10,draft,none,"kept the year range instead of writing 十五世纪","BnF gives bounds, not a century"

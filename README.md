@@ -241,6 +241,7 @@ ARCANA/
 ├── rights/                    rights review system and register (one row per object)
 ├── manuscripts/               one folder per physical object
 ├── digitization/              Phase III: acquisition, manifests, transcription, QC
+├── editorial/                 Phase IV: translation, annotation, terminology, collation, graph
 │   └── clavicula-salomonis-bnf14783/   ← pilot record
 ├── research/                  contextual studies, terminology, bibliography, comparison
 ├── documentation/             the project's own methodology, in full

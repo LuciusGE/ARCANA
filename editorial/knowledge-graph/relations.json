@@ -1,0 +1,848 @@
+{
+  "$schema_version": "1.0.0",
+  "generated": "2026-12-10",
+  "relation_count": 56,
+  "note": "No relation uses owl:sameAs. No relation was established from semantic similarity. 'related_to' is ARCANA's working grouping, marked as such.",
+  "relations": [
+    {
+      "relation_id": "REL-000001",
+      "subject_id": "ARCANA-007",
+      "predicate": "authored_by",
+      "object_id": "PERS-000002",
+      "evidence_type": "scholarly_consensus",
+      "evidence_note": "Authorship stated in the scholarly literature; not verified against a signed witness in this project.",
+      "certainty": "strongly_supported",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000002",
+      "subject_id": "ARCANA-015",
+      "predicate": "authored_by",
+      "object_id": "PERS-000003",
+      "evidence_type": "scholarly_consensus",
+      "evidence_note": "Authorship stated in the scholarly literature; not verified against a signed witness in this project.",
+      "certainty": "strongly_supported",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000003",
+      "subject_id": "ARCANA-020",
+      "predicate": "authored_by",
+      "object_id": "PERS-000004",
+      "evidence_type": "scholarly_consensus",
+      "evidence_note": "Authorship stated in the scholarly literature; not verified against a signed witness in this project.",
+      "certainty": "strongly_supported",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000004",
+      "subject_id": "ARCANA-014",
+      "predicate": "authored_by",
+      "object_id": "PERS-000005",
+      "evidence_type": "scholarly_consensus",
+      "evidence_note": "Authorship stated in the scholarly literature; not verified against a signed witness in this project.",
+      "certainty": "strongly_supported",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000005",
+      "subject_id": "ARCANA-016",
+      "predicate": "authored_by",
+      "object_id": "PERS-000006",
+      "evidence_type": "scholarly_consensus",
+      "evidence_note": "Authorship stated in the scholarly literature; not verified against a signed witness in this project.",
+      "certainty": "strongly_supported",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000006",
+      "subject_id": "ARCANA-013",
+      "predicate": "authored_by",
+      "object_id": "PERS-000007",
+      "evidence_type": "scholarly_consensus",
+      "evidence_note": "Authorship stated in the scholarly literature; not verified against a signed witness in this project.",
+      "certainty": "strongly_supported",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000007",
+      "subject_id": "ARCANA-001",
+      "predicate": "traditionally_attributed_to",
+      "object_id": "PERS-000001",
+      "evidence_type": "textual_self_attribution",
+      "evidence_note": "The texts themselves frame the work as Solomon's. This is a claim made by the text, not authorship; 'authored_by' is deliberately not used.",
+      "certainty": "verified",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000003"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000008",
+      "subject_id": "ARCANA-002",
+      "predicate": "traditionally_attributed_to",
+      "object_id": "PERS-000001",
+      "evidence_type": "textual_self_attribution",
+      "evidence_note": "The texts themselves frame the work as Solomon's. This is a claim made by the text, not authorship; 'authored_by' is deliberately not used.",
+      "certainty": "verified",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000003"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000009",
+      "subject_id": "ARCANA-003",
+      "predicate": "traditionally_attributed_to",
+      "object_id": "PERS-000001",
+      "evidence_type": "textual_self_attribution",
+      "evidence_note": "The texts themselves frame the work as Solomon's. This is a claim made by the text, not authorship; 'authored_by' is deliberately not used.",
+      "certainty": "verified",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000003"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000010",
+      "subject_id": "ARCANA-001",
+      "predicate": "attested_in",
+      "object_id": "bnf-fr14783-pdf",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "The object is catalogued as transmitting this text; the identification has not been checked by reading the codex.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000011",
+      "subject_id": "ARCANA-003",
+      "predicate": "attested_in",
+      "object_id": "bsb-clm30010",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "The object is catalogued as transmitting this text; the identification has not been checked by reading the codex.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000012",
+      "subject_id": "ARCANA-015",
+      "predicate": "attested_in",
+      "object_id": "erara-e99943",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "The object is catalogued as transmitting this text; the identification has not been checked by reading the codex.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000013",
+      "subject_id": "ARCANA-015",
+      "predicate": "attested_in",
+      "object_id": "wellcome-xs3kfk3p",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "The object is catalogued as transmitting this text; the identification has not been checked by reading the codex.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000014",
+      "subject_id": "ARCANA-019",
+      "predicate": "attested_in",
+      "object_id": "erara-e10570",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "The object is catalogued as transmitting this text; the identification has not been checked by reading the codex.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000015",
+      "subject_id": "ARCANA-006",
+      "predicate": "attested_in",
+      "object_id": "vat-reglat1283a",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "The object is catalogued as transmitting this text; the identification has not been checked by reading the codex.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000016",
+      "subject_id": "ARCANA-006",
+      "predicate": "attested_in",
+      "object_id": "bl-sloane1302",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "The object is catalogued as transmitting this text; the identification has not been checked by reading the codex.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000017",
+      "subject_id": "ARCANA-002",
+      "predicate": "attested_in",
+      "object_id": "bl-sloane3648",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "The object is catalogued as transmitting this text; the identification has not been checked by reading the codex.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000018",
+      "subject_id": "ARCANA-017",
+      "predicate": "attested_in",
+      "object_id": "bl-harley3469",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "The object is catalogued as transmitting this text; the identification has not been checked by reading the codex.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000019",
+      "subject_id": "ARCANA-007",
+      "predicate": "attested_in",
+      "object_id": "loc-20007812",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "The object is catalogued as transmitting this text; the identification has not been checked by reading the codex.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000020",
+      "subject_id": "ARCANA-014",
+      "predicate": "attested_in",
+      "object_id": "loc-2012663406",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "The object is catalogued as transmitting this text; the identification has not been checked by reading the codex.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000021",
+      "subject_id": "ARCANA-018",
+      "predicate": "attested_in",
+      "object_id": "zbz-rh-172",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "The object is catalogued as transmitting this text; the identification has not been checked by reading the codex.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000022",
+      "subject_id": "bnf-fr14783-pdf",
+      "predicate": "held_by",
+      "object_id": "INST-000001",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "Holding institution as recorded in the catalogue or portal, read during the rights review.",
+      "certainty": "verified",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000003"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000023",
+      "subject_id": "bsb-clm30010",
+      "predicate": "held_by",
+      "object_id": "INST-000002",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "Holding institution as recorded in the catalogue or portal, read during the rights review.",
+      "certainty": "verified",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000003"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000024",
+      "subject_id": "erara-e99943",
+      "predicate": "held_by",
+      "object_id": "INST-000008",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "Holding institution as recorded in the catalogue or portal, read during the rights review.",
+      "certainty": "verified",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000003"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000025",
+      "subject_id": "erara-e10570",
+      "predicate": "held_by",
+      "object_id": "INST-000007",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "Holding institution as recorded in the catalogue or portal, read during the rights review.",
+      "certainty": "verified",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000003"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000026",
+      "subject_id": "vat-reglat1283a",
+      "predicate": "held_by",
+      "object_id": "INST-000004",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "Holding institution as recorded in the catalogue or portal, read during the rights review.",
+      "certainty": "verified",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000003"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000027",
+      "subject_id": "bl-sloane3648",
+      "predicate": "held_by",
+      "object_id": "INST-000003",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "Holding institution as recorded in the catalogue or portal, read during the rights review.",
+      "certainty": "verified",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000003"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000028",
+      "subject_id": "bl-sloane1302",
+      "predicate": "held_by",
+      "object_id": "INST-000003",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "Holding institution as recorded in the catalogue or portal, read during the rights review.",
+      "certainty": "verified",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000003"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000029",
+      "subject_id": "bl-harley3469",
+      "predicate": "held_by",
+      "object_id": "INST-000003",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "Holding institution as recorded in the catalogue or portal, read during the rights review.",
+      "certainty": "verified",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000003"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000030",
+      "subject_id": "loc-20007812",
+      "predicate": "held_by",
+      "object_id": "INST-000005",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "Holding institution as recorded in the catalogue or portal, read during the rights review.",
+      "certainty": "verified",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000003"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000031",
+      "subject_id": "loc-2012663406",
+      "predicate": "held_by",
+      "object_id": "INST-000005",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "Holding institution as recorded in the catalogue or portal, read during the rights review.",
+      "certainty": "verified",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000003"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000032",
+      "subject_id": "zbz-rh-172",
+      "predicate": "held_by",
+      "object_id": "INST-000007",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "Holding institution as recorded in the catalogue or portal, read during the rights review.",
+      "certainty": "verified",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000003"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000033",
+      "subject_id": "wellcome-xs3kfk3p",
+      "predicate": "held_by",
+      "object_id": "INST-000006",
+      "evidence_type": "catalogue_record",
+      "evidence_note": "Holding institution as recorded in the catalogue or portal, read during the rights review.",
+      "certainty": "verified",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000003"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000034",
+      "subject_id": "ARCANA-001",
+      "predicate": "related_to",
+      "object_id": "TRAD-000001",
+      "evidence_type": "editorial_classification",
+      "evidence_note": "ARCANA's working classification. 'related_to' is used deliberately: it asserts no identity and no derivation.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000035",
+      "subject_id": "ARCANA-002",
+      "predicate": "related_to",
+      "object_id": "TRAD-000001",
+      "evidence_type": "editorial_classification",
+      "evidence_note": "ARCANA's working classification. 'related_to' is used deliberately: it asserts no identity and no derivation.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000036",
+      "subject_id": "ARCANA-003",
+      "predicate": "related_to",
+      "object_id": "TRAD-000001",
+      "evidence_type": "editorial_classification",
+      "evidence_note": "ARCANA's working classification. 'related_to' is used deliberately: it asserts no identity and no derivation.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000037",
+      "subject_id": "ARCANA-007",
+      "predicate": "related_to",
+      "object_id": "TRAD-000002",
+      "evidence_type": "editorial_classification",
+      "evidence_note": "ARCANA's working classification. 'related_to' is used deliberately: it asserts no identity and no derivation.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000038",
+      "subject_id": "ARCANA-008",
+      "predicate": "related_to",
+      "object_id": "TRAD-000002",
+      "evidence_type": "editorial_classification",
+      "evidence_note": "ARCANA's working classification. 'related_to' is used deliberately: it asserts no identity and no derivation.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000039",
+      "subject_id": "ARCANA-009",
+      "predicate": "related_to",
+      "object_id": "TRAD-000002",
+      "evidence_type": "editorial_classification",
+      "evidence_note": "ARCANA's working classification. 'related_to' is used deliberately: it asserts no identity and no derivation.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000040",
+      "subject_id": "ARCANA-010",
+      "predicate": "related_to",
+      "object_id": "TRAD-000003",
+      "evidence_type": "editorial_classification",
+      "evidence_note": "ARCANA's working classification. 'related_to' is used deliberately: it asserts no identity and no derivation.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000041",
+      "subject_id": "ARCANA-011",
+      "predicate": "related_to",
+      "object_id": "TRAD-000003",
+      "evidence_type": "editorial_classification",
+      "evidence_note": "ARCANA's working classification. 'related_to' is used deliberately: it asserts no identity and no derivation.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000042",
+      "subject_id": "ARCANA-012",
+      "predicate": "related_to",
+      "object_id": "TRAD-000003",
+      "evidence_type": "editorial_classification",
+      "evidence_note": "ARCANA's working classification. 'related_to' is used deliberately: it asserts no identity and no derivation.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000043",
+      "subject_id": "ARCANA-017",
+      "predicate": "related_to",
+      "object_id": "TRAD-000004",
+      "evidence_type": "editorial_classification",
+      "evidence_note": "ARCANA's working classification. 'related_to' is used deliberately: it asserts no identity and no derivation.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000044",
+      "subject_id": "ARCANA-018",
+      "predicate": "related_to",
+      "object_id": "TRAD-000004",
+      "evidence_type": "editorial_classification",
+      "evidence_note": "ARCANA's working classification. 'related_to' is used deliberately: it asserts no identity and no derivation.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000045",
+      "subject_id": "ARCANA-019",
+      "predicate": "related_to",
+      "object_id": "TRAD-000004",
+      "evidence_type": "editorial_classification",
+      "evidence_note": "ARCANA's working classification. 'related_to' is used deliberately: it asserts no identity and no derivation.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000046",
+      "subject_id": "ARCANA-020",
+      "predicate": "related_to",
+      "object_id": "TRAD-000004",
+      "evidence_type": "editorial_classification",
+      "evidence_note": "ARCANA's working classification. 'related_to' is used deliberately: it asserts no identity and no derivation.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000047",
+      "subject_id": "ARCANA-001",
+      "predicate": "mentions",
+      "object_id": "CONC-000001",
+      "evidence_type": "editorial_classification",
+      "evidence_note": "The work's vocabulary includes this concept; the specific attestation has not been transcribed yet.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000011"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000048",
+      "subject_id": "ARCANA-001",
+      "predicate": "mentions",
+      "object_id": "CONC-000002",
+      "evidence_type": "editorial_classification",
+      "evidence_note": "The work's vocabulary includes this concept; the specific attestation has not been transcribed yet.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000011"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000049",
+      "subject_id": "ARCANA-001",
+      "predicate": "mentions",
+      "object_id": "CONC-000003",
+      "evidence_type": "editorial_classification",
+      "evidence_note": "The work's vocabulary includes this concept; the specific attestation has not been transcribed yet.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000011"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000050",
+      "subject_id": "ARCANA-014",
+      "predicate": "mentions",
+      "object_id": "CONC-000004",
+      "evidence_type": "editorial_classification",
+      "evidence_note": "The work's vocabulary includes this concept; the specific attestation has not been transcribed yet.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000011"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000051",
+      "subject_id": "ARCANA-019",
+      "predicate": "mentions",
+      "object_id": "CONC-000005",
+      "evidence_type": "editorial_classification",
+      "evidence_note": "The work's vocabulary includes this concept; the specific attestation has not been transcribed yet.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000011"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000052",
+      "subject_id": "ARCANA-011",
+      "predicate": "mentions",
+      "object_id": "CONC-000006",
+      "evidence_type": "editorial_classification",
+      "evidence_note": "The work's vocabulary includes this concept; the specific attestation has not been transcribed yet.",
+      "certainty": "probable",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000011"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000053",
+      "subject_id": "PLAC-000001",
+      "predicate": "associated_with",
+      "object_id": "INST-000001",
+      "evidence_type": "catalogue_record",
+      "evidence_note": null,
+      "certainty": "verified",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000003"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000054",
+      "subject_id": "PLAC-000002",
+      "predicate": "associated_with",
+      "object_id": "INST-000002",
+      "evidence_type": "catalogue_record",
+      "evidence_note": null,
+      "certainty": "verified",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000004"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000055",
+      "subject_id": "PLAC-000003",
+      "predicate": "associated_with",
+      "object_id": "INST-000003",
+      "evidence_type": "catalogue_record",
+      "evidence_note": null,
+      "certainty": "verified",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000007"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "relation_id": "REL-000056",
+      "subject_id": "PLAC-000004",
+      "predicate": "associated_with",
+      "object_id": "INST-000004",
+      "evidence_type": "catalogue_record",
+      "evidence_note": null,
+      "certainty": "verified",
+      "historical_context": null,
+      "date_range": null,
+      "bibliography": [
+        "BIB-000008"
+      ],
+      "review_status": "draft"
+    }
+  ]
+}

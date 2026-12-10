@@ -1,0 +1,98 @@
+{
+  "$schema_version": "1.0.0",
+  "generated": "2026-12-10",
+  "relation_count": 13,
+  "relations": [
+    {
+      "term_id": "TERM-000001",
+      "related_term_id": "TERM-000002",
+      "relation": "related",
+      "note": "Conceptual association recorded by the project; not a claim of historical derivation.",
+      "review_status": "draft"
+    },
+    {
+      "term_id": "TERM-000004",
+      "related_term_id": "TERM-000006",
+      "relation": "related",
+      "note": "Conceptual association recorded by the project; not a claim of historical derivation.",
+      "review_status": "draft"
+    },
+    {
+      "term_id": "TERM-000004",
+      "related_term_id": "TERM-000008",
+      "relation": "related",
+      "note": "Conceptual association recorded by the project; not a claim of historical derivation.",
+      "review_status": "draft"
+    },
+    {
+      "term_id": "TERM-000005",
+      "related_term_id": "TERM-000006",
+      "relation": "related",
+      "note": "Conceptual association recorded by the project; not a claim of historical derivation.",
+      "review_status": "draft"
+    },
+    {
+      "term_id": "TERM-000002",
+      "related_term_id": "TERM-000003",
+      "relation": "related",
+      "note": "Conceptual association recorded by the project; not a claim of historical derivation.",
+      "review_status": "draft"
+    },
+    {
+      "term_id": "TERM-000011",
+      "related_term_id": "TERM-000002",
+      "relation": "related",
+      "note": "Conceptual association recorded by the project; not a claim of historical derivation.",
+      "review_status": "draft"
+    },
+    {
+      "term_id": "TERM-000009",
+      "related_term_id": "TERM-000010",
+      "relation": "related",
+      "note": "Conceptual association recorded by the project; not a claim of historical derivation.",
+      "review_status": "draft"
+    },
+    {
+      "term_id": "TERM-000016",
+      "related_term_id": "TERM-000017",
+      "relation": "related",
+      "note": "Conceptual association recorded by the project; not a claim of historical derivation.",
+      "review_status": "draft"
+    },
+    {
+      "term_id": "TERM-000016",
+      "related_term_id": "TERM-000018",
+      "relation": "related",
+      "note": "Conceptual association recorded by the project; not a claim of historical derivation.",
+      "review_status": "draft"
+    },
+    {
+      "term_id": "TERM-000014",
+      "related_term_id": "TERM-000015",
+      "relation": "related",
+      "note": "Conceptual association recorded by the project; not a claim of historical derivation.",
+      "review_status": "draft"
+    },
+    {
+      "term_id": "TERM-000019",
+      "related_term_id": "TERM-000018",
+      "relation": "related",
+      "note": "Conceptual association recorded by the project; not a claim of historical derivation.",
+      "review_status": "draft"
+    },
+    {
+      "term_id": "TERM-000020",
+      "related_term_id": "TERM-000008",
+      "relation": "related",
+      "note": "Conceptual association recorded by the project; not a claim of historical derivation.",
+      "review_status": "draft"
+    },
+    {
+      "term_id": "TERM-000012",
+      "related_term_id": "TERM-000004",
+      "relation": "related",
+      "note": "Conceptual association recorded by the project; not a claim of historical derivation.",
+      "review_status": "draft"
+    }
+  ]
+}

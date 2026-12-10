@@ -1,6 +1,6 @@
 {
   "$schema_version": "1.0.0",
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "phase": "ARCANA Core Collection — Phase I",
   "work_count": 20,
   "description": "Work-level catalogue. A record describes a TEXT, not a manuscript and not a scan. Objects are registered in rights/register/rights-register.json and catalog/editions/editions.json. Where no digital object was verified, digital_discovery_status says so and digital_resources is empty — an empty array is a finding, not an omission.",
@@ -169,7 +169,22 @@
         "是否存在现代权威校勘本",
         "BnF 条款与再分发许可"
       ],
-      "last_verified": "2026-12-10"
+      "last_verified": "2026-12-10",
+      "translation_languages": [],
+      "translation_status": "blocked",
+      "translation_readiness": "E",
+      "translation_readiness_reason": "152 PDF pages indexed and readable, but no page has been transcribed: no OCR/HTR engine exists in the build environment and the delivered images are ~1024 px (~72 dpi), below the 300 ppi this project requires for diplomatic transcription. Text-publication rights are cleared (institution-terms), so the block is the absence of text, not permission.",
+      "source_text_version": null,
+      "translation_quality": null,
+      "translation_review_status": "pending",
+      "translation_review_location": null,
+      "translation_outstanding_issues": [
+        "no human-verified transcription exists",
+        "no machine draft exists (no OCR/HTR engine in the build environment)"
+      ],
+      "collation_status": "witnesses_identified",
+      "terminology_status": "seed",
+      "annotation_status": "none"
     },
     {
       "work_id": "ARCANA-002",
@@ -309,7 +324,22 @@
         "是否存在可访问的数字化副本",
         "五个组成部分各自的来源"
       ],
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-09",
+      "translation_languages": [],
+      "translation_status": "blocked",
+      "translation_readiness": "D",
+      "translation_readiness_reason": "No confirmed digital object: the archive catalogue record was never opened, so it is unknown whether Sloane MS 3648 is digitised at all. Rights pending, no text of any kind.",
+      "source_text_version": null,
+      "translation_quality": null,
+      "translation_review_status": "pending",
+      "translation_review_location": null,
+      "translation_outstanding_issues": [
+        "no human-verified transcription exists",
+        "no machine draft exists (no OCR/HTR engine in the build environment)"
+      ],
+      "collation_status": "witnesses_identified",
+      "terminology_status": "none",
+      "annotation_status": "none"
     },
     {
       "work_id": "ARCANA-003",
@@ -447,7 +477,22 @@
         "download-options 页的署名与再分发条件",
         "Clm 30010 的合抄构成"
       ],
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-09",
+      "translation_languages": [],
+      "translation_status": "blocked",
+      "translation_readiness": "E",
+      "translation_readiness_reason": "One object acquired (BSB Clm 30010: 53 canvases indexed, 3 pages inspected) under a public-domain mark, but no transcription exists and the download conditions remain unread. Readable, not transcribable at scholarly quality, and not yet publishable.",
+      "source_text_version": null,
+      "translation_quality": null,
+      "translation_review_status": "pending",
+      "translation_review_location": null,
+      "translation_outstanding_issues": [
+        "no human-verified transcription exists",
+        "no machine draft exists (no OCR/HTR engine in the build environment)"
+      ],
+      "collation_status": "witnesses_identified",
+      "terminology_status": "none",
+      "annotation_status": "none"
     },
     {
       "work_id": "ARCANA-004",
@@ -547,7 +592,22 @@
         "Royal 17 A XLII 是否含完整文本",
         "该手稿是否已数字化"
       ],
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-09",
+      "translation_languages": [],
+      "translation_status": "blocked",
+      "translation_readiness": "E",
+      "translation_readiness_reason": "Only a catalogue lead; no object confirmed, no images, no text.",
+      "source_text_version": null,
+      "translation_quality": null,
+      "translation_review_status": "pending",
+      "translation_review_location": null,
+      "translation_outstanding_issues": [
+        "no human-verified transcription exists",
+        "no machine draft exists (no OCR/HTR engine in the build environment)"
+      ],
+      "collation_status": "witnesses_identified",
+      "terminology_status": "none",
+      "annotation_status": "none"
     },
     {
       "work_id": "ARCANA-005",
@@ -640,7 +700,22 @@
         "首次刊于何处",
         "达巴诺归属的依据"
       ],
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-09",
+      "translation_languages": [],
+      "translation_status": "blocked",
+      "translation_readiness": "E",
+      "translation_readiness_reason": "No verified witness and no printed edition identified; the only accessible text is a third-party website, which is neither a rights basis nor an authoritative transcription.",
+      "source_text_version": null,
+      "translation_quality": null,
+      "translation_review_status": "pending",
+      "translation_review_location": null,
+      "translation_outstanding_issues": [
+        "no human-verified transcription exists",
+        "no machine draft exists (no OCR/HTR engine in the build environment)"
+      ],
+      "collation_status": "not_investigated",
+      "terminology_status": "none",
+      "annotation_status": "none"
     },
     {
       "work_id": "ARCANA-006",
@@ -782,7 +857,22 @@
         "九项见证的馆藏号需逐条核实",
         "梵蒂冈的许可程序"
       ],
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-09",
+      "translation_languages": [],
+      "translation_status": "blocked",
+      "translation_readiness": "D",
+      "translation_readiness_reason": "Nine Latin witnesses are named in a third-party list, but the only Vatican object is explicitly closed to reproduction and none has been transcribed. Rights and text both block.",
+      "source_text_version": null,
+      "translation_quality": null,
+      "translation_review_status": "pending",
+      "translation_review_location": null,
+      "translation_outstanding_issues": [
+        "no human-verified transcription exists",
+        "no machine draft exists (no OCR/HTR engine in the build environment)"
+      ],
+      "collation_status": "witnesses_identified",
+      "terminology_status": "none",
+      "annotation_status": "none"
     },
     {
       "work_id": "ARCANA-007",
@@ -915,7 +1005,22 @@
         "LOC 权利声明",
         "1531 与 1533 的实质差异"
       ],
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-09",
+      "translation_languages": [],
+      "translation_status": "blocked",
+      "translation_readiness": "D",
+      "translation_readiness_reason": "The Library of Congress item returns HTTP 403, so neither imprint nor rights statement can be read; no text.",
+      "source_text_version": null,
+      "translation_quality": null,
+      "translation_review_status": "pending",
+      "translation_review_location": null,
+      "translation_outstanding_issues": [
+        "no human-verified transcription exists",
+        "no machine draft exists (no OCR/HTR engine in the build environment)"
+      ],
+      "collation_status": "witnesses_identified",
+      "terminology_status": "none",
+      "annotation_status": "none"
     },
     {
       "work_id": "ARCANA-008",
@@ -1016,7 +1121,22 @@
         "是否存在 1471 年印本的数字化对象",
         "希腊抄本的见证谱系"
       ],
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-09",
+      "translation_languages": [],
+      "translation_status": "blocked",
+      "translation_readiness": "E",
+      "translation_readiness_reason": "No digital object identified for the Greek text or the 1471 Latin print; no text. Modern critical editions are in copyright and cannot serve as a base.",
+      "source_text_version": null,
+      "translation_quality": null,
+      "translation_review_status": "pending",
+      "translation_review_location": null,
+      "translation_outstanding_issues": [
+        "no human-verified transcription exists",
+        "no machine draft exists (no OCR/HTR engine in the build environment)"
+      ],
+      "collation_status": "witnesses_identified",
+      "terminology_status": "none",
+      "annotation_status": "none"
     },
     {
       "work_id": "ARCANA-009",
@@ -1110,7 +1230,22 @@
         "拉丁抄本见证与馆藏",
         "1471 年刊本中的题名形式"
       ],
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-09",
+      "translation_languages": [],
+      "translation_status": "blocked",
+      "translation_readiness": "E",
+      "translation_readiness_reason": "No digital object identified; the Latin text survives independently of the Greek, which makes witness identification a prerequisite to any transcription.",
+      "source_text_version": null,
+      "translation_quality": null,
+      "translation_review_status": "pending",
+      "translation_review_location": null,
+      "translation_outstanding_issues": [
+        "no human-verified transcription exists",
+        "no machine draft exists (no OCR/HTR engine in the build environment)"
+      ],
+      "collation_status": "not_investigated",
+      "terminology_status": "none",
+      "annotation_status": "none"
     },
     {
       "work_id": "ARCANA-010",
@@ -1200,7 +1335,22 @@
         "主要版本形态的见证",
         "十六世纪刊本的确切出版信息"
       ],
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-09",
+      "translation_languages": [],
+      "translation_status": "blocked",
+      "translation_readiness": "E",
+      "translation_readiness_reason": "No digital object identified. The version forms (short and long) would have to be distinguished before any single text could be transcribed.",
+      "source_text_version": null,
+      "translation_quality": null,
+      "translation_review_status": "pending",
+      "translation_review_location": null,
+      "translation_outstanding_issues": [
+        "no human-verified transcription exists",
+        "no machine draft exists (no OCR/HTR engine in the build environment)"
+      ],
+      "collation_status": "not_investigated",
+      "terminology_status": "none",
+      "annotation_status": "none"
     },
     {
       "work_id": "ARCANA-011",
@@ -1292,7 +1442,22 @@
         "十六世纪刊本的卷次划分",
         "NLI 对象的权利声明"
       ],
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-09",
+      "translation_languages": [],
+      "translation_status": "blocked",
+      "translation_readiness": "E",
+      "translation_readiness_reason": "No object identified; the National Library of Israel portal returns HTTP 403. A corpus of this kind cannot be translated as one text even when witnesses are found.",
+      "source_text_version": null,
+      "translation_quality": null,
+      "translation_review_status": "pending",
+      "translation_review_location": null,
+      "translation_outstanding_issues": [
+        "no human-verified transcription exists",
+        "no machine draft exists (no OCR/HTR engine in the build environment)"
+      ],
+      "collation_status": "not_investigated",
+      "terminology_status": "none",
+      "annotation_status": "none"
     },
     {
       "work_id": "ARCANA-012",
@@ -1408,7 +1573,22 @@
         "USM 对象的许可原文",
         "1701 刊本与手稿的内容差异"
       ],
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-09",
+      "translation_languages": [],
+      "translation_status": "blocked",
+      "translation_readiness": "E",
+      "translation_readiness_reason": "Only a third-party repository lead, whose licence was reported (not verified) as CC BY-NC-ND, a licence that would forbid the derivative work a translation is.",
+      "source_text_version": null,
+      "translation_quality": null,
+      "translation_review_status": "pending",
+      "translation_review_location": null,
+      "translation_outstanding_issues": [
+        "no human-verified transcription exists",
+        "no machine draft exists (no OCR/HTR engine in the build environment)"
+      ],
+      "collation_status": "not_investigated",
+      "terminology_status": "none",
+      "annotation_status": "none"
     },
     {
       "work_id": "ARCANA-013",
@@ -1511,7 +1691,22 @@
         "早期刊本的可获取数字化对象",
         "阿拉伯译本谱系"
       ],
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-09",
+      "translation_languages": [],
+      "translation_status": "blocked",
+      "translation_readiness": "E",
+      "translation_readiness_reason": "No digital object identified; the Greek, Arabic and Latin transmission chains would each need separate witnesses before transcription.",
+      "source_text_version": null,
+      "translation_quality": null,
+      "translation_review_status": "pending",
+      "translation_review_location": null,
+      "translation_outstanding_issues": [
+        "no human-verified transcription exists",
+        "no machine draft exists (no OCR/HTR engine in the build environment)"
+      ],
+      "collation_status": "witnesses_identified",
+      "terminology_status": "none",
+      "annotation_status": "none"
     },
     {
       "work_id": "ARCANA-014",
@@ -1635,7 +1830,22 @@
         "1487 与 1494 的文本差异",
         "Sprenger 署名的制度背景"
       ],
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-09",
+      "translation_languages": [],
+      "translation_status": "blocked",
+      "translation_readiness": "D",
+      "translation_readiness_reason": "The Library of Congress copy returns HTTP 403; no text. The two printings (1487, 1494) are different objects and must not be merged.",
+      "source_text_version": null,
+      "translation_quality": null,
+      "translation_review_status": "pending",
+      "translation_review_location": null,
+      "translation_outstanding_issues": [
+        "no human-verified transcription exists",
+        "no machine draft exists (no OCR/HTR engine in the build environment)"
+      ],
+      "collation_status": "witnesses_identified",
+      "terminology_status": "none",
+      "annotation_status": "none"
     },
     {
       "work_id": "ARCANA-015",
@@ -1784,7 +1994,22 @@
         "Wellcome 许可",
         "五卷与六卷的结构差异"
       ],
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-09",
+      "translation_languages": [],
+      "translation_status": "blocked",
+      "translation_readiness": "D",
+      "translation_readiness_reason": "Two objects exist (Basel 1563, Wellcome 1568) with public-domain marks, but the terms that would govern reuse are unread and no transcription exists.",
+      "source_text_version": null,
+      "translation_quality": null,
+      "translation_review_status": "pending",
+      "translation_review_location": null,
+      "translation_outstanding_issues": [
+        "no human-verified transcription exists",
+        "no machine draft exists (no OCR/HTR engine in the build environment)"
+      ],
+      "collation_status": "witnesses_identified",
+      "terminology_status": "none",
+      "annotation_status": "none"
     },
     {
       "work_id": "ARCANA-016",
@@ -1905,7 +2130,22 @@
         "两馆对象的确切版次与页数",
         "插图在两版中的差异"
       ],
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-09",
+      "translation_languages": [],
+      "translation_status": "blocked",
+      "translation_readiness": "E",
+      "translation_readiness_reason": "Only redirect leads (Colenda, GREDOS) whose objects and editions were not confirmed; no text.",
+      "source_text_version": null,
+      "translation_quality": null,
+      "translation_review_status": "pending",
+      "translation_review_location": null,
+      "translation_outstanding_issues": [
+        "no human-verified transcription exists",
+        "no machine draft exists (no OCR/HTR engine in the build environment)"
+      ],
+      "collation_status": "witnesses_identified",
+      "terminology_status": "none",
+      "annotation_status": "none"
     },
     {
       "work_id": "ARCANA-017",
@@ -2030,7 +2270,22 @@
         "其他副本的年代",
         "图版次序的稳定性"
       ],
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-09",
+      "translation_languages": [],
+      "translation_status": "blocked",
+      "translation_readiness": "D",
+      "translation_readiness_reason": "Manuscript viewer unconfirmed and the Library's terms restrict commercial reuse; no text.",
+      "source_text_version": null,
+      "translation_quality": null,
+      "translation_review_status": "pending",
+      "translation_review_location": null,
+      "translation_outstanding_issues": [
+        "no human-verified transcription exists",
+        "no machine draft exists (no OCR/HTR engine in the build environment)"
+      ],
+      "collation_status": "witnesses_identified",
+      "terminology_status": "none",
+      "annotation_status": "none"
     },
     {
       "work_id": "ARCANA-018",
@@ -2154,7 +2409,22 @@
         "Ms. Rh. 172 的叶序与内容构成",
         "e-codices 权利声明"
       ],
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-09",
+      "translation_languages": [],
+      "translation_status": "blocked",
+      "translation_readiness": "D",
+      "translation_readiness_reason": "The e-codices viewer timed out; the object is a composite manuscript whose texts would have to be separated before any one of them could be transcribed.",
+      "source_text_version": null,
+      "translation_quality": null,
+      "translation_review_status": "pending",
+      "translation_review_location": null,
+      "translation_outstanding_issues": [
+        "no human-verified transcription exists",
+        "no machine draft exists (no OCR/HTR engine in the build environment)"
+      ],
+      "collation_status": "witnesses_identified",
+      "terminology_status": "none",
+      "annotation_status": "none"
     },
     {
       "work_id": "ARCANA-019",
@@ -2271,7 +2541,22 @@
         "图版数量与次序",
         "与其他 16 世纪汇编的关系"
       ],
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-09",
+      "translation_languages": [],
+      "translation_status": "blocked",
+      "translation_readiness": "D",
+      "translation_readiness_reason": "Object page readable with a public-domain mark, but the foundation's terms are unread and no transcription exists.",
+      "source_text_version": null,
+      "translation_quality": null,
+      "translation_review_status": "pending",
+      "translation_review_location": null,
+      "translation_outstanding_issues": [
+        "no human-verified transcription exists",
+        "no machine draft exists (no OCR/HTR engine in the build environment)"
+      ],
+      "collation_status": "witnesses_identified",
+      "terminology_status": "none",
+      "annotation_status": "none"
     },
     {
       "work_id": "ARCANA-020",
@@ -2361,7 +2646,22 @@
         "Folger 藏本的对象页与数字化状态",
         "可下载且权利明确的欧洲对象"
       ],
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-09",
+      "translation_languages": [],
+      "translation_status": "blocked",
+      "translation_readiness": "E",
+      "translation_readiness_reason": "No object confirmed (the Folger catalogue returns a challenge page); the modern Brown digital edition is a separate work with its own rights and is not a transcription base.",
+      "source_text_version": null,
+      "translation_quality": null,
+      "translation_review_status": "pending",
+      "translation_review_location": null,
+      "translation_outstanding_issues": [
+        "no human-verified transcription exists",
+        "no machine draft exists (no OCR/HTR engine in the build environment)"
+      ],
+      "collation_status": "not_investigated",
+      "terminology_status": "none",
+      "annotation_status": "none"
     }
   ]
 }

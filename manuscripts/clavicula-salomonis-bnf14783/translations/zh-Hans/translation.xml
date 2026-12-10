@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>中文翻译（流水线演示）：BnF 藏 Français 14783 著录页</title>
+        <respStmt>
+          <resp>翻译与编辑</resp>
+          <name>ARCANA maintainer (@LuciusGE)</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>ARCANA — The Open Digital Library of Esoteric Manuscripts. 未发布；草稿，单一审阅者。
+        源文本的使用条件见 BnF 再利用声明（须保留来源声明，商业性再利用需付费许可）。</p>
+        <availability>
+          <p>状态：draft。许可：CC BY 4.0 仅适用于 ARCANA 自身的译文，且以源文本条款允许演绎为前提。</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <repository>Bibliothèque nationale de France, Département des Manuscrits</repository>
+            <collection>Français</collection>
+            <idno type="shelfmark">Français 14783</idno>
+            <idno type="ARK">ark:/12148/btv1b10855360r</idno>
+          </msIdentifier>
+          <msContents>
+            <summary>著录页文字（封面来源行、馆藏编号、标题行、年代区间），非手稿正文。</summary>
+          </msContents>
+          <physDesc>
+            <p>Gallica PDF 交付件，152 页；本文件仅涉及其第 1—2 页的著录文字。</p>
+          </physDesc>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>分层转录与翻译规范见 editorial/policies/translation-policy.md；原文保留历史拼写与 BnF 的 (sic) 标记。
+        不确定性按六值刻度标注，不隐去。</p>
+      </editorialDecl>
+      <projectDesc>
+        <p>pipeline_demonstration = true：本文件演示翻译流水线，不是《所罗门之钥》的译本。</p>
+      </projectDesc>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr">源语言：法语（标题行含中古法语形式）</language>
+        <language ident="zh-Hans">目标语言：简体中文</language>
+      </langUsage>
+      <textClass>
+        <keywords>
+          <term>ARCANA-001</term>
+          <term>bnf-fr14783-pdf</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="translation" subtype="catalogue_description" n="zh-Hans">
+        <pb n="p0001"/>
+        <head>BnF 著录页（第 1 页）</head>
+
+        <seg xml:id="bnf-fr14783-pdf-p0001-s01" type="source_statement">
+          <note type="uncertainty">certain_translation</note>
+          <p>来源：gallica.bnf.fr / 法国国家图书馆。手稿部。</p>
+          <note type="original">Source gallica.bnf.fr / Bibliothèque nationale de France. Département des Manuscrits.</note>
+        </seg>
+
+        <seg xml:id="bnf-fr14783-pdf-p0001-s02" type="shelfmark">
+          <note type="uncertainty">certain_translation</note>
+          <p>法语类手稿编号 <hi rend="shelfmark">Français 14783</hi></p>
+        </seg>
+
+        <seg xml:id="bnf-fr14783-pdf-p0001-s03" type="title">
+          <note type="uncertainty">ambiguous_translation</note>
+          <note type="ambiguity">Clavicule 译作「钥匙」而非「小钥匙」；备选译法记录于 ANN-000001。</note>
+          <p>「所罗门之钥<supplied reason="sic">（原文如此）</supplied>，由拉丁文译为法文，并按事项次序编排……」</p>
+          <note type="original">« Clavicule de Salamon (sic), mise de latin en françois et rangée selon l'ordre des matières... »</note>
+        </seg>
+
+        <pb n="p0002"/>
+        <head>BnF 著录页（第 2 页）</head>
+
+        <seg xml:id="bnf-fr14783-pdf-p0002-s01" type="date">
+          <note type="uncertainty">certain_translation</note>
+          <p>1401—1500 年</p>
+          <note type="original">1401-1500.</note>
+        </seg>
+
+        <note type="scope">手稿正文（p0003–p0152）未翻译：无转录则无译本，见 unresolved-passages.md。</note>
+      </div>
+    </body>
+  </text>
+</TEI>

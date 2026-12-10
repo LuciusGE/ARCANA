@@ -1,0 +1,56 @@
+{
+  "$schema_version": "1.0.0",
+  "generated": "2026-12-10",
+  "translation_id": "TR-bnf-fr14783-zh-hans-demo",
+  "work_id": "ARCANA-001",
+  "object_id": "bnf-fr14783-pdf",
+  "target_language": "zh-Hans",
+  "source_language": [
+    "fr",
+    "frm"
+  ],
+  "source_text": "BnF catalogue description sheet, PDF pages 1-2",
+  "source_text_version": "read 2026-12-10 from ark:/12148/btv1b10855360r",
+  "source_text_status": "catalogue_text",
+  "pipeline_demonstration": true,
+  "scope": "Four segments of BnF's catalogue description. Not a translation of the manuscript.",
+  "segment_count": 4,
+  "segments_by_uncertainty": {
+    "certain_translation": 3,
+    "ambiguous_translation": 1
+  },
+  "annotation_ids": [
+    "ANN-000001",
+    "ANN-000002",
+    "ANN-000003",
+    "ANN-000004"
+  ],
+  "glossary_terms_used": [
+    "TERM-000001"
+  ],
+  "quality": "draft",
+  "review_status": "in_review",
+  "reviewer": null,
+  "reviewer_note": "Single reader (the maintainer). No second reader is available; the status cannot rise above 'draft' until one exists.",
+  "ai_assistance": {
+    "used": true,
+    "model": "DeepSeek-V4.1-Flash via an AI assistant runtime",
+    "model_version": "as reported by the runtime",
+    "task_type": "translation_draft",
+    "processing_date": "2026-12-10",
+    "prompt_template_id": "PT-TRANSLATE-FAITHFUL-v1",
+    "human_editor": "ARCANA maintainer (@LuciusGE)",
+    "disclosure": "The draft Chinese renderings were produced with AI assistance and revised by the maintainer. The original text was read from the delivered PDF, not supplied by the model."
+  },
+  "rights": {
+    "source_rights_row": "rr-bnf-fr14783-pdf-2026-12-10",
+    "text_publication_permission": "allowed_with_conditions",
+    "conditions": "Non-commercial or academic use, source mention « Source gallica.bnf.fr / Bibliothèque nationale de France » required.",
+    "attribution_carried_here": "Source gallica.bnf.fr / Bibliothèque nationale de France"
+  },
+  "known_limitations": [
+    "Four segments only; the manuscript body (150 image pages) is untranslated because no transcription exists.",
+    "No scholarly review; no second reader.",
+    "One segment is ambiguous by design and its alternatives are recorded rather than resolved."
+  ]
+}

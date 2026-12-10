@@ -1,0 +1,14 @@
+{
+  "$schema_version": "1.0.0",
+  "description": "The eight annotation categories, with what each may legitimately claim and what it may not.",
+  "categories": [
+    { "id": "linguistic", "zh": "语言", "may_claim": "historical spelling, etymology, abbreviation, grammar, obsolete sense", "may_not": "a period meaning without a lexicographic or contextual source" },
+    { "id": "historical", "zh": "历史", "may_claim": "dating, milieu, religious and social setting, transmission, with sources", "may_not": "'what medieval people believed' as a generalisation without a citation" },
+    { "id": "personality", "zh": "人物", "may_claim": "authors, attributed figures, scribes, translators, scholars", "may_not": "merging a legendary figure with a historical person, or vice versa" },
+    { "id": "place", "zh": "地点", "may_claim": "production place, printing city, holding institution, mentioned places", "may_not": "a production place inferred from a catalogue's collection name" },
+    { "id": "esoteric_term", "zh": "神秘学术语", "may_claim": "period senses of ritual, alchemical, astrological, kabbalistic vocabulary", "may_not": "a modern occultist rendering presented as period meaning" },
+    { "id": "symbol", "zh": "符号与图形", "may_claim": "position, description, relation to adjacent text, cited interpretations", "may_not": "a name or 'meaning' taken from a modern website; encoding a figure as characters" },
+    { "id": "textual", "zh": "文本", "may_claim": "variants, difficult readings, lacunae, later additions, hand changes", "may_not": "a variant from a witness that has not been transcribed" },
+    { "id": "cross_reference", "zh": "跨文献关联", "may_claim": "resemblance to other manuscripts, texts, traditions, stated as resemblance", "may_not": "identity or derivation asserted on similarity alone" }
+  ]
+}

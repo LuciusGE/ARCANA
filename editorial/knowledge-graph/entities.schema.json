@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/LuciusGE/ARCANA/editorial/knowledge-graph/entities.schema.json",
+  "title": "ARCANA Knowledge Graph — Entities",
+  "description": "Entities with stable ids. Existing Work IDs and Object IDs are reused rather than renumbered: the graph connects to them by URI-like id, it does not replace them.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["$schema_version", "generated", "entity_count", "entities"],
+  "properties": {
+    "$schema_version": { "type": "string", "const": "1.0.0" },
+    "generated": { "type": "string", "format": "date" },
+    "entity_count": { "type": "integer", "minimum": 0 },
+    "entities": { "type": "array", "items": { "$ref": "#/$defs/entity" } }
+  },
+  "$defs": {
+    "entity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["entity_id", "entity_type", "preferred_label", "certainty", "bibliography"],
+      "properties": {
+        "entity_id": {
+          "type": "string",
+          "pattern": "^(WORK|MANU|EDIT|PERS|PLAC|INST|CONC|SYMB|TRAD|EVNT)-[0-9]{6}$|^ARCANA-[0-9]{3}$|^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Type-prefixed ids for new entities; existing ARCANA Work IDs and object ids are kept as they are."
+        },
+        "entity_type": {
+          "type": "string",
+          "enum": ["work", "manuscript", "edition", "person", "place", "institution", "concept", "symbol", "tradition", "event"]
+        },
+        "preferred_label": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["zh-Hans"],
+          "properties": {
+            "zh-Hans": { "type": "string", "minLength": 1 },
+            "en": { "type": ["string", "null"] },
+            "la": { "type": ["string", "null"] },
+            "fr": { "type": ["string", "null"] },
+            "de": { "type": ["string", "null"] },
+            "he": { "type": ["string", "null"] },
+            "ar": { "type": ["string", "null"] },
+            "grc": { "type": ["string", "null"] }
+          }
+        },
+        "alternative_labels": { "type": "array", "items": { "type": "string" } },
+        "description": { "type": ["string", "null"] },
+        "life_dates": { "type": ["string", "null"], "description": "Persons only, as established. An attribution does not supply dates." },
+        "external_ids": {
+          "type": "array",
+          "description": "ARK, DOI, shelfmark, VIAF and similar. Each must be verifiable; none is composed from a pattern.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["scheme", "value"],
+            "properties": {
+              "scheme": { "type": "string" },
+              "value": { "type": "string" },
+              "url": { "type": ["string", "null"] }
+            }
+          }
+        },
+        "certainty": { "type": "string", "enum": ["verified", "strongly_supported", "probable", "conjectural", "unknown", "disputed"] },
+        "note": { "type": ["string", "null"], "description": "Why the entity exists and what a reader should not assume about it — e.g. 'legendary figure, not a historical author'." },
+        "bibliography": { "type": "array", "minItems": 1, "items": { "type": "string" } }
+      }
+    }
+  }
+}

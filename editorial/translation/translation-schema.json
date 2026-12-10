@@ -1,0 +1,299 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/LuciusGE/ARCANA/editorial/translation/translation-schema.json",
+  "title": "ARCANA Translation Segment Set",
+  "description": "One record per translated segment, plus the header that makes the set citable. Every segment must resolve to a page in digitization/manifests/page-manifest.json, and must name the transcription version it was made from.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema_version",
+    "translation_id",
+    "work_id",
+    "object_id",
+    "target_language",
+    "source_text_version",
+    "translation_type",
+    "segments"
+  ],
+  "properties": {
+    "$schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "translation_id": {
+      "type": "string",
+      "pattern": "^TR-[a-z0-9-]+$"
+    },
+    "work_id": {
+      "type": "string",
+      "pattern": "^ARCANA-[0-9]{3}$"
+    },
+    "object_id": {
+      "type": "string"
+    },
+    "target_language": {
+      "type": "string",
+      "pattern": "^(zh-Hans|zh-Hant|en|fr|de|la)$"
+    },
+    "source_language": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_text_version": {
+      "type": "string",
+      "minLength": 4,
+      "description": "The transcription this translation was made from, with commit or date. 'catalogue-description (BnF reuse sheet, PDF p.2, read 2026-12-10)' is acceptable; 'the manuscript' is not."
+    },
+    "source_text_status": {
+      "type": "string",
+      "enum": [
+        "human_verified",
+        "human_corrected",
+        "machine_draft",
+        "catalogue_text",
+        "none"
+      ],
+      "description": "The verification level of the base text. A published translation may not rest on machine_draft."
+    },
+    "translation_type": {
+      "type": "string",
+      "enum": [
+        "faithful",
+        "annotated",
+        "reading"
+      ]
+    },
+    "pipeline_demonstration": {
+      "type": "boolean",
+      "description": "True when the set exists to exercise the pipeline rather than to publish a translation of the work."
+    },
+    "quality": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "editorially_reviewed",
+        "scholarly_reviewed"
+      ]
+    },
+    "reviewer": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "review_status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "in_review",
+        "reviewed"
+      ]
+    },
+    "ai_assistance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "used"
+      ],
+      "properties": {
+        "used": {
+          "type": "boolean"
+        },
+        "model": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "model_version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "task_type": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "translation_draft",
+            "terminology_check",
+            "alignment",
+            null
+          ]
+        },
+        "processing_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "prompt_template_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "human_editor": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "segments": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/segment"
+      }
+    },
+    "scope_statement": {
+      "type": "string"
+    }
+  },
+  "$defs": {
+    "segment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "segment_id",
+        "source_page_id",
+        "original_text",
+        "original_language",
+        "chinese_translation",
+        "translation_type",
+        "uncertainty_status",
+        "review_status"
+      ],
+      "properties": {
+        "segment_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+-p[0-9]{4}-s[0-9]{2}$",
+          "description": "Format: <object-id>-p<page>-s<nn>. Derived from the real page index, never from an assumed folio."
+        },
+        "source_page_id": {
+          "type": "string",
+          "pattern": "^p[0-9]{4}$"
+        },
+        "original_text": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Verbatim from the transcription, uncertainty markers included."
+        },
+        "original_language": {
+          "type": "string"
+        },
+        "chinese_translation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "english_translation": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Optional working rendering, shown for comparison; not a second authoritative translation."
+        },
+        "translation_type": {
+          "type": "string",
+          "enum": [
+            "faithful",
+            "annotated",
+            "reading"
+          ]
+        },
+        "uncertainty_status": {
+          "type": "string",
+          "enum": [
+            "certain_translation",
+            "probable_translation",
+            "ambiguous_translation",
+            "editorial_interpretation",
+            "untranslated",
+            "illegible_source"
+          ]
+        },
+        "uncertainty_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "glossary_terms": {
+          "type": "array",
+          "description": "Term ids consulted and the sense applied. A divergence from the glossary default must be stated in uncertainty_note.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "term_id"
+            ],
+            "properties": {
+              "term_id": {
+                "type": "string",
+                "pattern": "^TERM-[0-9]{6}$"
+              },
+              "sense_applied": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "annotation_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^ANN-[0-9]{6}$"
+          }
+        },
+        "bibliography_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "translator_or_editor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ai_model": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ai_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "review_status": {
+          "type": "string",
+          "enum": [
+            "draft",
+            "editorially_reviewed",
+            "scholarly_reviewed"
+          ]
+        },
+        "segment_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -5,99 +5,382 @@
   "description": "Schema for catalog/core-20/core-20.json: exactly twenty work-level records. A work record describes a TEXT, not a manuscript, not a printing and not a scan. Objects belong in catalog/editions/editions.json and in rights/register/. The separation exists because a work transmitted in twelve witnesses has no single rights position, and catalogues that pretend otherwise end up licensing a text by pointing at one scan of it.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["$schema_version", "generated", "phase", "work_count", "works"],
+  "required": [
+    "$schema_version",
+    "generated",
+    "phase",
+    "work_count",
+    "works"
+  ],
   "properties": {
-    "$schema_version": { "type": "string", "const": "1.0.0" },
-    "generated": { "type": "string", "format": "date" },
-    "phase": { "type": "string", "const": "ARCANA Core Collection — Phase I" },
-    "work_count": { "type": "integer", "const": 20 },
-    "description": { "type": "string" },
+    "$schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "generated": {
+      "type": "string",
+      "format": "date"
+    },
+    "phase": {
+      "type": "string",
+      "const": "ARCANA Core Collection — Phase I"
+    },
+    "work_count": {
+      "type": "integer",
+      "const": 20
+    },
+    "description": {
+      "type": "string"
+    },
     "works": {
       "type": "array",
       "minItems": 20,
       "maxItems": 20,
-      "items": { "$ref": "#/$defs/work" }
+      "items": {
+        "$ref": "#/$defs/work"
+      }
     }
   },
   "$defs": {
     "title": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["original", "standardized", "english", "chinese"],
+      "required": [
+        "original",
+        "standardized",
+        "english",
+        "chinese"
+      ],
       "properties": {
-        "original": { "type": "string", "minLength": 1, "description": "Title in the original language, or the conventional form where the original is unstable or multilingual." },
-        "standardized": { "type": "string", "minLength": 1, "description": "The form used in the scholarship and in this catalogue." },
-        "english": { "type": "string", "minLength": 1 },
-        "chinese": { "type": "string", "minLength": 1 }
+        "original": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Title in the original language, or the conventional form where the original is unstable or multilingual."
+        },
+        "standardized": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The form used in the scholarship and in this catalogue."
+        },
+        "english": {
+          "type": "string",
+          "minLength": 1
+        },
+        "chinese": {
+          "type": "string",
+          "minLength": 1
+        }
       }
     },
     "digitalResource": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["resource_id", "institution", "shelfmark", "object_url", "access_status", "verification_status", "verified_date"],
+      "required": [
+        "resource_id",
+        "institution",
+        "shelfmark",
+        "object_url",
+        "access_status",
+        "verification_status",
+        "verified_date"
+      ],
       "properties": {
-        "resource_id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Stable identifier for this digital object. Unique across the catalogue. Where a rights review exists, this equals the register's object_id." },
-        "object_id": { "type": ["string", "null"], "description": "The object_id of the corresponding row in rights/register/rights-register.json, or null when no review row exists yet." },
-        "rights_review_status": { "type": "string", "enum": ["pending", "in_review", "complete", "not_required"], "description": "Explicit state: a digital object without a rights review must say so rather than omit the field." },
-        "institution": { "type": "string", "minLength": 1 },
-        "collection": { "type": ["string", "null"] },
-        "shelfmark": { "type": "string", "minLength": 1 },
-        "title": { "type": ["string", "null"], "description": "Title as the catalogue gives it, verbatim." },
-        "date": { "type": ["string", "null"] },
-        "language": { "type": ["string", "null"] },
-        "permanent_url": { "type": ["string", "null"], "format": "uri", "description": "ARK, DOI, URN or catalogue permalink. Preferred over any other URL." },
-        "object_url": { "type": "string", "format": "uri", "description": "The URL that identifies this object. A portal root is recorded as such, never as a guessed deep link." },
-        "iiif_manifest": { "type": ["string", "null"], "format": "uri" },
-        "download_url": { "type": ["string", "null"], "format": "uri" },
-        "file_format": { "type": ["string", "null"] },
-        "page_or_folio_count": { "type": ["string", "null"] },
-        "access_status": { "type": "string", "enum": ["open_viewer", "open_with_download", "catalogue_only", "restricted", "unverified"] },
-        "rights_statement": { "type": ["string", "null"], "description": "The institution's own words, quoted or closely paraphrased, including the statement type (e.g. 'Public Domain Mark 1.0')." },
-        "institution_terms": { "type": ["string", "null"], "description": "Terms URL, or null where not read." },
-        "verification_status": { "type": "string", "enum": ["verified", "unverified", "unreachable"] },
-        "verified_date": { "type": "string", "format": "date" },
-        "notes": { "type": ["string", "null"] }
+        "resource_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Stable identifier for this digital object. Unique across the catalogue. Where a rights review exists, this equals the register's object_id."
+        },
+        "object_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "The object_id of the corresponding row in rights/register/rights-register.json, or null when no review row exists yet."
+        },
+        "rights_review_status": {
+          "type": "string",
+          "enum": [
+            "pending",
+            "in_review",
+            "complete",
+            "not_required"
+          ],
+          "description": "Explicit state: a digital object without a rights review must say so rather than omit the field."
+        },
+        "institution": {
+          "type": "string",
+          "minLength": 1
+        },
+        "collection": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "shelfmark": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Title as the catalogue gives it, verbatim."
+        },
+        "date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "language": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "permanent_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri",
+          "description": "ARK, DOI, URN or catalogue permalink. Preferred over any other URL."
+        },
+        "object_url": {
+          "type": "string",
+          "format": "uri",
+          "description": "The URL that identifies this object. A portal root is recorded as such, never as a guessed deep link."
+        },
+        "iiif_manifest": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "download_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "file_format": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "page_or_folio_count": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "access_status": {
+          "type": "string",
+          "enum": [
+            "open_viewer",
+            "open_with_download",
+            "catalogue_only",
+            "restricted",
+            "unverified"
+          ]
+        },
+        "rights_statement": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "The institution's own words, quoted or closely paraphrased, including the statement type (e.g. 'Public Domain Mark 1.0')."
+        },
+        "institution_terms": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Terms URL, or null where not read."
+        },
+        "verification_status": {
+          "type": "string",
+          "enum": [
+            "verified",
+            "unverified",
+            "unreachable"
+          ]
+        },
+        "verified_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
       }
     },
     "edition": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["label", "evidence_status"],
+      "required": [
+        "label",
+        "evidence_status"
+      ],
       "properties": {
-        "label": { "type": "string", "minLength": 1, "description": "Human-readable identification: printer, place, year, editor." },
-        "date": { "type": ["string", "null"] },
-        "place": { "type": ["string", "null"] },
-        "printer_publisher": { "type": ["string", "null"] },
-        "language": { "type": ["string", "null"] },
-        "evidence_status": { "type": "string", "enum": ["verified", "standard_reference", "unverified"], "description": "'standard_reference' means the edition is routinely cited in the scholarship but its imprint was not checked against a copy or a catalogue record in this review." }
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Human-readable identification: printer, place, year, editor."
+        },
+        "date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "place": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "printer_publisher": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "language": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidence_status": {
+          "type": "string",
+          "enum": [
+            "verified",
+            "standard_reference",
+            "unverified"
+          ],
+          "description": "'standard_reference' means the edition is routinely cited in the scholarship but its imprint was not checked against a copy or a catalogue record in this review."
+        }
       }
     },
     "witness": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["shelfmark", "institution", "evidence_status"],
+      "required": [
+        "shelfmark",
+        "institution",
+        "evidence_status"
+      ],
       "properties": {
-        "shelfmark": { "type": "string", "minLength": 1 },
-        "institution": { "type": "string", "minLength": 1 },
-        "date": { "type": ["string", "null"] },
-        "language": { "type": ["string", "null"] },
-        "source_status": { "type": "string", "enum": ["official_catalogue", "third_party_list", "unverified"] },
-        "source_url": { "type": ["string", "null"], "format": "uri" },
-        "evidence_status": { "type": "string", "enum": ["verified", "reported", "unverified"] },
-        "notes": { "type": ["string", "null"] }
+        "shelfmark": {
+          "type": "string",
+          "minLength": 1
+        },
+        "institution": {
+          "type": "string",
+          "minLength": 1
+        },
+        "date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "language": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_status": {
+          "type": "string",
+          "enum": [
+            "official_catalogue",
+            "third_party_list",
+            "unverified"
+          ]
+        },
+        "source_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "evidence_status": {
+          "type": "string",
+          "enum": [
+            "verified",
+            "reported",
+            "unverified"
+          ]
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
       }
     },
     "bibliographyItem": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["citation", "source_type", "status"],
+      "required": [
+        "citation",
+        "source_type",
+        "status"
+      ],
       "properties": {
-        "citation": { "type": "string", "minLength": 1 },
-        "source_type": { "type": "string", "enum": ["primary_source", "official_catalogue", "academic_secondary", "third_party_discovery"] },
-        "url": { "type": ["string", "null"] },
-        "accessed": { "type": ["string", "null"], "format": "date" },
-        "status": { "type": "string", "enum": ["verified", "unverified", "cited_from_secondary", "to_obtain"] },
-        "note": { "type": ["string", "null"] }
+        "citation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_type": {
+          "type": "string",
+          "enum": [
+            "primary_source",
+            "official_catalogue",
+            "academic_secondary",
+            "third_party_discovery"
+          ]
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "accessed": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "verified",
+            "unverified",
+            "cited_from_secondary",
+            "to_obtain"
+          ]
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
       }
     },
     "work": {
@@ -128,62 +411,182 @@
         "last_verified"
       ],
       "properties": {
-        "work_id": { "type": "string", "pattern": "^ARCANA-[0-9]{3}$" },
-        "title": { "$ref": "#/$defs/title" },
-        "alternative_titles": { "type": "array", "items": { "type": "string" } },
+        "work_id": {
+          "type": "string",
+          "pattern": "^ARCANA-[0-9]{3}$"
+        },
+        "title": {
+          "$ref": "#/$defs/title"
+        },
+        "alternative_titles": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
         "category_ids": {
           "type": "array",
           "minItems": 1,
           "uniqueItems": true,
-          "items": { "type": "string" },
+          "items": {
+            "type": "string"
+          },
           "description": "Ids from catalog/categories.json. Multiple membership is normal; the first entry is primary for display only."
         },
-        "traditional_author": { "type": ["string", "null"], "description": "The name the tradition attaches to the work, recorded as a claim and never as authorship." },
+        "traditional_author": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "The name the tradition attaches to the work, recorded as a claim and never as authorship."
+        },
         "historical_author_status": {
           "type": "string",
-          "enum": ["established", "attributed", "disputed", "pseudepigraphic", "anonymous", "compilation", "unknown"]
+          "enum": [
+            "established",
+            "attributed",
+            "disputed",
+            "pseudepigraphic",
+            "anonymous",
+            "compilation",
+            "unknown"
+          ]
         },
-        "author_dates": { "type": ["string", "null"], "description": "Birth and death of an established author, with the source recorded in bibliography. Null where authorship is not established." },
+        "author_dates": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Birth and death of an established author, with the source recorded in bibliography. Null where authorship is not established."
+        },
         "composition_date": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["description", "certainty"],
+          "required": [
+            "description",
+            "certainty"
+          ],
           "properties": {
-            "description": { "type": "string", "minLength": 1 },
-            "start": { "type": ["integer", "null"] },
-            "end": { "type": ["integer", "null"] },
+            "description": {
+              "type": "string",
+              "minLength": 1
+            },
+            "start": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "end": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
             "certainty": {
               "type": "string",
-              "enum": ["certain", "approximate", "conjectural", "partially_established", "undetermined"]
+              "enum": [
+                "certain",
+                "approximate",
+                "conjectural",
+                "partially_established",
+                "undetermined"
+              ]
             },
-            "basis": { "type": ["string", "null"], "description": "What the dating rests on. A century alone is not a basis." }
+            "basis": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "What the dating rests on. A century alone is not a basis."
+            }
           }
         },
         "first_print": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["known", "description"],
+          "required": [
+            "known",
+            "description"
+          ],
           "properties": {
-            "known": { "type": "boolean" },
-            "description": { "type": "string", "minLength": 1, "description": "e.g. 'Speyer, 1487' or 'no printed edition identified; manuscript transmission only' or 'not established in this review'." },
-            "evidence_status": { "type": "string", "enum": ["verified", "standard_reference", "unverified"] }
+            "known": {
+              "type": "boolean"
+            },
+            "description": {
+              "type": "string",
+              "minLength": 1,
+              "description": "e.g. 'Speyer, 1487' or 'no printed edition identified; manuscript transmission only' or 'not established in this review'."
+            },
+            "evidence_status": {
+              "type": "string",
+              "enum": [
+                "verified",
+                "standard_reference",
+                "unverified"
+              ]
+            }
           }
         },
-        "original_languages": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "original_languages": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
         "document_types": {
           "type": "array",
           "minItems": 1,
-          "items": { "type": "string", "enum": ["manuscript", "printed-book", "fragment", "roll", "composite-manuscript", "translation", "compilation"] }
+          "items": {
+            "type": "string",
+            "enum": [
+              "manuscript",
+              "printed-book",
+              "fragment",
+              "roll",
+              "composite-manuscript",
+              "translation",
+              "compilation"
+            ]
+          }
         },
-        "research_areas": { "type": "array", "minItems": 1, "items": { "type": "string" } },
-        "historical_summary_zh": { "type": "string", "minLength": 80, "description": "Chinese historical summary. Must be neutral historical prose: no endorsement of supernatural claims, no exoticising. The longer form lives in the individual catalogue file." },
+        "research_areas": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "historical_summary_zh": {
+          "type": "string",
+          "minLength": 80,
+          "description": "Chinese historical summary. Must be neutral historical prose: no endorsement of supernatural claims, no exoticising. The longer form lives in the individual catalogue file."
+        },
         "textual_nature": {
           "type": "string",
-          "enum": ["single_text", "textual_complex", "compilation", "composite_work", "translation_tradition", "corpus"],
+          "enum": [
+            "single_text",
+            "textual_complex",
+            "compilation",
+            "composite_work",
+            "translation_tradition",
+            "corpus"
+          ],
           "description": "Crucial for this corpus: several of these 'works' are families of divergent texts, and registering them as single authored books is a category error."
         },
-        "important_editions": { "type": "array", "items": { "$ref": "#/$defs/edition" } },
-        "manuscript_witnesses": { "type": "array", "items": { "$ref": "#/$defs/witness" } },
+        "important_editions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/edition"
+          }
+        },
+        "manuscript_witnesses": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/witness"
+          }
+        },
         "digital_discovery_status": {
           "type": "string",
           "enum": [
@@ -195,24 +598,192 @@
           ],
           "description": "What kind of digital evidence this review actually obtained. Never upgraded to a more favourable value on the strength of a search result."
         },
-        "digital_resources": { "type": "array", "items": { "$ref": "#/$defs/digitalResource" } },
-        "bibliography": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/bibliographyItem" } },
+        "digital_resources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/digitalResource"
+          }
+        },
+        "bibliography": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/bibliographyItem"
+          }
+        },
         "rights_overview": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["work_status", "work_status_basis", "digital_object_status", "review_status"],
+          "required": [
+            "work_status",
+            "work_status_basis",
+            "digital_object_status",
+            "review_status"
+          ],
           "properties": {
-            "work_status": { "type": "string", "enum": ["public_domain_confirmed", "copyright_protected", "mixed_or_partial", "unknown"] },
-            "work_status_basis": { "type": "string", "minLength": 15, "description": "Why that status, in words. Required precisely so that 'public domain' can never be entered as a default. The threshold is 15 characters rather than a word count because records are written in Chinese and English, where character counts are not comparable." },
-            "digital_object_status": { "type": "string", "enum": ["allowed", "allowed_with_conditions", "not_allowed", "unknown", "not_applicable"] },
-            "review_status": { "type": "string", "enum": ["pending", "in_review", "complete", "superseded"] },
-            "register_object_ids": { "type": "array", "items": { "type": "string" } }
+            "work_status": {
+              "type": "string",
+              "enum": [
+                "public_domain_confirmed",
+                "copyright_protected",
+                "mixed_or_partial",
+                "unknown"
+              ]
+            },
+            "work_status_basis": {
+              "type": "string",
+              "minLength": 15,
+              "description": "Why that status, in words. Required precisely so that 'public domain' can never be entered as a default. The threshold is 15 characters rather than a word count because records are written in Chinese and English, where character counts are not comparable."
+            },
+            "digital_object_status": {
+              "type": "string",
+              "enum": [
+                "allowed",
+                "allowed_with_conditions",
+                "not_allowed",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "review_status": {
+              "type": "string",
+              "enum": [
+                "pending",
+                "in_review",
+                "complete",
+                "superseded"
+              ]
+            },
+            "register_object_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
           }
         },
-        "research_status": { "type": "string", "enum": ["catalogued", "researched", "reviewed"] },
-        "catalogue_file": { "type": "string", "description": "Path to the individual Markdown catalogue file." },
-        "open_questions": { "type": "array", "items": { "type": "string" } },
-        "last_verified": { "type": "string", "format": "date" }
+        "research_status": {
+          "type": "string",
+          "enum": [
+            "catalogued",
+            "researched",
+            "reviewed"
+          ]
+        },
+        "catalogue_file": {
+          "type": "string",
+          "description": "Path to the individual Markdown catalogue file."
+        },
+        "open_questions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "last_verified": {
+          "type": "string",
+          "format": "date"
+        },
+        "translation_languages": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "translation_status": {
+          "type": "string",
+          "enum": [
+            "not_ready",
+            "ready_for_translation",
+            "translation_in_progress",
+            "translation_reviewed",
+            "translation_published",
+            "blocked"
+          ]
+        },
+        "translation_readiness": {
+          "type": "string",
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        "translation_readiness_reason": {
+          "type": "string",
+          "minLength": 15
+        },
+        "source_text_version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "translation_quality": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "draft",
+            "editorially_reviewed",
+            "scholarly_reviewed",
+            null
+          ]
+        },
+        "translation_review_status": {
+          "type": "string",
+          "enum": [
+            "pending",
+            "in_review",
+            "reviewed"
+          ]
+        },
+        "translation_review_location": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "translation_outstanding_issues": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "annotation_status": {
+          "type": "string",
+          "enum": [
+            "none",
+            "draft",
+            "partial",
+            "reviewed"
+          ]
+        },
+        "terminology_status": {
+          "type": "string",
+          "enum": [
+            "none",
+            "seed",
+            "partial",
+            "reviewed"
+          ]
+        },
+        "collation_status": {
+          "type": "string",
+          "enum": [
+            "not_investigated",
+            "witnesses_identified",
+            "multiple_texts_available",
+            "collation_in_progress",
+            "collation_reviewed",
+            "critical_edition_draft",
+            "critical_edition_published",
+            "single_witness_only"
+          ]
+        }
       }
     }
   }

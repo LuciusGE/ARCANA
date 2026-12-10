@@ -1,0 +1,388 @@
+{
+  "$schema_version": "1.0.0",
+  "generated": "2026-12-10",
+  "witness_count": 20,
+  "note": "Twenty witnesses registered. No work has two transcribed witnesses, so no collation can run (collation-policy.md §2). transcription_status is 'none' everywhere, which is the operative fact.",
+  "witnesses": [
+    {
+      "witness_id": "WIT-000001",
+      "work_id": "ARCANA-001",
+      "institution": "Bibliothèque nationale de France",
+      "shelfmark": "Français 14783",
+      "object_id": "bnf-fr14783-pdf",
+      "date": "1401-1500",
+      "language": "frm",
+      "document_type": "manuscript",
+      "transcription_status": "none",
+      "relation_to_other_witnesses": "unknown",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10855360r",
+      "source_status": "official_catalogue",
+      "certainty": "verified",
+      "note": "Object in hand as a PDF delivery; no transcription.",
+      "bibliography": [
+        "BIB-000003"
+      ]
+    },
+    {
+      "witness_id": "WIT-000002",
+      "work_id": "ARCANA-002",
+      "institution": "British Library",
+      "shelfmark": "Sloane MS 3648",
+      "object_id": null,
+      "date": null,
+      "language": null,
+      "document_type": "manuscript",
+      "transcription_status": "none",
+      "relation_to_other_witnesses": "unknown",
+      "source_url": "https://searcharchives.bl.uk/catalog/040-002116038",
+      "source_status": "third_party_list",
+      "certainty": "unknown",
+      "note": "Lead from the Phase II brief; the catalogue record was never opened.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "witness_id": "WIT-000003",
+      "work_id": "ARCANA-002",
+      "institution": "British Library",
+      "shelfmark": "Sloane MS 3825",
+      "object_id": null,
+      "date": null,
+      "language": null,
+      "document_type": "manuscript",
+      "transcription_status": "none",
+      "relation_to_other_witnesses": "unknown",
+      "source_url": null,
+      "source_status": "unverified",
+      "certainty": "unknown",
+      "note": "The witness most often cited for the Lemegeton in the literature; not examined here.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "witness_id": "WIT-000004",
+      "work_id": "ARCANA-003",
+      "institution": "Bayerische Staatsbibliothek",
+      "shelfmark": "Clm 30010",
+      "object_id": "bsb-clm30010",
+      "date": null,
+      "language": "la",
+      "document_type": "manuscript",
+      "transcription_status": "none",
+      "relation_to_other_witnesses": "same_tradition",
+      "source_url": "https://www.digitale-sammlungen.de/en/details/bsb00137282",
+      "source_status": "official_catalogue",
+      "certainty": "verified",
+      "note": "Object page read; 53 canvases; 14th century per the catalogue.",
+      "bibliography": [
+        "BIB-000004"
+      ]
+    },
+    {
+      "witness_id": "WIT-000005",
+      "work_id": "ARCANA-003",
+      "institution": "British Library",
+      "shelfmark": "Sloane MS 1712",
+      "object_id": null,
+      "date": null,
+      "language": null,
+      "document_type": "manuscript",
+      "transcription_status": "none",
+      "relation_to_other_witnesses": "same_tradition",
+      "source_url": null,
+      "source_status": "unverified",
+      "certainty": "unknown",
+      "note": "Lead from the Phase II brief, unexamined.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "witness_id": "WIT-000006",
+      "work_id": "ARCANA-006",
+      "institution": "Bibliothèque nationale de France",
+      "shelfmark": "lat. 10272",
+      "object_id": null,
+      "date": null,
+      "language": null,
+      "document_type": "manuscript",
+      "transcription_status": "none",
+      "relation_to_other_witnesses": "same_tradition",
+      "source_url": "https://www.bphv.eu/en/content/picatrix",
+      "source_status": "third_party_list",
+      "certainty": "probable",
+      "note": "Named in a third-party witness list; not confirmed in the BnF catalogue.",
+      "bibliography": [
+        "BIB-000009"
+      ]
+    },
+    {
+      "witness_id": "WIT-000007",
+      "work_id": "ARCANA-006",
+      "institution": "Bibliothèque nationale de France",
+      "shelfmark": "lat. 7340",
+      "object_id": null,
+      "date": null,
+      "language": null,
+      "document_type": "manuscript",
+      "transcription_status": "none",
+      "relation_to_other_witnesses": "same_tradition",
+      "source_url": "https://www.bphv.eu/en/content/picatrix",
+      "source_status": "third_party_list",
+      "certainty": "probable",
+      "note": "Named in a third-party witness list; not confirmed in the BnF catalogue.",
+      "bibliography": [
+        "BIB-000009"
+      ]
+    },
+    {
+      "witness_id": "WIT-000008",
+      "work_id": "ARCANA-006",
+      "institution": "British Library",
+      "shelfmark": "Sloane 1302",
+      "object_id": null,
+      "date": null,
+      "language": null,
+      "document_type": "manuscript",
+      "transcription_status": "none",
+      "relation_to_other_witnesses": "same_tradition",
+      "source_url": "https://www.bphv.eu/en/content/picatrix",
+      "source_status": "third_party_list",
+      "certainty": "probable",
+      "note": "Named in a third-party witness list.",
+      "bibliography": [
+        "BIB-000009"
+      ]
+    },
+    {
+      "witness_id": "WIT-000009",
+      "work_id": "ARCANA-006",
+      "institution": "British Library",
+      "shelfmark": "Sloane 1305",
+      "object_id": null,
+      "date": null,
+      "language": null,
+      "document_type": "manuscript",
+      "transcription_status": "none",
+      "relation_to_other_witnesses": "same_tradition",
+      "source_url": "https://www.bphv.eu/en/content/picatrix",
+      "source_status": "third_party_list",
+      "certainty": "probable",
+      "note": "Named in a third-party witness list.",
+      "bibliography": [
+        "BIB-000009"
+      ]
+    },
+    {
+      "witness_id": "WIT-000010",
+      "work_id": "ARCANA-006",
+      "institution": "British Library",
+      "shelfmark": "Sloane 3679",
+      "object_id": null,
+      "date": null,
+      "language": null,
+      "document_type": "manuscript",
+      "transcription_status": "none",
+      "relation_to_other_witnesses": "same_tradition",
+      "source_url": "https://www.bphv.eu/en/content/picatrix",
+      "source_status": "third_party_list",
+      "certainty": "probable",
+      "note": "Named in a third-party witness list.",
+      "bibliography": [
+        "BIB-000009"
+      ]
+    },
+    {
+      "witness_id": "WIT-000011",
+      "work_id": "ARCANA-006",
+      "institution": "Biblioteca Apostolica Vaticana",
+      "shelfmark": "Reg. lat. 1283a",
+      "object_id": "vat-reglat1283a",
+      "date": null,
+      "language": null,
+      "document_type": "manuscript",
+      "transcription_status": "none",
+      "relation_to_other_witnesses": "same_tradition",
+      "source_url": "https://www.bphv.eu/en/content/picatrix",
+      "source_status": "third_party_list",
+      "certainty": "probable",
+      "note": "Named in a third-party list; the Vatican site forbids reproduction without authorisation.",
+      "bibliography": [
+        "BIB-000009"
+      ]
+    },
+    {
+      "witness_id": "WIT-000012",
+      "work_id": "ARCANA-006",
+      "institution": "Biblioteca Ambrosiana",
+      "shelfmark": "M. 28 sup.",
+      "object_id": null,
+      "date": null,
+      "language": null,
+      "document_type": "manuscript",
+      "transcription_status": "none",
+      "relation_to_other_witnesses": "same_tradition",
+      "source_url": "https://www.bphv.eu/en/content/picatrix",
+      "source_status": "third_party_list",
+      "certainty": "probable",
+      "note": null,
+      "bibliography": [
+        "BIB-000009"
+      ]
+    },
+    {
+      "witness_id": "WIT-000013",
+      "work_id": "ARCANA-006",
+      "institution": "Národní muzeum, Praha",
+      "shelfmark": "XI a. 19 (2843)",
+      "object_id": null,
+      "date": null,
+      "language": null,
+      "document_type": "manuscript",
+      "transcription_status": "none",
+      "relation_to_other_witnesses": "same_tradition",
+      "source_url": "https://www.bphv.eu/en/content/picatrix",
+      "source_status": "third_party_list",
+      "certainty": "probable",
+      "note": null,
+      "bibliography": [
+        "BIB-000009"
+      ]
+    },
+    {
+      "witness_id": "WIT-000014",
+      "work_id": "ARCANA-014",
+      "institution": "Library of Congress",
+      "shelfmark": "item 2012663406",
+      "object_id": null,
+      "date": "1494",
+      "language": null,
+      "document_type": "printed-book",
+      "transcription_status": "none",
+      "relation_to_other_witnesses": "unknown",
+      "source_url": "https://www.loc.gov/item/2012663406/",
+      "source_status": "official_catalogue",
+      "certainty": "unknown",
+      "note": "1494 Nuremberg printing per the brief; page unread (403).",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "witness_id": "WIT-000015",
+      "work_id": "ARCANA-014",
+      "institution": "Speyer printing",
+      "shelfmark": "1487 (printer Peter Drach)",
+      "object_id": null,
+      "date": null,
+      "language": null,
+      "document_type": "printed-book",
+      "transcription_status": "none",
+      "relation_to_other_witnesses": "unknown",
+      "source_url": null,
+      "source_status": "scholarly_consensus",
+      "certainty": "probable",
+      "note": "First printing, identified by the literature; no copy examined.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "witness_id": "WIT-000016",
+      "work_id": "ARCANA-015",
+      "institution": "Universitätsbibliothek Basel",
+      "shelfmark": "e-rara:99943",
+      "object_id": "erara-e99943",
+      "date": "1563",
+      "language": "la",
+      "document_type": "printed-book",
+      "transcription_status": "none",
+      "relation_to_other_witnesses": "unknown",
+      "source_url": "https://www.e-rara.ch/bau_1/content/titleinfo/27751740",
+      "source_status": "official_catalogue",
+      "certainty": "verified",
+      "note": "1563, five books; public domain mark observed.",
+      "bibliography": [
+        "BIB-000006"
+      ]
+    },
+    {
+      "witness_id": "WIT-000017",
+      "work_id": "ARCANA-015",
+      "institution": "Wellcome Collection",
+      "shelfmark": "work xs3kfk3p",
+      "object_id": "wellcome-xs3kfk3p",
+      "date": "1568",
+      "language": "la",
+      "document_type": "printed-book",
+      "transcription_status": "none",
+      "relation_to_other_witnesses": "unknown",
+      "source_url": "https://wellcomecollection.org/works/xs3kfk3p",
+      "source_status": "official_catalogue",
+      "certainty": "verified",
+      "note": "1568, six books (enlarged); licence not exposed by the API.",
+      "bibliography": [
+        "BIB-000010"
+      ]
+    },
+    {
+      "witness_id": "WIT-000018",
+      "work_id": "ARCANA-019",
+      "institution": "Stiftung der Werke von C. G. Jung",
+      "shelfmark": "e-rara:10570",
+      "object_id": "erara-e10570",
+      "date": "1550",
+      "language": "la",
+      "document_type": "printed-book",
+      "transcription_status": "none",
+      "relation_to_other_witnesses": "unknown",
+      "source_url": "https://www.e-rara.ch/cgj/content/titleinfo/3179372",
+      "source_status": "official_catalogue",
+      "certainty": "verified",
+      "note": "1550, Frankfurt.",
+      "bibliography": [
+        "BIB-000006"
+      ]
+    },
+    {
+      "witness_id": "WIT-000019",
+      "work_id": "ARCANA-017",
+      "institution": "British Library",
+      "shelfmark": "Harley MS 3469",
+      "object_id": "bl-harley3469",
+      "date": "1582",
+      "language": "de",
+      "document_type": "manuscript",
+      "transcription_status": "none",
+      "relation_to_other_witnesses": "unknown",
+      "source_url": null,
+      "source_status": "third_party_list",
+      "certainty": "probable",
+      "note": "Dated 1582 in the literature; viewer unconfirmed.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "witness_id": "WIT-000020",
+      "work_id": "ARCANA-018",
+      "institution": "Zentralbibliothek Zürich",
+      "shelfmark": "Ms. Rh. 172",
+      "object_id": "zbz-rh-172",
+      "date": null,
+      "language": "la",
+      "document_type": "manuscript",
+      "transcription_status": "none",
+      "relation_to_other_witnesses": "unknown",
+      "source_url": "https://www.e-codices.ch/en/list/one/zbz/Ms-Rh-0172",
+      "source_status": "third_party_list",
+      "certainty": "unknown",
+      "note": "Composite manuscript; viewer timed out.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    }
+  ]
+}

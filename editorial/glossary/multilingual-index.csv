@@ -1,0 +1,21 @@
+term_id,original_form,language,script,transliteration,zh-Hans,en,certainty,review_status
+TERM-000001,clavicula,la,Latn,,钥匙／小钥匙,key,conjectural,pending
+TERM-000002,sigillum,la,Latn,,印记,seal,probable,pending
+TERM-000003,character,la,Latn,,字符／灵符,"character, figure",probable,pending
+TERM-000004,conjuratio,la,Latn,,咒召／召唤,conjuration,probable,pending
+TERM-000005,consecratio,la,Latn,,祝圣,consecration,probable,pending
+TERM-000006,oratio,la,Latn,,祷文,prayer,probable,pending
+TERM-000007,experimentum,la,Latn,,操作／实验,"experiment, operation",probable,pending
+TERM-000008,spiritus,la,Latn,,灵体,spirit,probable,pending
+TERM-000009,virtus,la,Latn,,效能／力,"virtue, power",probable,pending
+TERM-000010,nomen,la,Latn,,名号,name,probable,pending
+TERM-000011,pentaculum,la,Latn,,五角符／牌,pentacle,conjectural,pending
+TERM-000012,nigromantia,la,Latn,,巫术／黑术,"necromancy, black magic",strongly_supported,pending
+TERM-000013,astrologia,la,Latn,,占星术,astrology,probable,pending
+TERM-000014,lapis philosophorum,la,Latn,,哲人石,philosophers' stone,probable,pending
+TERM-000015,prima materia,la,Latn,,原初物质,first matter,probable,pending
+TERM-000016,קַבָּלָה,he,Hebr,qabbālāh,卡巴拉,Kabbalah,strongly_supported,pending
+TERM-000017,סְפִירָה,he,Hebr,səfīrāh,塞菲拉,sefirah,probable,pending
+TERM-000018,שֵׁם,he,Hebr,šēm,名,name,probable,pending
+TERM-000019,سِيمِيَاء,ar,Arab,sīmiyā,字母术,simiya,conjectural,pending
+TERM-000020,رُوحَانِيَّات,ar,Arab,rūḥāniyyāt,灵性存在／灵性操作,ruhaniyyat,conjectural,pending

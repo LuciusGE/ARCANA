@@ -1,0 +1,299 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix arcana: <https://github.com/LuciusGE/ARCANA/glossary/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://github.com/LuciusGE/ARCANA/glossary/scheme> a skos:ConceptScheme ;
+    dcterms:title "ARCANA Historical Esoteric Glossary"@en , "ARCANA 历史神秘学术语表"@zh-Hans ;
+    skos:prefLabel "ARCANA Historical Esoteric Glossary"@en ;
+    skos:prefLabel "ARCANA 历史神秘学术语表"@zh-Hans ;
+    dcterms:modified "2026-12-10"^^xsd:date .
+
+arcana:term-000001 a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "钥匙／小钥匙"@zh-Hans ;
+    skos:prefLabel "key"@en ;
+    skos:prefLabel "clavicula"@la ;
+    skos:altLabel "clavicula"@la ;
+    skos:definition "diminutive of clavis; used both of a physical small key and, by extension, of a text that 'opens' an operation"@en ;
+    skos:scopeNote "certainty: conjectural; review: pending; categories: ritual_magic, ceremonial_magic"@en ;
+    skos:broader arcana:category-ritual_magic ;
+    skos:broader arcana:category-ceremonial_magic ;
+    dcterms:source "BIB-000011; BIB-000012" .
+
+arcana:term-000002 a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "印记"@zh-Hans ;
+    skos:prefLabel "seal"@en ;
+    skos:prefLabel "sigillum"@la ;
+    skos:altLabel "sigillum"@la ;
+    skos:definition "a seal, whether impressed in wax or drawn on a surface; modern 'sigil' is a later technical sense and is avoided here"@en ;
+    skos:scopeNote "certainty: probable; review: pending; categories: magical_symbol, ceremonial_magic"@en ;
+    skos:broader arcana:category-magical_symbol ;
+    skos:broader arcana:category-ceremonial_magic ;
+    dcterms:source "BIB-000011" .
+
+arcana:term-000003 a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "字符／灵符"@zh-Hans ;
+    skos:prefLabel "character, figure"@en ;
+    skos:prefLabel "character"@la ;
+    skos:altLabel "character"@la ;
+    skos:definition "a drawn mark that may function as a graphic device rather than a letter; sense varies by context"@en ;
+    skos:scopeNote "certainty: probable; review: pending; categories: magical_symbol, ritual_magic"@en ;
+    skos:broader arcana:category-magical_symbol ;
+    skos:broader arcana:category-ritual_magic ;
+    dcterms:source "BIB-000011" .
+
+arcana:term-000004 a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "咒召／召唤"@zh-Hans ;
+    skos:prefLabel "conjuration"@en ;
+    skos:prefLabel "conjuratio"@la ;
+    skos:altLabel "conjuratio"@la ;
+    skos:definition "an address binding a spirit by oath; 'summoning' alone loses the jurative element"@en ;
+    skos:scopeNote "certainty: probable; review: pending; categories: ritual_magic, demonology"@en ;
+    skos:broader arcana:category-ritual_magic ;
+    skos:broader arcana:category-demonology ;
+    dcterms:source "BIB-000011" .
+
+arcana:term-000005 a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "祝圣"@zh-Hans ;
+    skos:prefLabel "consecration"@en ;
+    skos:prefLabel "consecratio"@la ;
+    skos:altLabel "consecratio"@la ;
+    skos:definition "setting apart for sacred use, in an ecclesiastical register; not 'charging' or 'empowerment'"@en ;
+    skos:scopeNote "certainty: probable; review: pending; categories: ritual_magic, religious_terminology"@en ;
+    skos:broader arcana:category-ritual_magic ;
+    skos:broader arcana:category-religious_terminology ;
+    dcterms:source "BIB-000011" .
+
+arcana:term-000006 a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "祷文"@zh-Hans ;
+    skos:prefLabel "prayer"@en ;
+    skos:prefLabel "oratio"@la ;
+    skos:altLabel "oratio"@la ;
+    skos:definition "a prayer; distinct from a conjuration, though the two are often adjacent in manuscripts"@en ;
+    skos:scopeNote "certainty: probable; review: pending; categories: religious_terminology, ceremonial_magic"@en ;
+    skos:broader arcana:category-religious_terminology ;
+    skos:broader arcana:category-ceremonial_magic ;
+    dcterms:source "BIB-000011" .
+
+arcana:term-000007 a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "操作／实验"@zh-Hans ;
+    skos:prefLabel "experiment, operation"@en ;
+    skos:prefLabel "experimentum"@la ;
+    skos:altLabel "experimentum"@la ;
+    skos:definition "a procedure carried out; not a controlled trial. The medieval sense is operative, not experimental-scientific"@en ;
+    skos:scopeNote "certainty: probable; review: pending; categories: ritual_magic, alchemy"@en ;
+    skos:broader arcana:category-ritual_magic ;
+    skos:broader arcana:category-alchemy ;
+    dcterms:source "BIB-000011" .
+
+arcana:term-000008 a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "灵体"@zh-Hans ;
+    skos:prefLabel "spirit"@en ;
+    skos:prefLabel "spiritus"@la ;
+    skos:altLabel "spiritus"@la ;
+    skos:definition "spirit; in this corpus an addressed non-human agent. 'Entity' and 'being' are modern imports"@en ;
+    skos:scopeNote "certainty: probable; review: pending; categories: demonology, angelology"@en ;
+    skos:broader arcana:category-demonology ;
+    skos:broader arcana:category-angelology ;
+    dcterms:source "BIB-000011" .
+
+arcana:term-000009 a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "效能／力"@zh-Hans ;
+    skos:prefLabel "virtue, power"@en ;
+    skos:prefLabel "virtus"@la ;
+    skos:altLabel "virtus"@la ;
+    skos:definition "the operative property of a thing or name; not the modern physical quantity 'energy'"@en ;
+    skos:scopeNote "certainty: probable; review: pending; categories: ritual_magic, hermetic_philosophy"@en ;
+    skos:broader arcana:category-ritual_magic ;
+    skos:broader arcana:category-hermetic_philosophy ;
+    dcterms:source "BIB-000011" .
+
+arcana:term-000010 a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "名号"@zh-Hans ;
+    skos:prefLabel "name"@en ;
+    skos:prefLabel "nomen"@la ;
+    skos:altLabel "nomen"@la ;
+    skos:definition "a name, and in this corpus frequently an operative instrument; original spellings are preserved"@en ;
+    skos:scopeNote "certainty: probable; review: pending; categories: ritual_magic, angelology"@en ;
+    skos:broader arcana:category-ritual_magic ;
+    skos:broader arcana:category-angelology ;
+    dcterms:source "BIB-000011" .
+
+arcana:term-000011 a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "五角符／牌"@zh-Hans ;
+    skos:prefLabel "pentacle"@en ;
+    skos:prefLabel "pentaculum"@la ;
+    skos:altLabel "pentaculum"@la ;
+    skos:definition "a small figure or plate bearing characters, carried or placed during an operation; the 'five' etymology is traditional and not secure"@en ;
+    skos:scopeNote "certainty: conjectural; review: pending; categories: magical_symbol, ceremonial_magic"@en ;
+    skos:broader arcana:category-magical_symbol ;
+    skos:broader arcana:category-ceremonial_magic ;
+    dcterms:source "BIB-000011; BIB-000013" .
+
+arcana:term-000012 a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "巫术／黑术"@zh-Hans ;
+    skos:prefLabel "necromancy, black magic"@en ;
+    skos:prefLabel "nigromantia"@la ;
+    skos:altLabel "nigromantia"@la ;
+    skos:definition "the medieval Latin term for magic generally, not only for the evocation of the dead; the modern restriction is later"@en ;
+    skos:scopeNote "certainty: strongly_supported; review: pending; categories: ritual_magic, demonology, medieval_scholastic"@en ;
+    skos:broader arcana:category-ritual_magic ;
+    skos:broader arcana:category-demonology ;
+    skos:broader arcana:category-medieval_scholastic ;
+    dcterms:source "BIB-000013" .
+
+arcana:term-000013 a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "占星术"@zh-Hans ;
+    skos:prefLabel "astrology"@en ;
+    skos:prefLabel "astrologia"@la ;
+    skos:altLabel "astrologia"@la ;
+    skos:definition "the technical discipline of judgements from celestial positions; in period usage it may include what is now called astronomy"@en ;
+    skos:scopeNote "certainty: probable; review: pending; categories: astrology, planetary_correspondence"@en ;
+    skos:broader arcana:category-astrology ;
+    skos:broader arcana:category-planetary_correspondence ;
+    dcterms:source "BIB-000011" .
+
+arcana:term-000014 a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "哲人石"@zh-Hans ;
+    skos:prefLabel "philosophers' stone"@en ;
+    skos:prefLabel "lapis philosophorum"@la ;
+    skos:altLabel "lapis philosophorum"@la ;
+    skos:definition "the goal of alchemical operation; the phrase is early modern in this exact form and earlier texts vary"@en ;
+    skos:scopeNote "certainty: probable; review: pending; categories: alchemy, hermetic_philosophy"@en ;
+    skos:broader arcana:category-alchemy ;
+    skos:broader arcana:category-hermetic_philosophy ;
+    dcterms:source "BIB-000014" .
+
+arcana:term-000015 a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "原初物质"@zh-Hans ;
+    skos:prefLabel "first matter"@en ;
+    skos:prefLabel "prima materia"@la ;
+    skos:altLabel "prima materia"@la ;
+    skos:definition "the starting substance of the work, described variously and often deliberately obscurely"@en ;
+    skos:scopeNote "certainty: probable; review: pending; categories: alchemy"@en ;
+    skos:broader arcana:category-alchemy ;
+    dcterms:source "BIB-000014" .
+
+arcana:term-000016 a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "卡巴拉"@zh-Hans ;
+    skos:prefLabel "Kabbalah"@en ;
+    skos:prefLabel "קַבָּלָה"@he ;
+    skos:altLabel "kabbalah"@he ;
+    skos:definition "the Jewish esoteric tradition and its literature; Christian use of the term denotes a distinct, derivative tradition and is not merged with it here"@en ;
+    skos:scopeNote "certainty: strongly_supported; review: pending; categories: kabbalah, religious_terminology"@en ;
+    skos:broader arcana:category-kabbalah ;
+    skos:broader arcana:category-religious_terminology ;
+    dcterms:source "BIB-000013" .
+
+arcana:term-000017 a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "塞菲拉"@zh-Hans ;
+    skos:prefLabel "sefirah"@en ;
+    skos:prefLabel "סְפִירָה"@he ;
+    skos:altLabel "sefirah"@he ;
+    skos:definition "one of the ten emanations in Kabbalistic cosmology; the plural and the system's structure vary by text"@en ;
+    skos:scopeNote "certainty: probable; review: pending; categories: kabbalah, hermetic_philosophy"@en ;
+    skos:broader arcana:category-kabbalah ;
+    skos:broader arcana:category-hermetic_philosophy ;
+    dcterms:source "BIB-000013" .
+
+arcana:term-000018 a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "名"@zh-Hans ;
+    skos:prefLabel "name"@en ;
+    skos:prefLabel "שֵׁם"@he ;
+    skos:altLabel "shem"@he ;
+    skos:definition "'name', and in practical Kabbalah the divine name as an operative entity; the compound with divine names varies"@en ;
+    skos:scopeNote "certainty: probable; review: pending; categories: kabbalah, angelology"@en ;
+    skos:broader arcana:category-kabbalah ;
+    skos:broader arcana:category-angelology ;
+    dcterms:source "BIB-000013" .
+
+arcana:term-000019 a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "字母术"@zh-Hans ;
+    skos:prefLabel "simiya"@en ;
+    skos:prefLabel "سِيمِيَاء"@ar ;
+    skos:altLabel "sīmiyā"@ar ;
+    skos:definition "letter-magic: operations worked through letters, names and their numerical values; a distinct tradition from Latin ceremonial magic"@en ;
+    skos:scopeNote "certainty: conjectural; review: pending; categories: kabbalah, ritual_magic, religious_terminology"@en ;
+    skos:broader arcana:category-kabbalah ;
+    skos:broader arcana:category-ritual_magic ;
+    skos:broader arcana:category-religious_terminology ;
+    dcterms:source "BIB-000013" .
+
+arcana:term-000020 a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "灵性存在／灵性操作"@zh-Hans ;
+    skos:prefLabel "ruhaniyyat"@en ;
+    skos:prefLabel "رُوحَانِيَّات"@ar ;
+    skos:altLabel "rūḥāniyyāt"@ar ;
+    skos:definition "spiritual beings, and by extension the operations addressed to them; the singular/plural and abstract/concrete range is wide"@en ;
+    skos:scopeNote "certainty: conjectural; review: pending; categories: demonology, angelology"@en ;
+    skos:broader arcana:category-demonology ;
+    skos:broader arcana:category-angelology ;
+    dcterms:source "BIB-000013" .
+
+arcana:category-alchemy a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "alchemy"@en .
+
+arcana:category-angelology a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "angelology"@en .
+
+arcana:category-astrology a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "astrology"@en .
+
+arcana:category-ceremonial_magic a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "ceremonial_magic"@en .
+
+arcana:category-demonology a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "demonology"@en .
+
+arcana:category-hermetic_philosophy a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "hermetic_philosophy"@en .
+
+arcana:category-kabbalah a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "kabbalah"@en .
+
+arcana:category-magical_symbol a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "magical_symbol"@en .
+
+arcana:category-medieval_scholastic a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "medieval_scholastic"@en .
+
+arcana:category-planetary_correspondence a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "planetary_correspondence"@en .
+
+arcana:category-religious_terminology a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "religious_terminology"@en .
+
+arcana:category-ritual_magic a skos:Concept ;
+    skos:inScheme <https://github.com/LuciusGE/ARCANA/glossary/scheme> ;
+    skos:prefLabel "ritual_magic"@en .

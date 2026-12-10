@@ -14,6 +14,36 @@ project releases.
 
 ## [Unreleased]
 
+### Added — Phase IV (2026-12-10)
+
+**Editorial infrastructure (`editorial/`)**
+- `EDITORIAL_POLICY.md`: provenance, uncertainty-as-content, no fabrication, honest status, and the
+  prohibition that governs the phase — *no translation is made from an image*.
+- `policies/`: seven standards (translation, annotation, collation, terminology, citation,
+  transparency, quality control).
+- Schemas: translation segments, annotations, terms, witnesses, variants, entities, relations,
+  bibliography.
+- `glossary/`: 20 seed terms with etymology, labels, certainty and sources; 13 conceptual relations;
+  a generated multilingual index.
+- `knowledge-graph/`: 62 entities, 56 relations, SKOS export; `related_to` restricted to
+  `editorial_classification`; no `owl:sameAs` anywhere.
+- `collation/`: 20 witnesses registered, 0 variants — because no witness is transcribed.
+- `references/`: 16 bibliography entries, every one grade- and status-labelled.
+- `scripts/`: six validators over a shared library, plus a report generator; CI workflow with eight
+  steps.
+
+### Phase IV findings worth recording
+- **Zero works are ready for scholarly translation.** 0 at grade A or B; 8 blocked by rights or source
+  (D); 12 with no usable digital text (E). The audit is generated from the data, not narrated.
+- **The pilot's translation is a demonstration, not a translation.** Four segments of BnF's catalogue
+  description, marked `pipeline_demonstration: true`. It states out loud that the *Clavicula
+  Salomonis* has not been translated, and why: no transcription exists.
+- **One substantive finding from a title line.** The catalogue records the manuscript as *mise de
+  latin en françois* — a French translation of a Latin text — which places the object in the vernacular
+  reception of the tradition rather than in its Latin transmission (annotation ANN-000002).
+- **No variants, and that is the correct number.** Twenty witnesses registered; a variant requires two
+  witnesses transcribed at `human_corrected`; none is transcribed.
+
 ### Added — Phase III (2026-12-10)
 
 **Digitization infrastructure (`digitization/`)**

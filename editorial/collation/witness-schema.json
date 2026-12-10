@@ -1,0 +1,161 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/LuciusGE/ARCANA/editorial/collation/witness-schema.json",
+  "title": "ARCANA Witness Registry",
+  "description": "Textual witnesses available for comparison. A witness is registered when it is identified, not when it is transcribed; transcription_status decides whether it can actually be used in a collation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema_version",
+    "generated",
+    "witness_count",
+    "witnesses"
+  ],
+  "properties": {
+    "$schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "generated": {
+      "type": "string",
+      "format": "date"
+    },
+    "witness_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "witnesses": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/witness"
+      }
+    },
+    "note": {
+      "type": "string"
+    }
+  },
+  "$defs": {
+    "witness": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "witness_id",
+        "work_id",
+        "institution",
+        "shelfmark",
+        "document_type",
+        "transcription_status",
+        "relation_to_other_witnesses",
+        "certainty",
+        "bibliography"
+      ],
+      "properties": {
+        "witness_id": {
+          "type": "string",
+          "pattern": "^WIT-[0-9]{6}$"
+        },
+        "work_id": {
+          "type": "string",
+          "pattern": "^ARCANA-[0-9]{3}$"
+        },
+        "institution": {
+          "type": "string",
+          "minLength": 1
+        },
+        "shelfmark": {
+          "type": "string",
+          "minLength": 1
+        },
+        "object_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Null when the witness is known only from a catalogue or a third-party list."
+        },
+        "date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "language": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "document_type": {
+          "type": "string",
+          "enum": [
+            "manuscript",
+            "printed-book",
+            "fragment",
+            "translation",
+            "unknown"
+          ]
+        },
+        "transcription_status": {
+          "type": "string",
+          "enum": [
+            "none",
+            "machine_draft",
+            "human_corrected",
+            "human_verified"
+          ],
+          "description": "Only human_corrected or better may enter a collation."
+        },
+        "relation_to_other_witnesses": {
+          "type": "string",
+          "enum": [
+            "unrelated",
+            "copy_of",
+            "derived_from",
+            "same_tradition",
+            "unknown"
+          ],
+          "description": "Asserted only with evidence; 'same_tradition' is the honest default for this corpus."
+        },
+        "source_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_status": {
+          "type": "string",
+          "enum": [
+            "official_catalogue",
+            "third_party_list",
+            "scholarly_consensus",
+            "unverified"
+          ]
+        },
+        "certainty": {
+          "type": "string",
+          "enum": [
+            "verified",
+            "strongly_supported",
+            "probable",
+            "conjectural",
+            "unknown",
+            "disputed"
+          ]
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "bibliography": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

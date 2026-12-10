@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/LuciusGE/ARCANA/editorial/collation/variant-schema.json",
+  "title": "ARCANA Variant Record",
+  "description": "One difference between two or more transcribed witnesses at a defined point. A variant requires that every witness cited has a transcription at human_corrected or better; a machine-drafted witness cannot supply a reading, because its differences may be OCR errors rather than historical variation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema_version",
+    "generated",
+    "variant_count",
+    "variants"
+  ],
+  "properties": {
+    "$schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "generated": {
+      "type": "string",
+      "format": "date"
+    },
+    "variant_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "variants": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/variant"
+      }
+    },
+    "note": {
+      "type": "string"
+    }
+  },
+  "$defs": {
+    "variant": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "variant_id",
+        "work_id",
+        "witness_ids",
+        "segment_ids",
+        "readings",
+        "variant_type",
+        "confidence",
+        "reviewer"
+      ],
+      "properties": {
+        "variant_id": {
+          "type": "string",
+          "pattern": "^VAR-[0-9]{6}$"
+        },
+        "work_id": {
+          "type": "string",
+          "pattern": "^ARCANA-[0-9]{3}$"
+        },
+        "witness_ids": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "string",
+            "pattern": "^WIT-[0-9]{6}$"
+          }
+        },
+        "segment_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "readings": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "witness_id",
+              "reading"
+            ],
+            "properties": {
+              "witness_id": {
+                "type": "string"
+              },
+              "reading": {
+                "type": "string",
+                "description": "Verbatim, with uncertainty markers preserved."
+              }
+            }
+          }
+        },
+        "variant_type": {
+          "type": "string",
+          "enum": [
+            "orthographic_variant",
+            "morphological_variant",
+            "lexical_variant",
+            "syntactic_variant",
+            "omission",
+            "addition",
+            "transposition",
+            "scribal_correction",
+            "abbreviation_difference",
+            "translation_difference",
+            "layout_difference",
+            "symbol_difference",
+            "uncertain_reading"
+          ]
+        },
+        "editorial_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "bibliography": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "confidence": {
+          "type": "string",
+          "enum": [
+            "verified",
+            "strongly_supported",
+            "probable",
+            "conjectural",
+            "disputed"
+          ]
+        },
+        "reviewer": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

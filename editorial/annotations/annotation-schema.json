@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/LuciusGE/ARCANA/editorial/annotations/annotation-schema.json",
+  "title": "ARCANA Annotation Record",
+  "description": "A note attached to a specific place, with a source. page_id and segment_id must both resolve; a note that cannot be located cannot be checked.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["annotation_id", "work_id", "object_id", "page_id", "category", "language", "title", "content", "certainty", "author", "review_status", "created_at"],
+  "properties": {
+    "annotation_id": { "type": "string", "pattern": "^ANN-[0-9]{6}$" },
+    "work_id": { "type": "string", "pattern": "^ARCANA-[0-9]{3}$" },
+    "object_id": { "type": "string" },
+    "page_id": { "type": "string", "pattern": "^p[0-9]{4}$" },
+    "segment_id": { "type": ["string", "null"], "description": "Null only for notes about a page as a whole (for example a figure occupying the lower half of the page)." },
+    "category": {
+      "type": "string",
+      "enum": ["linguistic", "historical", "personality", "place", "esoteric_term", "symbol", "textual", "cross_reference"]
+    },
+    "secondary_categories": { "type": "array", "items": { "type": "string" } },
+    "language": { "type": "string", "pattern": "^(zh-Hans|en)$" },
+    "title": { "type": "string", "minLength": 1 },
+    "content": { "type": "string", "minLength": 20 },
+    "source_references": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" },
+      "description": "Bibliography source ids. A historical claim without one is a defect; a linguistic observation may cite the object itself."
+    },
+    "historical_claims": { "type": "array", "items": { "type": "string" } },
+    "certainty": { "type": "string", "enum": ["verified", "strongly_supported", "probable", "conjectural", "unknown", "disputed"] },
+    "disputed_positions": {
+      "type": "array",
+      "description": "Required when certainty is 'disputed': the competing positions, each with a source.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["position", "source_reference"],
+        "properties": {
+          "position": { "type": "string" },
+          "source_reference": { "type": "string" }
+        }
+      }
+    },
+    "author": { "type": "string", "minLength": 1 },
+    "review_status": { "type": "string", "enum": ["draft", "in_review", "reviewed"] },
+    "created_at": { "type": "string", "format": "date" },
+    "updated_at": { "type": ["string", "null"], "format": "date" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "certainty": { "const": "disputed" } } },
+      "then": { "required": ["disputed_positions"] }
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/LuciusGE/ARCANA/editorial/glossary/terms.schema.json",
+  "title": "ARCANA Historical Terminology Base",
+  "description": "Controlled vocabulary of historical terms. Identifiers are TERM-nnnnnn; a Chinese or English label is never an identifier. Empty fields are permitted and mean 'not established'; invented content is not permitted.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema_version",
+    "generated",
+    "term_count",
+    "terms"
+  ],
+  "properties": {
+    "$schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "generated": {
+      "type": "string",
+      "format": "date"
+    },
+    "term_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "terms": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/term"
+      }
+    },
+    "policy_note": {
+      "type": "string"
+    }
+  },
+  "$defs": {
+    "term": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "term_id",
+        "original_form",
+        "normalized_form",
+        "original_language",
+        "original_script",
+        "alternative_labels",
+        "categories",
+        "certainty",
+        "review_status",
+        "bibliography"
+      ],
+      "properties": {
+        "term_id": {
+          "type": "string",
+          "pattern": "^TERM-[0-9]{6}$"
+        },
+        "original_form": {
+          "type": "string",
+          "minLength": 1,
+          "description": "As attested, including historical spelling."
+        },
+        "normalized_form": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The lemma form used for indexing. Not a modernisation of the attested form."
+        },
+        "original_language": {
+          "type": "string",
+          "pattern": "^(la|frm|fr|he|ar|grc|de|en)$"
+        },
+        "original_script": {
+          "type": "string",
+          "pattern": "^(Latn|Hebr|Arab|Grek)$"
+        },
+        "transliteration": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "chinese_preferred_label": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Null when no established Chinese rendering exists. Never filled with a coinage to look complete."
+        },
+        "english_preferred_label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "alternative_labels": {
+          "type": "array",
+          "description": "Historical spellings, dialect forms, competing scholarly renderings. Never merged away.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "label"
+            ],
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "language": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "note": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "categories": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "enum": [
+              "ritual_magic",
+              "ceremonial_magic",
+              "alchemy",
+              "astrology",
+              "hermetic_philosophy",
+              "kabbalah",
+              "angelology",
+              "demonology",
+              "divination",
+              "planetary_correspondence",
+              "magical_symbol",
+              "religious_terminology",
+              "medieval_scholastic",
+              "manuscript_terminology"
+            ]
+          }
+        },
+        "historical_meaning": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Period sense, with a source in bibliography. Null when the sources are not in hand."
+        },
+        "contextual_meaning": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "The sense in the specific object where it is attested."
+        },
+        "linguistic_origin": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Etymology, as far as it is established. 'Latin clavis' is safe; a reconstructed Indo-European root is not, unless sourced."
+        },
+        "source_work_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "source_object_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "source_page_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "related_terms": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^TERM-[0-9]{6}$"
+          }
+        },
+        "broader_concepts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "narrower_concepts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "bibliography": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          },
+          "description": "Bibliography source ids. At least one is required, even when the entry is 'to_obtain'."
+        },
+        "certainty": {
+          "type": "string",
+          "enum": [
+            "verified",
+            "strongly_supported",
+            "probable",
+            "conjectural",
+            "unknown",
+            "disputed"
+          ]
+        },
+        "review_status": {
+          "type": "string",
+          "enum": [
+            "pending",
+            "in_review",
+            "reviewed"
+          ]
+        }
+      }
+    }
+  }
+}

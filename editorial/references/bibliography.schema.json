@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/LuciusGE/ARCANA/editorial/references/bibliography.schema.json",
+  "title": "ARCANA Bibliography",
+  "description": "Source database. Every entry carries a grade and a citation_status, so that a borrowed or unseen citation is labelled rather than laundered into authority.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["$schema_version", "generated", "entry_count", "entries"],
+  "properties": {
+    "$schema_version": { "type": "string", "const": "1.0.0" },
+    "generated": { "type": "string", "format": "date" },
+    "entry_count": { "type": "integer", "minimum": 0 },
+    "entries": { "type": "array", "items": { "$ref": "#/$defs/entry" } }
+  },
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id", "title", "source_type", "citation_status"],
+      "properties": {
+        "source_id": { "type": "string", "pattern": "^BIB-[0-9]{6}$" },
+        "title": { "type": "string", "minLength": 1 },
+        "author": { "type": ["string", "null"] },
+        "editor": { "type": ["string", "null"] },
+        "publisher": { "type": ["string", "null"] },
+        "publication_place": { "type": ["string", "null"] },
+        "publication_year": { "type": ["string", "null"], "description": "String, because 'c. 1490' and '15th century' are legitimate and '1490' would be a claim." },
+        "journal": { "type": ["string", "null"] },
+        "volume": { "type": ["string", "null"] },
+        "issue": { "type": ["string", "null"] },
+        "pages": { "type": ["string", "null"] },
+        "doi": { "type": ["string", "null"] },
+        "isbn": { "type": ["string", "null"] },
+        "url": { "type": ["string", "null"] },
+        "accessed_at": { "type": ["string", "null"], "format": "date" },
+        "source_type": {
+          "type": "string",
+          "enum": ["primary_source", "official_catalogue", "scholarly_publication", "academic_database",
+                   "specialist_reference", "secondary_website", "unverified_source"]
+        },
+        "citation_status": {
+          "type": "string",
+          "enum": ["verified", "read", "cited_from_secondary", "to_obtain", "unverified"],
+          "description": "'verified' and 'read' mean the item was actually consulted; 'cited_from_secondary' and 'to_obtain' mean it was not, and say so."
+        },
+        "rights_note": { "type": ["string", "null"] },
+        "notes": { "type": ["string", "null"] }
+      }
+    }
+  }
+}

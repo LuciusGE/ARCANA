@@ -1,0 +1,1433 @@
+{
+  "$schema_version": "1.0.0",
+  "generated": "2026-12-10",
+  "entity_count": 62,
+  "entities": [
+    {
+      "entity_id": "ARCANA-001",
+      "entity_type": "work",
+      "preferred_label": {
+        "zh-Hans": "所罗门之钥",
+        "en": "Key of Solomon",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": "Work-level entity; ids are the existing ARCANA Work IDs, kept unchanged.",
+      "bibliography": [
+        "BIB-000003"
+      ]
+    },
+    {
+      "entity_id": "ARCANA-002",
+      "entity_type": "work",
+      "preferred_label": {
+        "zh-Hans": "所罗门小钥匙",
+        "en": "Lesser Key of Solomon",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": "Work-level entity; ids are the existing ARCANA Work IDs, kept unchanged.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "ARCANA-003",
+      "entity_type": "work",
+      "preferred_label": {
+        "zh-Hans": "神秘艺术",
+        "en": "Ars notoria",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": "Work-level entity; ids are the existing ARCANA Work IDs, kept unchanged.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "ARCANA-004",
+      "entity_type": "work",
+      "preferred_label": {
+        "zh-Hans": "贺诺留斯誓书",
+        "en": "Sworn Book of Honorius",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": "Work-level entity; ids are the existing ARCANA Work IDs, kept unchanged.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "ARCANA-005",
+      "entity_type": "work",
+      "preferred_label": {
+        "zh-Hans": "七日书",
+        "en": "Heptameron",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": "Work-level entity; ids are the existing ARCANA Work IDs, kept unchanged.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "ARCANA-006",
+      "entity_type": "work",
+      "preferred_label": {
+        "zh-Hans": "皮卡特里克斯",
+        "en": "Picatrix",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": "Work-level entity; ids are the existing ARCANA Work IDs, kept unchanged.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "ARCANA-007",
+      "entity_type": "work",
+      "preferred_label": {
+        "zh-Hans": "神秘哲学三书",
+        "en": "Three Books of Occult Philosophy",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": "Work-level entity; ids are the existing ARCANA Work IDs, kept unchanged.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "ARCANA-008",
+      "entity_type": "work",
+      "preferred_label": {
+        "zh-Hans": "赫尔墨斯文集",
+        "en": "Corpus Hermeticum",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": "Work-level entity; ids are the existing ARCANA Work IDs, kept unchanged.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "ARCANA-009",
+      "entity_type": "work",
+      "preferred_label": {
+        "zh-Hans": "阿斯克勒庇俄斯篇",
+        "en": "Asclepius",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": "Work-level entity; ids are the existing ARCANA Work IDs, kept unchanged.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "ARCANA-010",
+      "entity_type": "work",
+      "preferred_label": {
+        "zh-Hans": "创造之书",
+        "en": "Sefer Yetzirah",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": "Work-level entity; ids are the existing ARCANA Work IDs, kept unchanged.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "ARCANA-011",
+      "entity_type": "work",
+      "preferred_label": {
+        "zh-Hans": "光辉之书",
+        "en": "Zohar",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": "Work-level entity; ids are the existing ARCANA Work IDs, kept unchanged.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "ARCANA-012",
+      "entity_type": "work",
+      "preferred_label": {
+        "zh-Hans": "天使拉结尔之书",
+        "en": "Sefer Raziel",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": "Work-level entity; ids are the existing ARCANA Work IDs, kept unchanged.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "ARCANA-013",
+      "entity_type": "work",
+      "preferred_label": {
+        "zh-Hans": "四书",
+        "en": "Tetrabiblos",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": "Work-level entity; ids are the existing ARCANA Work IDs, kept unchanged.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "ARCANA-014",
+      "entity_type": "work",
+      "preferred_label": {
+        "zh-Hans": "女巫之锤",
+        "en": "Malleus maleficarum",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": "Work-level entity; ids are the existing ARCANA Work IDs, kept unchanged.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "ARCANA-015",
+      "entity_type": "work",
+      "preferred_label": {
+        "zh-Hans": "论恶魔幻术",
+        "en": "De praestigiis daemonum",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": "Work-level entity; ids are the existing ARCANA Work IDs, kept unchanged.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "ARCANA-016",
+      "entity_type": "work",
+      "preferred_label": {
+        "zh-Hans": "女巫汇编",
+        "en": "Compendium maleficarum",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": "Work-level entity; ids are the existing ARCANA Work IDs, kept unchanged.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "ARCANA-017",
+      "entity_type": "work",
+      "preferred_label": {
+        "zh-Hans": "太阳的光辉",
+        "en": "Splendor Solis",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": "Work-level entity; ids are the existing ARCANA Work IDs, kept unchanged.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "ARCANA-018",
+      "entity_type": "work",
+      "preferred_label": {
+        "zh-Hans": "曙光初现",
+        "en": "Aurora consurgens",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": "Work-level entity; ids are the existing ARCANA Work IDs, kept unchanged.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "ARCANA-019",
+      "entity_type": "work",
+      "preferred_label": {
+        "zh-Hans": "哲人玫瑰园",
+        "en": "Rosarium philosophorum",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": "Work-level entity; ids are the existing ARCANA Work IDs, kept unchanged.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "ARCANA-020",
+      "entity_type": "work",
+      "preferred_label": {
+        "zh-Hans": "逃逸的阿塔兰忒",
+        "en": "Atalanta fugiens",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": "Work-level entity; ids are the existing ARCANA Work IDs, kept unchanged.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "INST-000001",
+      "entity_type": "institution",
+      "preferred_label": {
+        "zh-Hans": "法国国家图书馆",
+        "en": "Bibliothèque nationale de France",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": null,
+      "bibliography": [
+        "BIB-000002"
+      ]
+    },
+    {
+      "entity_id": "INST-000002",
+      "entity_type": "institution",
+      "preferred_label": {
+        "zh-Hans": "巴伐利亚州立图书馆",
+        "en": "Bayerische Staatsbibliothek",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": null,
+      "bibliography": [
+        "BIB-000004"
+      ]
+    },
+    {
+      "entity_id": "INST-000003",
+      "entity_type": "institution",
+      "preferred_label": {
+        "zh-Hans": "大英图书馆",
+        "en": "British Library",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": null,
+      "bibliography": [
+        "BIB-000007"
+      ]
+    },
+    {
+      "entity_id": "INST-000004",
+      "entity_type": "institution",
+      "preferred_label": {
+        "zh-Hans": "梵蒂冈宗座图书馆",
+        "en": "Biblioteca Apostolica Vaticana",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": null,
+      "bibliography": [
+        "BIB-000008"
+      ]
+    },
+    {
+      "entity_id": "INST-000005",
+      "entity_type": "institution",
+      "preferred_label": {
+        "zh-Hans": "美国国会图书馆",
+        "en": "Library of Congress",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "probable",
+      "note": null,
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "INST-000006",
+      "entity_type": "institution",
+      "preferred_label": {
+        "zh-Hans": "惠康收藏",
+        "en": "Wellcome Collection",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": null,
+      "bibliography": [
+        "BIB-000010"
+      ]
+    },
+    {
+      "entity_id": "INST-000007",
+      "entity_type": "institution",
+      "preferred_label": {
+        "zh-Hans": "苏黎世中央图书馆",
+        "en": "Zentralbibliothek Zürich",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "probable",
+      "note": null,
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "INST-000008",
+      "entity_type": "institution",
+      "preferred_label": {
+        "zh-Hans": "巴塞尔大学图书馆",
+        "en": "Universitätsbibliothek Basel",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": null,
+      "bibliography": [
+        "BIB-000006"
+      ]
+    },
+    {
+      "entity_id": "PERS-000001",
+      "entity_type": "person",
+      "preferred_label": {
+        "zh-Hans": "所罗门（传说人物）",
+        "en": "Solomon (legendary)",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": "c. 10th c. BCE (traditional)",
+      "external_ids": [],
+      "certainty": "unknown",
+      "note": "Legendary figure. The attribution of the Solomonic texts to him is a claim made by the texts; he is not recorded as their author.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "PERS-000002",
+      "entity_type": "person",
+      "preferred_label": {
+        "zh-Hans": "阿格里帕",
+        "en": "Heinrich Cornelius Agrippa von Nettesheim",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": "1486–1535",
+      "external_ids": [],
+      "certainty": "verified",
+      "note": null,
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "PERS-000003",
+      "entity_type": "person",
+      "preferred_label": {
+        "zh-Hans": "约翰·魏尔",
+        "en": "Johann Weyer",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": "1515–1588",
+      "external_ids": [],
+      "certainty": "verified",
+      "note": null,
+      "bibliography": [
+        "BIB-000010"
+      ]
+    },
+    {
+      "entity_id": "PERS-000004",
+      "entity_type": "person",
+      "preferred_label": {
+        "zh-Hans": "米夏埃尔·迈尔",
+        "en": "Michael Maier",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": "1568–1622",
+      "external_ids": [],
+      "certainty": "verified",
+      "note": null,
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "PERS-000005",
+      "entity_type": "person",
+      "preferred_label": {
+        "zh-Hans": "海因里希·克拉默",
+        "en": "Heinrich Kramer (Institoris)",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": "c. 1430–1505",
+      "external_ids": [],
+      "certainty": "strongly_supported",
+      "note": "Principal author of the Malleus; the joint attribution to Sprenger is doubted in modern scholarship.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "PERS-000006",
+      "entity_type": "person",
+      "preferred_label": {
+        "zh-Hans": "弗朗切斯科·瓜佐",
+        "en": "Francesco Maria Guazzo",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": "c. 1570 – after c. 1630",
+      "external_ids": [],
+      "certainty": "probable",
+      "note": "Birth and death dates are not securely established; the range given is approximate.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "PERS-000007",
+      "entity_type": "person",
+      "preferred_label": {
+        "zh-Hans": "托勒密",
+        "en": "Claudius Ptolemaeus",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": "c. 100 – c. 170",
+      "external_ids": [],
+      "certainty": "verified",
+      "note": null,
+      "bibliography": [
+        "BIB-000016"
+      ]
+    },
+    {
+      "entity_id": "TRAD-000001",
+      "entity_type": "tradition",
+      "preferred_label": {
+        "zh-Hans": "所罗门魔法传统",
+        "en": "Solomonic magic",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "probable",
+      "note": "Working classification of the project, not a self-designation of the historical texts.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "TRAD-000002",
+      "entity_type": "tradition",
+      "preferred_label": {
+        "zh-Hans": "赫尔墨斯主义",
+        "en": "Hermeticism",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "probable",
+      "note": "Working classification of the project, not a self-designation of the historical texts.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "TRAD-000003",
+      "entity_type": "tradition",
+      "preferred_label": {
+        "zh-Hans": "卡巴拉",
+        "en": "Kabbalah",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "probable",
+      "note": "Working classification of the project, not a self-designation of the historical texts.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "TRAD-000004",
+      "entity_type": "tradition",
+      "preferred_label": {
+        "zh-Hans": "炼金术传统",
+        "en": "Alchemy",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "probable",
+      "note": "Working classification of the project, not a self-designation of the historical texts.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "CONC-000001",
+      "entity_type": "concept",
+      "preferred_label": {
+        "zh-Hans": "钥匙（作为文本隐喻）",
+        "en": "clavicula (as textual instrument)",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "probable",
+      "note": "Glossary term TERM-000001.",
+      "bibliography": [
+        "BIB-000011"
+      ]
+    },
+    {
+      "entity_id": "CONC-000002",
+      "entity_type": "concept",
+      "preferred_label": {
+        "zh-Hans": "印记",
+        "en": "sigillum",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "probable",
+      "note": "Glossary term TERM-000002.",
+      "bibliography": [
+        "BIB-000011"
+      ]
+    },
+    {
+      "entity_id": "CONC-000003",
+      "entity_type": "concept",
+      "preferred_label": {
+        "zh-Hans": "咒召",
+        "en": "conjuratio",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "probable",
+      "note": "Glossary term TERM-000004.",
+      "bibliography": [
+        "BIB-000011"
+      ]
+    },
+    {
+      "entity_id": "CONC-000004",
+      "entity_type": "concept",
+      "preferred_label": {
+        "zh-Hans": "巫术（中世纪拉丁义）",
+        "en": "nigromantia",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "probable",
+      "note": "Glossary term TERM-000012.",
+      "bibliography": [
+        "BIB-000011"
+      ]
+    },
+    {
+      "entity_id": "CONC-000005",
+      "entity_type": "concept",
+      "preferred_label": {
+        "zh-Hans": "原初物质",
+        "en": "prima materia",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "probable",
+      "note": "Glossary term TERM-000015.",
+      "bibliography": [
+        "BIB-000011"
+      ]
+    },
+    {
+      "entity_id": "CONC-000006",
+      "entity_type": "concept",
+      "preferred_label": {
+        "zh-Hans": "塞菲拉",
+        "en": "sefirah",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "probable",
+      "note": "Glossary term TERM-000017.",
+      "bibliography": [
+        "BIB-000011"
+      ]
+    },
+    {
+      "entity_id": "PLAC-000001",
+      "entity_type": "place",
+      "preferred_label": {
+        "zh-Hans": "巴黎",
+        "en": "Paris",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": null,
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "PLAC-000002",
+      "entity_type": "place",
+      "preferred_label": {
+        "zh-Hans": "慕尼黑",
+        "en": "Munich",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": null,
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "PLAC-000003",
+      "entity_type": "place",
+      "preferred_label": {
+        "zh-Hans": "伦敦",
+        "en": "London",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": null,
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "PLAC-000004",
+      "entity_type": "place",
+      "preferred_label": {
+        "zh-Hans": "梵蒂冈城",
+        "en": "Vatican City",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": null,
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "bnf-fr14783",
+      "entity_type": "manuscript",
+      "preferred_label": {
+        "zh-Hans": "法国国家图书馆藏《所罗门之钥》（目录目标）",
+        "en": "bnf-fr14783",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "probable",
+      "note": "Object entity; id equals the rights-register object_id, so the graph and the register cannot diverge.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "bnf-fr14783-pdf",
+      "entity_type": "manuscript",
+      "preferred_label": {
+        "zh-Hans": "法国国家图书馆藏《所罗门之钥》PDF 交付件",
+        "en": "bnf-fr14783-pdf",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": "Object entity; id equals the rights-register object_id, so the graph and the register cannot diverge.",
+      "bibliography": [
+        "BIB-000003"
+      ]
+    },
+    {
+      "entity_id": "bsb-clm30010",
+      "entity_type": "manuscript",
+      "preferred_label": {
+        "zh-Hans": "巴伐利亚藏《神秘艺术》Clm 30010",
+        "en": "bsb-clm30010",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "verified",
+      "note": "Object entity; id equals the rights-register object_id, so the graph and the register cannot diverge.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "erara-e99943",
+      "entity_type": "manuscript",
+      "preferred_label": {
+        "zh-Hans": "巴塞尔藏《论恶魔幻术》1563",
+        "en": "erara-e99943",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "probable",
+      "note": "Object entity; id equals the rights-register object_id, so the graph and the register cannot diverge.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "erara-e10570",
+      "entity_type": "manuscript",
+      "preferred_label": {
+        "zh-Hans": "荣格基金会藏《哲人玫瑰园》1550",
+        "en": "erara-e10570",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "probable",
+      "note": "Object entity; id equals the rights-register object_id, so the graph and the register cannot diverge.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "vat-reglat1283a",
+      "entity_type": "manuscript",
+      "preferred_label": {
+        "zh-Hans": "梵蒂冈藏《皮卡特里克斯》Reg. lat. 1283a",
+        "en": "vat-reglat1283a",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "probable",
+      "note": "Object entity; id equals the rights-register object_id, so the graph and the register cannot diverge.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "bl-sloane3648",
+      "entity_type": "manuscript",
+      "preferred_label": {
+        "zh-Hans": "大英图书馆藏《所罗门小钥匙》Sloane 3648",
+        "en": "bl-sloane3648",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "probable",
+      "note": "Object entity; id equals the rights-register object_id, so the graph and the register cannot diverge.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "bl-sloane1302",
+      "entity_type": "manuscript",
+      "preferred_label": {
+        "zh-Hans": "大英图书馆藏《皮卡特里克斯》Sloane 1302",
+        "en": "bl-sloane1302",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "probable",
+      "note": "Object entity; id equals the rights-register object_id, so the graph and the register cannot diverge.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "bl-harley3469",
+      "entity_type": "manuscript",
+      "preferred_label": {
+        "zh-Hans": "大英图书馆藏《太阳的光辉》Harley 3469",
+        "en": "bl-harley3469",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "probable",
+      "note": "Object entity; id equals the rights-register object_id, so the graph and the register cannot diverge.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "loc-20007812",
+      "entity_type": "manuscript",
+      "preferred_label": {
+        "zh-Hans": "美国国会图书馆藏《神秘哲学三书》1533",
+        "en": "loc-20007812",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "probable",
+      "note": "Object entity; id equals the rights-register object_id, so the graph and the register cannot diverge.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "loc-2012663406",
+      "entity_type": "manuscript",
+      "preferred_label": {
+        "zh-Hans": "美国国会图书馆藏《女巫之锤》1494",
+        "en": "loc-2012663406",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "probable",
+      "note": "Object entity; id equals the rights-register object_id, so the graph and the register cannot diverge.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "zbz-rh-172",
+      "entity_type": "manuscript",
+      "preferred_label": {
+        "zh-Hans": "苏黎世中央图书馆藏 Ms. Rh. 172",
+        "en": "zbz-rh-172",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "probable",
+      "note": "Object entity; id equals the rights-register object_id, so the graph and the register cannot diverge.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    },
+    {
+      "entity_id": "wellcome-xs3kfk3p",
+      "entity_type": "manuscript",
+      "preferred_label": {
+        "zh-Hans": "惠康藏《论恶魔幻术》1568",
+        "en": "wellcome-xs3kfk3p",
+        "la": null,
+        "fr": null,
+        "de": null,
+        "he": null,
+        "ar": null,
+        "grc": null
+      },
+      "alternative_labels": [],
+      "description": null,
+      "life_dates": null,
+      "external_ids": [],
+      "certainty": "probable",
+      "note": "Object entity; id equals the rights-register object_id, so the graph and the register cannot diverge.",
+      "bibliography": [
+        "BIB-000013"
+      ]
+    }
+  ]
+}

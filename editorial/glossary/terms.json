@@ -1,0 +1,591 @@
+{
+  "$schema_version": "1.0.0",
+  "generated": "2026-12-10",
+  "term_count": 20,
+  "policy_note": "Definitions marked 'conjectural' are working definitions drafted from standard lexicographic knowledge; the cited dictionaries are recorded as 'to_obtain' and have not been consulted in this project. Verify before any of them is quoted as authority.",
+  "terms": [
+    {
+      "term_id": "TERM-000001",
+      "original_form": "clavicula",
+      "normalized_form": "clavicula",
+      "original_language": "la",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "钥匙／小钥匙",
+      "english_preferred_label": "key",
+      "alternative_labels": [],
+      "categories": [
+        "ritual_magic",
+        "ceremonial_magic"
+      ],
+      "historical_meaning": "diminutive of clavis; used both of a physical small key and, by extension, of a text that 'opens' an operation",
+      "contextual_meaning": null,
+      "linguistic_origin": "clavis (key)",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000011",
+        "BIB-000012"
+      ],
+      "certainty": "conjectural",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000002",
+      "original_form": "sigillum",
+      "normalized_form": "sigillum",
+      "original_language": "la",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "印记",
+      "english_preferred_label": "seal",
+      "alternative_labels": [],
+      "categories": [
+        "magical_symbol",
+        "ceremonial_magic"
+      ],
+      "historical_meaning": "a seal, whether impressed in wax or drawn on a surface; modern 'sigil' is a later technical sense and is avoided here",
+      "contextual_meaning": null,
+      "linguistic_origin": "signum (sign)",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000011"
+      ],
+      "certainty": "probable",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000003",
+      "original_form": "character",
+      "normalized_form": "character",
+      "original_language": "la",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "字符／灵符",
+      "english_preferred_label": "character, figure",
+      "alternative_labels": [],
+      "categories": [
+        "magical_symbol",
+        "ritual_magic"
+      ],
+      "historical_meaning": "a drawn mark that may function as a graphic device rather than a letter; sense varies by context",
+      "contextual_meaning": null,
+      "linguistic_origin": "Greek kharaktēr (engraved mark)",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000011"
+      ],
+      "certainty": "probable",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000004",
+      "original_form": "conjuratio",
+      "normalized_form": "conjuratio",
+      "original_language": "la",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "咒召／召唤",
+      "english_preferred_label": "conjuration",
+      "alternative_labels": [],
+      "categories": [
+        "ritual_magic",
+        "demonology"
+      ],
+      "historical_meaning": "an address binding a spirit by oath; 'summoning' alone loses the jurative element",
+      "contextual_meaning": null,
+      "linguistic_origin": "con + iurare (to swear)",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000011"
+      ],
+      "certainty": "probable",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000005",
+      "original_form": "consecratio",
+      "normalized_form": "consecratio",
+      "original_language": "la",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "祝圣",
+      "english_preferred_label": "consecration",
+      "alternative_labels": [],
+      "categories": [
+        "ritual_magic",
+        "religious_terminology"
+      ],
+      "historical_meaning": "setting apart for sacred use, in an ecclesiastical register; not 'charging' or 'empowerment'",
+      "contextual_meaning": null,
+      "linguistic_origin": "consecrare (to make sacred)",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000011"
+      ],
+      "certainty": "probable",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000006",
+      "original_form": "oratio",
+      "normalized_form": "oratio",
+      "original_language": "la",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "祷文",
+      "english_preferred_label": "prayer",
+      "alternative_labels": [],
+      "categories": [
+        "religious_terminology",
+        "ceremonial_magic"
+      ],
+      "historical_meaning": "a prayer; distinct from a conjuration, though the two are often adjacent in manuscripts",
+      "contextual_meaning": null,
+      "linguistic_origin": "orare (to pray, to speak)",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000011"
+      ],
+      "certainty": "probable",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000007",
+      "original_form": "experimentum",
+      "normalized_form": "experimentum",
+      "original_language": "la",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "操作／实验",
+      "english_preferred_label": "experiment, operation",
+      "alternative_labels": [],
+      "categories": [
+        "ritual_magic",
+        "alchemy"
+      ],
+      "historical_meaning": "a procedure carried out; not a controlled trial. The medieval sense is operative, not experimental-scientific",
+      "contextual_meaning": null,
+      "linguistic_origin": "experiri (to try)",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000011"
+      ],
+      "certainty": "probable",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000008",
+      "original_form": "spiritus",
+      "normalized_form": "spiritus",
+      "original_language": "la",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "灵体",
+      "english_preferred_label": "spirit",
+      "alternative_labels": [],
+      "categories": [
+        "demonology",
+        "angelology"
+      ],
+      "historical_meaning": "spirit; in this corpus an addressed non-human agent. 'Entity' and 'being' are modern imports",
+      "contextual_meaning": null,
+      "linguistic_origin": "spirare (to breathe)",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000011"
+      ],
+      "certainty": "probable",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000009",
+      "original_form": "virtus",
+      "normalized_form": "virtus",
+      "original_language": "la",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "效能／力",
+      "english_preferred_label": "virtue, power",
+      "alternative_labels": [],
+      "categories": [
+        "ritual_magic",
+        "hermetic_philosophy"
+      ],
+      "historical_meaning": "the operative property of a thing or name; not the modern physical quantity 'energy'",
+      "contextual_meaning": null,
+      "linguistic_origin": "vir (man); virtus (strength, efficacy)",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000011"
+      ],
+      "certainty": "probable",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000010",
+      "original_form": "nomen",
+      "normalized_form": "nomen",
+      "original_language": "la",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "名号",
+      "english_preferred_label": "name",
+      "alternative_labels": [],
+      "categories": [
+        "ritual_magic",
+        "angelology"
+      ],
+      "historical_meaning": "a name, and in this corpus frequently an operative instrument; original spellings are preserved",
+      "contextual_meaning": null,
+      "linguistic_origin": "nomen (name)",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000011"
+      ],
+      "certainty": "probable",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000011",
+      "original_form": "pentaculum",
+      "normalized_form": "pentaculum",
+      "original_language": "la",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "五角符／牌",
+      "english_preferred_label": "pentacle",
+      "alternative_labels": [],
+      "categories": [
+        "magical_symbol",
+        "ceremonial_magic"
+      ],
+      "historical_meaning": "a small figure or plate bearing characters, carried or placed during an operation; the 'five' etymology is traditional and not secure",
+      "contextual_meaning": null,
+      "linguistic_origin": "uncertain; possibly from Greek pente (five) with a Latin diminutive",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000011",
+        "BIB-000013"
+      ],
+      "certainty": "conjectural",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000012",
+      "original_form": "nigromantia",
+      "normalized_form": "nigromantia",
+      "original_language": "la",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "巫术／黑术",
+      "english_preferred_label": "necromancy, black magic",
+      "alternative_labels": [],
+      "categories": [
+        "ritual_magic",
+        "demonology",
+        "medieval_scholastic"
+      ],
+      "historical_meaning": "the medieval Latin term for magic generally, not only for the evocation of the dead; the modern restriction is later",
+      "contextual_meaning": null,
+      "linguistic_origin": "medieval Latin blend of niger (black) with Greek manteia (divination)",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "certainty": "strongly_supported",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000013",
+      "original_form": "astrologia",
+      "normalized_form": "astrologia",
+      "original_language": "la",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "占星术",
+      "english_preferred_label": "astrology",
+      "alternative_labels": [],
+      "categories": [
+        "astrology",
+        "planetary_correspondence"
+      ],
+      "historical_meaning": "the technical discipline of judgements from celestial positions; in period usage it may include what is now called astronomy",
+      "contextual_meaning": null,
+      "linguistic_origin": "Greek astrologia (star-account)",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000011"
+      ],
+      "certainty": "probable",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000014",
+      "original_form": "lapis philosophorum",
+      "normalized_form": "lapis philosophorum",
+      "original_language": "la",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "哲人石",
+      "english_preferred_label": "philosophers' stone",
+      "alternative_labels": [],
+      "categories": [
+        "alchemy",
+        "hermetic_philosophy"
+      ],
+      "historical_meaning": "the goal of alchemical operation; the phrase is early modern in this exact form and earlier texts vary",
+      "contextual_meaning": null,
+      "linguistic_origin": "lapis (stone) + philosophorum (of the philosophers)",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000014"
+      ],
+      "certainty": "probable",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000015",
+      "original_form": "prima materia",
+      "normalized_form": "prima materia",
+      "original_language": "la",
+      "original_script": "Latn",
+      "transliteration": null,
+      "chinese_preferred_label": "原初物质",
+      "english_preferred_label": "first matter",
+      "alternative_labels": [],
+      "categories": [
+        "alchemy"
+      ],
+      "historical_meaning": "the starting substance of the work, described variously and often deliberately obscurely",
+      "contextual_meaning": null,
+      "linguistic_origin": "prima (first) + materia (matter)",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000014"
+      ],
+      "certainty": "probable",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000016",
+      "original_form": "קַבָּלָה",
+      "normalized_form": "kabbalah",
+      "original_language": "he",
+      "original_script": "Hebr",
+      "transliteration": "qabbālāh",
+      "chinese_preferred_label": "卡巴拉",
+      "english_preferred_label": "Kabbalah",
+      "alternative_labels": [],
+      "categories": [
+        "kabbalah",
+        "religious_terminology"
+      ],
+      "historical_meaning": "the Jewish esoteric tradition and its literature; Christian use of the term denotes a distinct, derivative tradition and is not merged with it here",
+      "contextual_meaning": null,
+      "linguistic_origin": "qibal (to receive); 'reception, tradition'",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "certainty": "strongly_supported",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000017",
+      "original_form": "סְפִירָה",
+      "normalized_form": "sefirah",
+      "original_language": "he",
+      "original_script": "Hebr",
+      "transliteration": "səfīrāh",
+      "chinese_preferred_label": "塞菲拉",
+      "english_preferred_label": "sefirah",
+      "alternative_labels": [],
+      "categories": [
+        "kabbalah",
+        "hermetic_philosophy"
+      ],
+      "historical_meaning": "one of the ten emanations in Kabbalistic cosmology; the plural and the system's structure vary by text",
+      "contextual_meaning": null,
+      "linguistic_origin": "sapar (to count, to recount); the etymology is debated",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "certainty": "probable",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000018",
+      "original_form": "שֵׁם",
+      "normalized_form": "shem",
+      "original_language": "he",
+      "original_script": "Hebr",
+      "transliteration": "šēm",
+      "chinese_preferred_label": "名",
+      "english_preferred_label": "name",
+      "alternative_labels": [],
+      "categories": [
+        "kabbalah",
+        "angelology"
+      ],
+      "historical_meaning": "'name', and in practical Kabbalah the divine name as an operative entity; the compound with divine names varies",
+      "contextual_meaning": null,
+      "linguistic_origin": "Semitic root for 'name'",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "certainty": "probable",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000019",
+      "original_form": "سِيمِيَاء",
+      "normalized_form": "sīmiyā",
+      "original_language": "ar",
+      "original_script": "Arab",
+      "transliteration": "sīmiyā",
+      "chinese_preferred_label": "字母术",
+      "english_preferred_label": "simiya",
+      "alternative_labels": [],
+      "categories": [
+        "kabbalah",
+        "ritual_magic",
+        "religious_terminology"
+      ],
+      "historical_meaning": "letter-magic: operations worked through letters, names and their numerical values; a distinct tradition from Latin ceremonial magic",
+      "contextual_meaning": null,
+      "linguistic_origin": "disputed: Arabic sources link it to the 'name' (ism) or treat it as a loan; no secure etymon",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "certainty": "conjectural",
+      "review_status": "pending"
+    },
+    {
+      "term_id": "TERM-000020",
+      "original_form": "رُوحَانِيَّات",
+      "normalized_form": "rūḥāniyyāt",
+      "original_language": "ar",
+      "original_script": "Arab",
+      "transliteration": "rūḥāniyyāt",
+      "chinese_preferred_label": "灵性存在／灵性操作",
+      "english_preferred_label": "ruhaniyyat",
+      "alternative_labels": [],
+      "categories": [
+        "demonology",
+        "angelology"
+      ],
+      "historical_meaning": "spiritual beings, and by extension the operations addressed to them; the singular/plural and abstract/concrete range is wide",
+      "contextual_meaning": null,
+      "linguistic_origin": "rūḥ (spirit), plural with abstract suffix",
+      "source_work_ids": [],
+      "source_object_ids": [],
+      "source_page_ids": [],
+      "related_terms": [],
+      "broader_concepts": [],
+      "narrower_concepts": [],
+      "bibliography": [
+        "BIB-000013"
+      ],
+      "certainty": "conjectural",
+      "review_status": "pending"
+    }
+  ]
+}
