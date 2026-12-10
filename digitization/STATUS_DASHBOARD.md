@@ -11,15 +11,15 @@ Phase III · generated from `manifests/object-manifest.json`, `manifests/page-ma
 | Measure | Value |
 |---|---|
 | Works in scope | 20 |
-| Digital objects registered | 12 |
-| Objects acquired | 1 |
+| Digital objects registered | 13 |
+| Objects acquired | 2 |
 | Objects blocked at rights | 5 |
 | Objects pending rights | 6 |
-| Pages indexed | 53 |
-| Pages inspected | 3 |
+| Pages indexed | 205 |
+| Pages inspected | 5 |
 | Pages machine-transcribed | 0 |
 | Pages human-verified | 0 |
-| Acquisition attempts logged | 6 (of which 4 succeeded) |
+| Acquisition attempts logged | 8 (of which 6 succeeded) |
 
 ## Phase I works × Phase III state
 
@@ -30,7 +30,7 @@ Phase III · generated from `manifests/object-manifest.json`, `manifests/page-ma
 | 03 | 神秘艺术<br>*Ars notoria* | Bayerische Staatsbibliothek｜Clm 30010 | Latin · Latn | 仅元数据与链接 | 已采集 · 索引 53 页 · 抽检 3 页 | 未开始（无可用引擎） | 无 |
 | 04 | 贺诺留斯誓书<br>*Liber iuratus Honorii* | 未找到已核实对象 | Latin | 无对象 | 无 | — | 无 |
 | 05 | 七日书<br>*Heptameron (Magical Elements)* | 未找到已核实对象 | Latin | 无对象 | 无 | — | 无 |
-| 06 | 皮卡特里克斯<br>*Picatrix* | Biblioteca Apostolica Vaticana｜Reg. lat. 1283a | Arabic/Castilian · Latn | 暂停·待许可 | 权利受阻 | 未开始（无可用引擎） | 无 |
+| 06 | 皮卡特里克斯<br>*Picatrix* | British Library｜Sloane MS 1302 | Arabic/Castilian · Latn | 暂停·待许可 | 权利待定 | 未开始（无可用引擎） | 无 |
 | 07 | 神秘哲学三书<br>*De occulta philosophia libri tres* | Library of Congress｜LC item 20007812 | Latin · Latn | 暂停·待许可 | 权利受阻 | 未开始（无可用引擎） | 无 |
 | 08 | 赫尔墨斯文集<br>*Corpus Hermeticum* | 未找到已核实对象 | Greek/Latin | 无对象 | 无 | — | 无 |
 | 09 | 阿斯克勒庇俄斯篇<br>*Asclepius* | 未找到已核实对象 | Latin/Greek | 无对象 | 无 | — | 无 |
@@ -50,7 +50,7 @@ Phase III · generated from `manifests/object-manifest.json`, `manifests/page-ma
 
 | Pipeline status | Objects |
 |---|---|
-| `acquired` | 1 |
+| `acquired` | 2 |
 | `rights_blocked` | 5 |
 | `rights_pending` | 6 |
 
@@ -58,7 +58,7 @@ Phase III · generated from `manifests/object-manifest.json`, `manifests/page-ma
 
 | Transcription status | Objects |
 |---|---|
-| `not_started` | 12 |
+| `not_started` | 13 |
 
 ## Reading this table honestly
 

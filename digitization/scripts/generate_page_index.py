@@ -151,6 +151,81 @@ def build_pages(manifest: dict) -> tuple[list[dict], str]:
     return pages, version
 
 
+def build_pages_from_pdf(pdf_path: Path, row_pattern: str | None = None) -> list[dict]:
+    """Index a local PDF page by page.
+
+    A PDF delivery is not a IIIF manifest: there are no canvases, and the embedded
+    image is not necessarily the archival master. What can be established without
+    interpretation is recorded here — page size, the pixel dimensions of the
+    largest embedded image, whether a text layer exists — and nothing else.
+
+    The effective resolution is computed and written into notes, because that
+    number decides whether the object is transcribable at all.
+    """
+    try:
+        from pypdf import PdfReader  # noqa: PLC0415
+    except ImportError:
+        raise SystemExit("pypdf is required for --pdf mode: pip install pypdf")
+
+    reader = PdfReader(str(pdf_path))
+    pages: list[dict] = []
+    for index, page in enumerate(reader.pages, start=1):
+        box = page.mediabox
+        height_pt, width_pt = float(box.height), float(box.width)
+        try:
+            text = (page.extract_text() or "").strip()
+        except Exception:  # noqa: BLE001 - a page may fail to extract; that is data
+            text = ""
+        images = []
+        try:
+            images = list(page.images)
+        except Exception:  # noqa: BLE001
+            images = []
+        biggest = None
+        for image in images:
+            size = image.image.size
+            if biggest is None or size[0] * size[1] > biggest[0] * biggest[1]:
+                biggest = (size[0], size[1], image.name)
+        dpi = round(biggest[1] / (height_pt / 72), 1) if biggest and height_pt else None
+
+        note_bits = [f"pdf page {width_pt:.0f}x{height_pt:.0f} pt"]
+        if dpi:
+            note_bits.append(f"largest embedded image {biggest[0]}x{biggest[1]} px (~{dpi} dpi on the printed page size)")
+        if text:
+            note_bits.append(f"{len(text)} characters in the PDF text layer (delivered text, not a transcription)")
+
+        pages.append(
+            {
+                "page_id": f"p{index:04d}",
+                "sequence_number": index,
+                "source_canvas_id": None,
+                "source_image_url": None,
+                "institution_label": None,
+                "folio_label": None,
+                "printed_page_number": None,
+                "image_width": biggest[0] if biggest else None,
+                "image_height": biggest[1] if biggest else None,
+                "delivered_width": biggest[0] if biggest else None,
+                "delivered_height": biggest[1] if biggest else None,
+                "image_format": "JPEG (embedded in PDF)" if biggest else None,
+                "image_quality": "not_inspected",
+                "source_checksum": None,
+                "layout_type": None,
+                "hand_id": None,
+                "language": None,
+                "script": None,
+                "ocr_status": "not_started",
+                "htr_status": "not_started",
+                "transcription_status": "not_started",
+                "human_review_status": "none",
+                "tei_reference": None,
+                "page_xml_reference": None,
+                "notes": "; ".join(note_bits),
+            }
+        )
+    return pages
+
+
 def patch_with_metrics(pages: list[dict], metrics: dict, pattern: str) -> int:
     """Fill in what was actually fetched, matching by the number in the filename."""
     regex = re.compile(pattern)
@@ -179,7 +254,9 @@ def patch_with_metrics(pages: list[dict], metrics: dict, pattern: str) -> int:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Build a page index from a IIIF manifest.")
-    parser.add_argument("--manifest", type=Path, required=True)
+    source = parser.add_mutually_exclusive_group(required=True)
+    source.add_argument("--manifest", type=Path, help="IIIF manifest JSON")
+    source.add_argument("--pdf", type=Path, help="local PDF delivery")
     parser.add_argument("--object-id", required=True)
     parser.add_argument("--metrics", type=Path, help="inspect_images.py JSON to patch fetched pages")
     parser.add_argument("--metrics-pattern", default=r"_(\d{5})\.",
@@ -189,8 +266,12 @@ def main() -> int:
     parser.add_argument("--note", help="count-discrepancy note to record on the object")
     args = parser.parse_args()
 
-    manifest = json.loads(args.manifest.read_text(encoding="utf-8"))
-    pages, version = build_pages(manifest)
+    if args.pdf:
+        pages = build_pages_from_pdf(args.pdf)
+        version = "pdf"
+    else:
+        manifest = json.loads(args.manifest.read_text(encoding="utf-8"))
+        pages, version = build_pages(manifest)
 
     patched = 0
     if args.metrics and args.metrics.exists():
@@ -199,10 +280,10 @@ def main() -> int:
 
     summary = {
         "object_id": args.object_id,
-        "iiif_version": version,
-        "canvases": len(pages),
+        "source": version,
+        "pages": len(pages),
         "patched_from_metrics": patched,
-        "manifest_label": label_text(manifest.get("label")),
+        "label": label_text(manifest.get("label")) if not args.pdf else args.pdf.name,
     }
 
     if args.csv:
@@ -227,7 +308,7 @@ def main() -> int:
         entry = {
             "object_id": args.object_id,
             "page_count": len(pages),
-            "pages_source": f"iiif_manifest_v{version}",
+            "pages_source": f"iiif_manifest_v{version}" if version in {"2", "3"} else version,
             "count_discrepancy_note": args.note,
             "pages": pages,
         }

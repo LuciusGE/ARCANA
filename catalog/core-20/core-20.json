@@ -7,803 +7,2360 @@
   "works": [
     {
       "work_id": "ARCANA-001",
-      "title": { "original": "Clavicula Salomonis", "standardized": "Clavicula Salomonis", "english": "Key of Solomon", "chinese": "所罗门之钥" },
-      "alternative_titles": ["Clavicule de Salamon", "Clavicule de Salomon"],
-      "category_ids": ["solomonic-ceremonial", "grimoires-ritual"],
+      "title": {
+        "original": "Clavicula Salomonis",
+        "standardized": "Clavicula Salomonis",
+        "english": "Key of Solomon",
+        "chinese": "所罗门之钥"
+      },
+      "alternative_titles": [
+        "Clavicule de Salamon",
+        "Clavicule de Salomon"
+      ],
+      "category_ids": [
+        "solomonic-ceremonial",
+        "grimoires-ritual"
+      ],
       "traditional_author": "Solomon",
       "historical_author_status": "pseudepigraphic",
       "author_dates": null,
-      "composition_date": { "description": "拉丁文文本传统成形于中世纪晚期；现存见证多为 15—17 世纪", "start": 1350, "end": 1500, "certainty": "partially_established", "basis": "据现存见证的年代分布与文本发展判断；文本群不存在单一起始年。" },
-      "first_print": { "known": false, "description": "无单一初印本：该传统以多种汇编形式在十六世纪进入印刷（本次未核实具体版本）", "evidence_status": "unverified" },
-      "original_languages": ["Latin", "Middle French", "Italian", "German", "English"],
-      "document_types": ["manuscript", "compilation"],
-      "research_areas": ["仪式魔法", "所罗门传统", "中世纪晚期文本传播", "方言改写"],
+      "composition_date": {
+        "description": "拉丁文文本传统成形于中世纪晚期；现存见证多为 15—17 世纪",
+        "start": 1350,
+        "end": 1500,
+        "certainty": "partially_established",
+        "basis": "据现存见证的年代分布与文本发展判断；文本群不存在单一起始年。"
+      },
+      "first_print": {
+        "known": false,
+        "description": "无单一初印本：该传统以多种汇编形式在十六世纪进入印刷（本次未核实具体版本）",
+        "evidence_status": "unverified"
+      },
+      "original_languages": [
+        "Latin",
+        "Middle French",
+        "Italian",
+        "German",
+        "English"
+      ],
+      "document_types": [
+        "manuscript",
+        "compilation"
+      ],
+      "research_areas": [
+        "仪式魔法",
+        "所罗门传统",
+        "中世纪晚期文本传播",
+        "方言改写"
+      ],
       "historical_summary_zh": "《所罗门之钥》是中世纪晚期至近代早期仪式魔法文本群的总称，而非单一著作。它以拉丁语为核心，经数百年编纂与方言改写形成彼此差异显著的见证群；归于所罗门的作者身份属传说性归属。",
       "textual_nature": "textual_complex",
       "important_editions": [
-        { "label": "Mathers, The Key of Solomon the King (Clavicula Salomonis)", "date": "1889", "place": "London", "printer_publisher": "George Redway", "language": "English", "evidence_status": "standard_reference" },
-        { "label": "Gollancz, Sepher Maphteah Shelomo (Book of the Key of Solomon)", "date": "1903", "place": "Oxford", "printer_publisher": null, "language": "Hebrew", "evidence_status": "standard_reference" }
+        {
+          "label": "Mathers, The Key of Solomon the King (Clavicula Salomonis)",
+          "date": "1889",
+          "place": "London",
+          "printer_publisher": "George Redway",
+          "language": "English",
+          "evidence_status": "standard_reference"
+        },
+        {
+          "label": "Gollancz, Sepher Maphteah Shelomo (Book of the Key of Solomon)",
+          "date": "1903",
+          "place": "Oxford",
+          "printer_publisher": null,
+          "language": "Hebrew",
+          "evidence_status": "standard_reference"
+        }
       ],
       "manuscript_witnesses": [
-        { "shelfmark": "Français 14783", "institution": "Bibliothèque nationale de France", "date": "15th century", "language": "Middle French", "source_status": "official_catalogue", "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b9061405q", "evidence_status": "reported", "notes": "ARCANA 试点对象；目录数据标为 reported，见该记录 verification.pending。" }
+        {
+          "shelfmark": "Français 14783",
+          "institution": "Bibliothèque nationale de France",
+          "date": "15th century",
+          "language": "Middle French",
+          "source_status": "official_catalogue",
+          "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b9061405q",
+          "evidence_status": "reported",
+          "notes": "ARCANA 试点对象；目录数据标为 reported，见该记录 verification.pending。"
+        }
       ],
-      "digital_discovery_status": "catalogue_only",
+      "digital_discovery_status": "verified_object_found",
       "digital_resources": [
         {
-          "resource_id": "bnf-fr14783", "object_id": "bnf-fr14783", "rights_review_status": "in_review",
-          "institution": "Bibliothèque nationale de France", "collection": "Français", "shelfmark": "Français 14783",
-          "title": "Clavicule de Salamon", "date": "15th century", "language": "Middle French",
+          "resource_id": "bnf-fr14783",
+          "object_id": "bnf-fr14783",
+          "rights_review_status": "in_review",
+          "institution": "Bibliothèque nationale de France",
+          "collection": "Français",
+          "shelfmark": "Français 14783",
+          "title": "Clavicule de Salamon",
+          "date": "15th century",
+          "language": "Middle French",
           "permanent_url": "https://gallica.bnf.fr/ark:/12148/btv1b9061405q",
           "object_url": "https://gallica.bnf.fr/ark:/12148/btv1b9061405q",
-          "iiif_manifest": null, "download_url": null, "file_format": null, "page_or_folio_count": "142 pages (reported)",
+          "iiif_manifest": null,
+          "download_url": null,
+          "file_format": null,
+          "page_or_folio_count": "142 pages (reported)",
           "access_status": "unverified",
-          "rights_statement": null, "institution_terms": null,
-          "verification_status": "unreachable", "verified_date": "2026-12-09",
+          "rights_statement": null,
+          "institution_terms": null,
+          "verification_status": "unreachable",
+          "verified_date": "2026-12-09",
           "notes": "请求返回 HTTP 403（edge protection），页面内容、权利声明与条款均未读取。"
+        },
+        {
+          "resource_id": "bnf-fr14783-pdf",
+          "object_id": "bnf-fr14783-pdf",
+          "rights_review_status": "in_review",
+          "institution": "Bibliothèque nationale de France",
+          "collection": "Français",
+          "shelfmark": "Français 14783",
+          "title": "« Clavicule de Salamon (sic), mise de latin en françois et rangée selon l'ordre des matières... »",
+          "date": "1401-1500",
+          "language": "frm",
+          "permanent_url": "https://gallica.bnf.fr/ark:/12148/btv1b10855360r",
+          "object_url": "https://gallica.bnf.fr/ark:/12148/btv1b10855360r",
+          "iiif_manifest": null,
+          "download_url": null,
+          "file_format": "PDF (JPEG embedded, ~1024 px wide)",
+          "page_or_folio_count": "152 PDF pages (2 front matter + 150 image pages)",
+          "access_status": "open_with_download",
+          "rights_statement": "BnF reuse statement printed on PDF page 2: non-commercial or academic reuse free with source mention; commercial reuse requires a paid licence",
+          "institution_terms": null,
+          "verification_status": "verified",
+          "verified_date": "2026-12-10",
+          "notes": "Maintainer-supplied PDF, opened and indexed; shelfmark confirmed from page 1; identifier ark:/12148/btv1b10855360r differs from the btv1b9061405q in the earlier record — relationship unverified."
         }
       ],
       "bibliography": [
-        { "citation": "Paris, Bibliothèque nationale de France, Français 14783, ark:/12148/btv1b9061405q", "source_type": "primary_source", "url": "https://gallica.bnf.fr/ark:/12148/btv1b9061405q", "accessed": "2026-12-09", "status": "unverified", "note": "标识符已记录；对象未查验（403）。" },
-        { "citation": "Klaassen, The Transformations of Magic: Illegitimate Learned Magic in the Later Middle Ages and Renaissance (Penn State UP, 2013)", "source_type": "academic_secondary", "url": null, "accessed": null, "status": "unverified", "note": "未核对副本。" }
+        {
+          "citation": "Paris, Bibliothèque nationale de France, Français 14783, ark:/12148/btv1b9061405q",
+          "source_type": "primary_source",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b9061405q",
+          "accessed": "2026-12-09",
+          "status": "unverified",
+          "note": "标识符已记录；对象未查验（403）。"
+        },
+        {
+          "citation": "Klaassen, The Transformations of Magic: Illegitimate Learned Magic in the Later Middle Ages and Renaissance (Penn State UP, 2013)",
+          "source_type": "academic_secondary",
+          "url": null,
+          "accessed": null,
+          "status": "unverified",
+          "note": "未核对副本。"
+        }
       ],
-      "rights_overview": { "work_status": "public_domain_confirmed", "work_status_basis": "十五世纪文本，著作权保护期早已届满；依据为成书年代而非古籍身份本身。", "digital_object_status": "unknown", "review_status": "in_review", "register_object_ids": ["bnf-fr14783"] },
+      "rights_overview": {
+        "work_status": "public_domain_confirmed",
+        "work_status_basis": "十五世纪文本，著作权保护期早已届满；依据为成书年代而非古籍身份本身。",
+        "digital_object_status": "allowed_with_conditions",
+        "review_status": "in_review",
+        "register_object_ids": [
+          "bnf-fr14783",
+          "bnf-fr14783-pdf"
+        ]
+      },
       "research_status": "catalogued",
       "catalogue_file": "catalog/core-20/individual/01-clavicula-salomonis.md",
-      "open_questions": ["各见证的文本谱系未建立", "是否存在现代权威校勘本", "BnF 条款与再分发许可"],
-      "last_verified": "2026-12-09"
+      "open_questions": [
+        "各见证的文本谱系未建立",
+        "是否存在现代权威校勘本",
+        "BnF 条款与再分发许可"
+      ],
+      "last_verified": "2026-12-10"
     },
     {
       "work_id": "ARCANA-002",
-      "title": { "original": "Lemegeton", "standardized": "Lemegeton (The Lesser Key of Solomon)", "english": "The Lesser Key of Solomon", "chinese": "所罗门小钥匙" },
-      "alternative_titles": ["Lesser Key of Solomon", "Lemegeton Clavicula Salomonis"],
-      "category_ids": ["solomonic-ceremonial", "angelology-demonology"],
+      "title": {
+        "original": "Lemegeton",
+        "standardized": "Lemegeton (The Lesser Key of Solomon)",
+        "english": "The Lesser Key of Solomon",
+        "chinese": "所罗门小钥匙"
+      },
+      "alternative_titles": [
+        "Lesser Key of Solomon",
+        "Lemegeton Clavicula Salomonis"
+      ],
+      "category_ids": [
+        "solomonic-ceremonial",
+        "angelology-demonology"
+      ],
       "traditional_author": "Solomon",
       "historical_author_status": "anonymous",
       "author_dates": null,
-      "composition_date": { "description": "十七世纪英语汇编", "start": 1600, "end": 1700, "certainty": "approximate", "basis": "现存英语手稿的书写特征与内容来源；汇编者不详。" },
-      "first_print": { "known": false, "description": "长期以手稿流传；现代刊本多为十九至二十世纪（未核实）", "evidence_status": "unverified" },
-      "original_languages": ["English", "Latin"],
-      "document_types": ["manuscript", "compilation"],
-      "research_areas": ["仪式魔法汇编", "英语魔法手稿", "近代早期接受史"],
+      "composition_date": {
+        "description": "十七世纪英语汇编",
+        "start": 1600,
+        "end": 1700,
+        "certainty": "approximate",
+        "basis": "现存英语手稿的书写特征与内容来源；汇编者不详。"
+      },
+      "first_print": {
+        "known": false,
+        "description": "长期以手稿流传；现代刊本多为十九至二十世纪（未核实）",
+        "evidence_status": "unverified"
+      },
+      "original_languages": [
+        "English",
+        "Latin"
+      ],
+      "document_types": [
+        "manuscript",
+        "compilation"
+      ],
+      "research_areas": [
+        "仪式魔法汇编",
+        "英语魔法手稿",
+        "近代早期接受史"
+      ],
       "historical_summary_zh": "《所罗门小钥匙》是十七世纪英格兰的五部分汇编（Goetia、Theurgia Goetia、Ars Paulina、Ars Almadel、Ars Nova），与《所罗门之钥》并非同一作品。它由互不统属的材料焊接而成，是研究近代早期汇编行为与后世接受史的关键文本。",
       "textual_nature": "compilation",
       "important_editions": [
-        { "label": "现代英语刊本（十九至二十世纪多种）", "date": null, "place": null, "printer_publisher": null, "language": "English", "evidence_status": "unverified" }
+        {
+          "label": "现代英语刊本（十九至二十世纪多种）",
+          "date": null,
+          "place": null,
+          "printer_publisher": null,
+          "language": "English",
+          "evidence_status": "unverified"
+        }
       ],
       "manuscript_witnesses": [
-        { "shelfmark": "Sloane MS 3648", "institution": "British Library", "date": null, "language": "English", "source_status": "third_party_list", "source_url": "https://searcharchives.bl.uk/catalog/040-002116038", "evidence_status": "unverified", "notes": "委托方提供；与学界常引的 Sloane MS 3825 不同，两者均待核对。" },
-        { "shelfmark": "Sloane MS 3825", "institution": "British Library", "date": null, "language": "English", "source_status": "unverified", "source_url": null, "evidence_status": "unverified", "notes": "文献中最常被引作 Lemegeton 的见证；本次未查验。" }
+        {
+          "shelfmark": "Sloane MS 3648",
+          "institution": "British Library",
+          "date": null,
+          "language": "English",
+          "source_status": "third_party_list",
+          "source_url": "https://searcharchives.bl.uk/catalog/040-002116038",
+          "evidence_status": "unverified",
+          "notes": "委托方提供；与学界常引的 Sloane MS 3825 不同，两者均待核对。"
+        },
+        {
+          "shelfmark": "Sloane MS 3825",
+          "institution": "British Library",
+          "date": null,
+          "language": "English",
+          "source_status": "unverified",
+          "source_url": null,
+          "evidence_status": "unverified",
+          "notes": "文献中最常被引作 Lemegeton 的见证；本次未查验。"
+        }
       ],
       "digital_discovery_status": "catalogue_only",
       "digital_resources": [
         {
-          "resource_id": "bl-sloane3648", "object_id": "bl-sloane3648", "rights_review_status": "pending",
-          "institution": "British Library", "collection": null, "shelfmark": "Sloane MS 3648",
-          "title": null, "date": null, "language": "English",
-          "permanent_url": null, "object_url": "https://searcharchives.bl.uk/catalog/040-002116038",
-          "iiif_manifest": null, "download_url": null, "file_format": null, "page_or_folio_count": null,
-          "access_status": "catalogue_only", "rights_statement": null, "institution_terms": "https://www.bl.uk/terms",
-          "verification_status": "unverified", "verified_date": "2026-12-09",
+          "resource_id": "bl-sloane3648",
+          "object_id": "bl-sloane3648",
+          "rights_review_status": "pending",
+          "institution": "British Library",
+          "collection": null,
+          "shelfmark": "Sloane MS 3648",
+          "title": null,
+          "date": null,
+          "language": "English",
+          "permanent_url": null,
+          "object_url": "https://searcharchives.bl.uk/catalog/040-002116038",
+          "iiif_manifest": null,
+          "download_url": null,
+          "file_format": null,
+          "page_or_folio_count": null,
+          "access_status": "catalogue_only",
+          "rights_statement": null,
+          "institution_terms": "https://www.bl.uk/terms",
+          "verification_status": "unverified",
+          "verified_date": "2026-12-09",
           "notes": "馆藏目录记录不等于数字化对象：未确认是否有可下载图像。"
         }
       ],
       "bibliography": [
-        { "citation": "British Library searcharchives, Sloane MS 3648", "source_type": "official_catalogue", "url": "https://searcharchives.bl.uk/catalog/040-002116038", "accessed": null, "status": "to_obtain", "note": "未打开。" },
-        { "citation": "Davies, Grimoires: A History of Magic Books (OUP, 2009)", "source_type": "academic_secondary", "url": null, "accessed": null, "status": "unverified", "note": "论该汇编的现代接受。" }
+        {
+          "citation": "British Library searcharchives, Sloane MS 3648",
+          "source_type": "official_catalogue",
+          "url": "https://searcharchives.bl.uk/catalog/040-002116038",
+          "accessed": null,
+          "status": "to_obtain",
+          "note": "未打开。"
+        },
+        {
+          "citation": "Davies, Grimoires: A History of Magic Books (OUP, 2009)",
+          "source_type": "academic_secondary",
+          "url": null,
+          "accessed": null,
+          "status": "unverified",
+          "note": "论该汇编的现代接受。"
+        }
       ],
-      "rights_overview": { "work_status": "public_domain_confirmed", "work_status_basis": "十七世纪英语手稿，保护期届满。", "digital_object_status": "unknown", "review_status": "pending", "register_object_ids": ["bl-sloane3648"] },
+      "rights_overview": {
+        "work_status": "public_domain_confirmed",
+        "work_status_basis": "十七世纪英语手稿，保护期届满。",
+        "digital_object_status": "unknown",
+        "review_status": "pending",
+        "register_object_ids": [
+          "bl-sloane3648"
+        ]
+      },
       "research_status": "catalogued",
       "catalogue_file": "catalog/core-20/individual/02-lemegeton.md",
-      "open_questions": ["Sloane 3648 与 3825 的关系", "是否存在可访问的数字化副本", "五个组成部分各自的来源"],
+      "open_questions": [
+        "Sloane 3648 与 3825 的关系",
+        "是否存在可访问的数字化副本",
+        "五个组成部分各自的来源"
+      ],
       "last_verified": "2026-12-09"
     },
     {
       "work_id": "ARCANA-003",
-      "title": { "original": "Ars notoria", "standardized": "Ars notoria", "english": "The Notory Art", "chinese": "神秘艺术" },
-      "alternative_titles": ["Ars notoria Salomonis"],
-      "category_ids": ["solomonic-ceremonial", "jewish-mysticism-kabbalah", "occult-philosophy"],
+      "title": {
+        "original": "Ars notoria",
+        "standardized": "Ars notoria",
+        "english": "The Notory Art",
+        "chinese": "神秘艺术"
+      },
+      "alternative_titles": [
+        "Ars notoria Salomonis"
+      ],
+      "category_ids": [
+        "solomonic-ceremonial",
+        "jewish-mysticism-kabbalah",
+        "occult-philosophy"
+      ],
       "traditional_author": "Solomon",
       "historical_author_status": "attributed",
       "author_dates": null,
-      "composition_date": { "description": "十三世纪成形，十五至十六世纪仍有增补", "start": 1200, "end": 1300, "certainty": "approximate", "basis": "最早见证与十三世纪谴责文献的年代。" },
-      "first_print": { "known": false, "description": "未见单一初印本；以手稿传播为主", "evidence_status": "unverified" },
-      "original_languages": ["Latin"],
-      "document_types": ["manuscript", "composite-manuscript"],
-      "research_areas": ["仪式图式", "中世纪知识边界", "所罗门传统"],
+      "composition_date": {
+        "description": "十三世纪成形，十五至十六世纪仍有增补",
+        "start": 1200,
+        "end": 1300,
+        "certainty": "approximate",
+        "basis": "最早见证与十三世纪谴责文献的年代。"
+      },
+      "first_print": {
+        "known": false,
+        "description": "未见单一初印本；以手稿传播为主",
+        "evidence_status": "unverified"
+      },
+      "original_languages": [
+        "Latin"
+      ],
+      "document_types": [
+        "manuscript",
+        "composite-manuscript"
+      ],
+      "research_areas": [
+        "仪式图式",
+        "中世纪知识边界",
+        "所罗门传统"
+      ],
       "historical_summary_zh": "《神秘艺术》以图式（notae）与祈祷文的组合为特征，主张通过图形与诵读获得知识或记忆能力。十三世纪成形后不断被增补与节引，常以节本嵌入更大的汇编。它与所罗门传统的关系并不稳定，二者不应视为同一体系。",
       "textual_nature": "textual_complex",
       "important_editions": [
-        { "label": "Véronèse (ed.), L'Ars notoria au Moyen Âge", "date": "2007", "place": "Firenze", "printer_publisher": "SISMEL", "language": "French", "evidence_status": "standard_reference" }
+        {
+          "label": "Véronèse (ed.), L'Ars notoria au Moyen Âge",
+          "date": "2007",
+          "place": "Firenze",
+          "printer_publisher": "SISMEL",
+          "language": "French",
+          "evidence_status": "standard_reference"
+        }
       ],
       "manuscript_witnesses": [
-        { "shelfmark": "Clm 30010", "institution": "Bayerische Staatsbibliothek", "date": null, "language": "Latin", "source_status": "official_catalogue", "source_url": "https://www.digitale-sammlungen.de/en/details/bsb00137282", "evidence_status": "verified", "notes": "对象页标题为 'Ars notoria - BSB Clm 30010'。" },
-        { "shelfmark": "Sloane MS 1712", "institution": "British Library", "date": null, "language": "Latin", "source_status": "unverified", "source_url": null, "evidence_status": "unverified", "notes": "委托方线索，未查验。" }
+        {
+          "shelfmark": "Clm 30010",
+          "institution": "Bayerische Staatsbibliothek",
+          "date": null,
+          "language": "Latin",
+          "source_status": "official_catalogue",
+          "source_url": "https://www.digitale-sammlungen.de/en/details/bsb00137282",
+          "evidence_status": "verified",
+          "notes": "对象页标题为 'Ars notoria - BSB Clm 30010'。"
+        },
+        {
+          "shelfmark": "Sloane MS 1712",
+          "institution": "British Library",
+          "date": null,
+          "language": "Latin",
+          "source_status": "unverified",
+          "source_url": null,
+          "evidence_status": "unverified",
+          "notes": "委托方线索，未查验。"
+        }
       ],
       "digital_discovery_status": "download_available_rights_unknown",
       "digital_resources": [
         {
-          "resource_id": "bsb-clm30010", "object_id": "bsb-clm30010", "rights_review_status": "in_review",
-          "institution": "Bayerische Staatsbibliothek", "collection": null, "shelfmark": "Clm 30010",
-          "title": "Ars notoria", "date": null, "language": "Latin",
-          "permanent_url": null, "object_url": "https://www.digitale-sammlungen.de/en/details/bsb00137282",
+          "resource_id": "bsb-clm30010",
+          "object_id": "bsb-clm30010",
+          "rights_review_status": "in_review",
+          "institution": "Bayerische Staatsbibliothek",
+          "collection": null,
+          "shelfmark": "Clm 30010",
+          "title": "Ars notoria",
+          "date": null,
+          "language": "Latin",
+          "permanent_url": null,
+          "object_url": "https://www.digitale-sammlungen.de/en/details/bsb00137282",
           "iiif_manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00137282/manifest",
-          "download_url": "https://www.digitale-sammlungen.de/en/download-options", "file_format": "PDF", "page_or_folio_count": null,
+          "download_url": "https://www.digitale-sammlungen.de/en/download-options",
+          "file_format": "PDF",
+          "page_or_folio_count": null,
           "access_status": "open_with_download",
           "rights_statement": "Public Domain Mark 1.0 Universal（对象页显示）",
           "institution_terms": "https://www.digitale-sammlungen.de/en/download-options",
-          "verification_status": "verified", "verified_date": "2026-12-09",
+          "verification_status": "verified",
+          "verified_date": "2026-12-09",
           "notes": "IIIF 清单地址取自对象页；清单内容未获取。下载与署名条件页未读。"
         }
       ],
       "bibliography": [
-        { "citation": "München, Bayerische Staatsbibliothek, Clm 30010 (digitalisat bsb00137282)", "source_type": "primary_source", "url": "https://www.digitale-sammlungen.de/en/details/bsb00137282", "accessed": "2026-12-09", "status": "verified", "note": "对象页已读：标题、馆藏号、Public Domain Mark 1.0。" },
-        { "citation": "Véronèse (ed.), L'Ars notoria au Moyen Âge (SISMEL, 2007)", "source_type": "academic_secondary", "url": null, "accessed": null, "status": "cited_from_secondary", "note": "仅据二手引用记录。" }
+        {
+          "citation": "München, Bayerische Staatsbibliothek, Clm 30010 (digitalisat bsb00137282)",
+          "source_type": "primary_source",
+          "url": "https://www.digitale-sammlungen.de/en/details/bsb00137282",
+          "accessed": "2026-12-09",
+          "status": "verified",
+          "note": "对象页已读：标题、馆藏号、Public Domain Mark 1.0。"
+        },
+        {
+          "citation": "Véronèse (ed.), L'Ars notoria au Moyen Âge (SISMEL, 2007)",
+          "source_type": "academic_secondary",
+          "url": null,
+          "accessed": null,
+          "status": "cited_from_secondary",
+          "note": "仅据二手引用记录。"
+        }
       ],
-      "rights_overview": { "work_status": "public_domain_confirmed", "work_status_basis": "十三世纪拉丁文本，保护期早已届满。", "digital_object_status": "unknown", "review_status": "in_review", "register_object_ids": ["bsb-clm30010"] },
+      "rights_overview": {
+        "work_status": "public_domain_confirmed",
+        "work_status_basis": "十三世纪拉丁文本，保护期早已届满。",
+        "digital_object_status": "unknown",
+        "review_status": "in_review",
+        "register_object_ids": [
+          "bsb-clm30010"
+        ]
+      },
       "research_status": "catalogued",
       "catalogue_file": "catalog/core-20/individual/03-ars-notoria.md",
-      "open_questions": ["download-options 页的署名与再分发条件", "Clm 30010 的合抄构成"],
+      "open_questions": [
+        "download-options 页的署名与再分发条件",
+        "Clm 30010 的合抄构成"
+      ],
       "last_verified": "2026-12-09"
     },
     {
       "work_id": "ARCANA-004",
-      "title": { "original": "Liber iuratus Honorii", "standardized": "Liber iuratus Honorii", "english": "The Sworn Book of Honorius", "chinese": "贺诺留斯誓书" },
-      "alternative_titles": ["Sworn Book of Honorius"],
-      "category_ids": ["solomonic-ceremonial", "angelology-demonology"],
+      "title": {
+        "original": "Liber iuratus Honorii",
+        "standardized": "Liber iuratus Honorii",
+        "english": "The Sworn Book of Honorius",
+        "chinese": "贺诺留斯誓书"
+      },
+      "alternative_titles": [
+        "Sworn Book of Honorius"
+      ],
+      "category_ids": [
+        "solomonic-ceremonial",
+        "angelology-demonology"
+      ],
       "traditional_author": "Honorius (pope, legendary)",
       "historical_author_status": "attributed",
       "author_dates": null,
-      "composition_date": { "description": "十三世纪", "start": 1200, "end": 1300, "certainty": "approximate", "basis": "文本内部线索与最早见证的年代上限。" },
-      "first_print": { "known": false, "description": "以手稿流传为主；现代校勘本为 20 世纪成果", "evidence_status": "unverified" },
-      "original_languages": ["Latin"],
-      "document_types": ["manuscript"],
-      "research_areas": ["仪式魔法体系", "教士文化", "魔法文本的自我正当化"],
+      "composition_date": {
+        "description": "十三世纪",
+        "start": 1200,
+        "end": 1300,
+        "certainty": "approximate",
+        "basis": "文本内部线索与最早见证的年代上限。"
+      },
+      "first_print": {
+        "known": false,
+        "description": "以手稿流传为主；现代校勘本为 20 世纪成果",
+        "evidence_status": "unverified"
+      },
+      "original_languages": [
+        "Latin"
+      ],
+      "document_types": [
+        "manuscript"
+      ],
+      "research_areas": [
+        "仪式魔法体系",
+        "教士文化",
+        "魔法文本的自我正当化"
+      ],
       "historical_summary_zh": "《贺诺留斯誓书》是中世纪拉丁仪式魔法中最具体系性的手册之一，包含总纲、仪式序列、灵体等级与操作者资格要求。其序言所述'为应对查禁而汇纂'的起源叙事，本身即是研究魔法文本正当化策略的材料，而非可采信史实。",
       "textual_nature": "single_text",
       "important_editions": [
-        { "label": "Hedegård, Liber iuratus Honorii: A Critical Edition of the Latin Version", "date": "2002", "place": null, "printer_publisher": null, "language": "Latin", "evidence_status": "standard_reference" }
+        {
+          "label": "Hedegård, Liber iuratus Honorii: A Critical Edition of the Latin Version",
+          "date": "2002",
+          "place": null,
+          "printer_publisher": null,
+          "language": "Latin",
+          "evidence_status": "standard_reference"
+        }
       ],
       "manuscript_witnesses": [
-        { "shelfmark": "Royal MS 17 A XLII", "institution": "British Library", "date": null, "language": "Latin", "source_status": "third_party_list", "source_url": "https://searcharchives.bl.uk/catalog/041-003419951", "evidence_status": "unverified", "notes": "委托方线索；未打开记录。" }
+        {
+          "shelfmark": "Royal MS 17 A XLII",
+          "institution": "British Library",
+          "date": null,
+          "language": "Latin",
+          "source_status": "third_party_list",
+          "source_url": "https://searcharchives.bl.uk/catalog/041-003419951",
+          "evidence_status": "unverified",
+          "notes": "委托方线索；未打开记录。"
+        }
       ],
       "digital_discovery_status": "catalogue_only",
       "digital_resources": [],
       "bibliography": [
-        { "citation": "British Library searcharchives, Royal MS 17 A XLII", "source_type": "official_catalogue", "url": "https://searcharchives.bl.uk/catalog/041-003419951", "accessed": null, "status": "to_obtain", "note": "未打开；数字化状态未知。" },
-        { "citation": "Hedegård, Liber iuratus Honorii (2002)", "source_type": "academic_secondary", "url": null, "accessed": null, "status": "unverified", "note": "现代校勘本，受著作权保护。" }
+        {
+          "citation": "British Library searcharchives, Royal MS 17 A XLII",
+          "source_type": "official_catalogue",
+          "url": "https://searcharchives.bl.uk/catalog/041-003419951",
+          "accessed": null,
+          "status": "to_obtain",
+          "note": "未打开；数字化状态未知。"
+        },
+        {
+          "citation": "Hedegård, Liber iuratus Honorii (2002)",
+          "source_type": "academic_secondary",
+          "url": null,
+          "accessed": null,
+          "status": "unverified",
+          "note": "现代校勘本，受著作权保护。"
+        }
       ],
-      "rights_overview": { "work_status": "public_domain_confirmed", "work_status_basis": "十三世纪拉丁仪式魔法文本，保护期早已届满；依据为成文年代与文本内部线索，非'古籍即自由'的推定。", "digital_object_status": "unknown", "review_status": "pending", "register_object_ids": [] },
+      "rights_overview": {
+        "work_status": "public_domain_confirmed",
+        "work_status_basis": "十三世纪拉丁仪式魔法文本，保护期早已届满；依据为成文年代与文本内部线索，非'古籍即自由'的推定。",
+        "digital_object_status": "unknown",
+        "review_status": "pending",
+        "register_object_ids": []
+      },
       "research_status": "catalogued",
       "catalogue_file": "catalog/core-20/individual/04-liber-iuratus-honorii.md",
-      "open_questions": ["Royal 17 A XLII 是否含完整文本", "该手稿是否已数字化"],
+      "open_questions": [
+        "Royal 17 A XLII 是否含完整文本",
+        "该手稿是否已数字化"
+      ],
       "last_verified": "2026-12-09"
     },
     {
       "work_id": "ARCANA-005",
-      "title": { "original": "Heptameron", "standardized": "Heptameron (Magical Elements)", "english": "Heptameron, or Magical Elements", "chinese": "七日书" },
-      "alternative_titles": ["Magical Elements", "Heptameron seu Elementa magica"],
-      "category_ids": ["grimoires-ritual", "astrology-divination", "angelology-demonology"],
+      "title": {
+        "original": "Heptameron",
+        "standardized": "Heptameron (Magical Elements)",
+        "english": "Heptameron, or Magical Elements",
+        "chinese": "七日书"
+      },
+      "alternative_titles": [
+        "Magical Elements",
+        "Heptameron seu Elementa magica"
+      ],
+      "category_ids": [
+        "grimoires-ritual",
+        "astrology-divination",
+        "angelology-demonology"
+      ],
       "traditional_author": "Pietro d'Abano (attributed, unreliable)",
       "historical_author_status": "disputed",
       "author_dates": null,
-      "composition_date": { "description": "未定：现存形态与十六世纪印本关系更清楚", "start": null, "end": null, "certainty": "undetermined", "basis": "缺乏可核实的中世纪见证；不作精确断代。" },
-      "first_print": { "known": false, "description": "十六世纪起常附于阿格里帕刊本流传（具体版本未核实）", "evidence_status": "unverified" },
-      "original_languages": ["Latin"],
-      "document_types": ["manuscript", "printed-book"],
-      "research_areas": ["行星魔法", "七日结构", "作者归属争议"],
+      "composition_date": {
+        "description": "未定：现存形态与十六世纪印本关系更清楚",
+        "start": null,
+        "end": null,
+        "certainty": "undetermined",
+        "basis": "缺乏可核实的中世纪见证；不作精确断代。"
+      },
+      "first_print": {
+        "known": false,
+        "description": "十六世纪起常附于阿格里帕刊本流传（具体版本未核实）",
+        "evidence_status": "unverified"
+      },
+      "original_languages": [
+        "Latin"
+      ],
+      "document_types": [
+        "manuscript",
+        "printed-book"
+      ],
+      "research_areas": [
+        "行星魔法",
+        "七日结构",
+        "作者归属争议"
+      ],
       "historical_summary_zh": "《七日书》以七天的行星序列组织仪式：每日对应一颗行星、一位天使、一种祝祷与一套规则。它长期作为阿格里帕《神秘哲学》的附录流传，因而常被误认为阿格里帕本人的作品；归于彼得罗·达巴诺的归属亦不可靠。",
       "textual_nature": "single_text",
       "important_editions": [
-        { "label": "十六世纪附于 Agrippa, Opera 的刊本", "date": null, "place": null, "printer_publisher": null, "language": "Latin", "evidence_status": "unverified" }
+        {
+          "label": "十六世纪附于 Agrippa, Opera 的刊本",
+          "date": null,
+          "place": null,
+          "printer_publisher": null,
+          "language": "Latin",
+          "evidence_status": "unverified"
+        }
       ],
       "manuscript_witnesses": [],
       "digital_discovery_status": "no_resource_found",
       "digital_resources": [],
       "bibliography": [
-        { "citation": "https://www.esotericarchives.com/solomon/heptamer.htm", "source_type": "third_party_discovery", "url": "https://www.esotericarchives.com/solomon/heptamer.htm", "accessed": "2026-12-09", "status": "unverified", "note": "第三方研究网站；非权利依据；其转录与译文另有著作权。" },
-        { "citation": "Kieckhefer, Magic in the Middle Ages (CUP, 1989/2000)", "source_type": "academic_secondary", "url": null, "accessed": null, "status": "unverified", "note": null }
+        {
+          "citation": "https://www.esotericarchives.com/solomon/heptamer.htm",
+          "source_type": "third_party_discovery",
+          "url": "https://www.esotericarchives.com/solomon/heptamer.htm",
+          "accessed": "2026-12-09",
+          "status": "unverified",
+          "note": "第三方研究网站；非权利依据；其转录与译文另有著作权。"
+        },
+        {
+          "citation": "Kieckhefer, Magic in the Middle Ages (CUP, 1989/2000)",
+          "source_type": "academic_secondary",
+          "url": null,
+          "accessed": null,
+          "status": "unverified",
+          "note": null
+        }
       ],
-      "rights_overview": { "work_status": "unknown", "work_status_basis": "文本成形年代未定，且可获取形态主要为近代编纂；在确定'作品'所指形态之前不作公有领域推定。", "digital_object_status": "not_applicable", "review_status": "pending", "register_object_ids": [] },
+      "rights_overview": {
+        "work_status": "unknown",
+        "work_status_basis": "文本成形年代未定，且可获取形态主要为近代编纂；在确定'作品'所指形态之前不作公有领域推定。",
+        "digital_object_status": "not_applicable",
+        "review_status": "pending",
+        "register_object_ids": []
+      },
       "research_status": "catalogued",
       "catalogue_file": "catalog/core-20/individual/05-heptameron.md",
-      "open_questions": ["是否存在可核实的中世纪见证", "首次刊于何处", "达巴诺归属的依据"],
+      "open_questions": [
+        "是否存在可核实的中世纪见证",
+        "首次刊于何处",
+        "达巴诺归属的依据"
+      ],
       "last_verified": "2026-12-09"
     },
     {
       "work_id": "ARCANA-006",
-      "title": { "original": "Ghāyat al-Ḥakīm (Picatrix)", "standardized": "Picatrix", "english": "Picatrix", "chinese": "皮卡特里克斯" },
-      "alternative_titles": ["Ghāyat al-Ḥakīm", "Picatrix Latinus"],
-      "category_ids": ["astrology-divination", "islamic-esotericism", "hermeticism"],
+      "title": {
+        "original": "Ghāyat al-Ḥakīm (Picatrix)",
+        "standardized": "Picatrix",
+        "english": "Picatrix",
+        "chinese": "皮卡特里克斯"
+      },
+      "alternative_titles": [
+        "Ghāyat al-Ḥakīm",
+        "Picatrix Latinus"
+      ],
+      "category_ids": [
+        "astrology-divination",
+        "islamic-esotericism",
+        "hermeticism"
+      ],
       "traditional_author": "Maslama al-Majrīṭī (attributed)",
       "historical_author_status": "attributed",
       "author_dates": null,
-      "composition_date": { "description": "阿拉伯原作约 10—11 世纪；拉丁译本 13 世纪中叶", "start": 1000, "end": 1300, "certainty": "approximate", "basis": "阿拉伯原作的学界断代与卡斯蒂利亚宫廷翻译活动的年代。" },
-      "first_print": { "known": false, "description": "以手稿流传；现代校勘本为 1986 年成果", "evidence_status": "unverified" },
-      "original_languages": ["Arabic", "Castilian", "Latin"],
-      "document_types": ["manuscript", "translation"],
-      "research_areas": ["占星魔法", "阿拉伯—拉丁转译", "图像魔法"],
+      "composition_date": {
+        "description": "阿拉伯原作约 10—11 世纪；拉丁译本 13 世纪中叶",
+        "start": 1000,
+        "end": 1300,
+        "certainty": "approximate",
+        "basis": "阿拉伯原作的学界断代与卡斯蒂利亚宫廷翻译活动的年代。"
+      },
+      "first_print": {
+        "known": false,
+        "description": "以手稿流传；现代校勘本为 1986 年成果",
+        "evidence_status": "unverified"
+      },
+      "original_languages": [
+        "Arabic",
+        "Castilian",
+        "Latin"
+      ],
+      "document_types": [
+        "manuscript",
+        "translation"
+      ],
+      "research_areas": [
+        "占星魔法",
+        "阿拉伯—拉丁转译",
+        "图像魔法"
+      ],
       "historical_summary_zh": "《皮卡特里克斯》是阿拉伯占星魔法著作《智者之极》的拉丁译本之名。其传播经过阿拉伯原作、卡斯蒂利亚语译本、拉丁译本三段链条，今天研究的几乎都是链条末端的文本，因此'它说了什么'必须先确定所指环节。它是拉丁西方接受阿拉伯占星魔法的最大通道。",
       "textual_nature": "translation_tradition",
       "important_editions": [
-        { "label": "Pingree (ed.), Picatrix: The Latin Version of the Ghayat al-Hakim", "date": "1986", "place": "London", "printer_publisher": "Warburg Institute", "language": "Latin", "evidence_status": "standard_reference" }
+        {
+          "label": "Pingree (ed.), Picatrix: The Latin Version of the Ghayat al-Hakim",
+          "date": "1986",
+          "place": "London",
+          "printer_publisher": "Warburg Institute",
+          "language": "Latin",
+          "evidence_status": "standard_reference"
+        }
       ],
       "manuscript_witnesses": [
-        { "shelfmark": "lat. 10272", "institution": "Bibliothèque nationale de France", "date": "s. XV", "language": "Latin", "source_status": "third_party_list", "source_url": "https://www.bphv.eu/en/content/picatrix", "evidence_status": "reported", "notes": "第三方见证清单；未核对机构目录。" },
-        { "shelfmark": "Reg. lat. 1283a", "institution": "Biblioteca Apostolica Vaticana", "date": "s. XIV", "language": "Latin", "source_status": "third_party_list", "source_url": "https://www.bphv.eu/en/content/picatrix", "evidence_status": "reported", "notes": "第三方清单；对象页未确认。" }
+        {
+          "shelfmark": "lat. 10272",
+          "institution": "Bibliothèque nationale de France",
+          "date": "s. XV",
+          "language": "Latin",
+          "source_status": "third_party_list",
+          "source_url": "https://www.bphv.eu/en/content/picatrix",
+          "evidence_status": "reported",
+          "notes": "第三方见证清单；未核对机构目录。"
+        },
+        {
+          "shelfmark": "Reg. lat. 1283a",
+          "institution": "Biblioteca Apostolica Vaticana",
+          "date": "s. XIV",
+          "language": "Latin",
+          "source_status": "third_party_list",
+          "source_url": "https://www.bphv.eu/en/content/picatrix",
+          "evidence_status": "reported",
+          "notes": "第三方清单；对象页未确认。"
+        }
       ],
       "digital_discovery_status": "catalogue_only",
       "digital_resources": [
         {
-          "resource_id": "vat-reglat1283a", "object_id": "vat-reglat1283a", "rights_review_status": "in_review",
-          "institution": "Biblioteca Apostolica Vaticana", "collection": null, "shelfmark": "Reg. lat. 1283a",
-          "title": null, "date": "s. XIV", "language": "Latin",
-          "permanent_url": null, "object_url": "https://digi.vatlib.it/",
-          "iiif_manifest": null, "download_url": null, "file_format": null, "page_or_folio_count": null,
+          "resource_id": "vat-reglat1283a",
+          "object_id": "vat-reglat1283a",
+          "rights_review_status": "in_review",
+          "institution": "Biblioteca Apostolica Vaticana",
+          "collection": null,
+          "shelfmark": "Reg. lat. 1283a",
+          "title": null,
+          "date": "s. XIV",
+          "language": "Latin",
+          "permanent_url": null,
+          "object_url": "https://digi.vatlib.it/",
+          "iiif_manifest": null,
+          "download_url": null,
+          "file_format": null,
+          "page_or_folio_count": null,
           "access_status": "restricted",
           "rights_statement": "Copyright © Vatican Library, all rights reserved; text and images may not be reproduced without authorisation",
           "institution_terms": "https://digi.vatlib.it/",
-          "verification_status": "unverified", "verified_date": "2026-12-09",
+          "verification_status": "unverified",
+          "verified_date": "2026-12-09",
           "notes": "object_url 为门户首页，非已确认的查看器地址；站点声明为原文引用。"
         }
       ],
       "bibliography": [
-        { "citation": "https://www.bphv.eu/en/content/picatrix (witness list)", "source_type": "third_party_discovery", "url": "https://www.bphv.eu/en/content/picatrix", "accessed": "2026-12-09", "status": "verified", "note": "页面已读；内容为第三方整理的见证清单，非机构目录。" },
-        { "citation": "Pingree (ed.), Picatrix: The Latin Version of the Ghayat al-Hakim (Warburg Institute, 1986)", "source_type": "academic_secondary", "url": null, "accessed": null, "status": "unverified", "note": "现代校勘本，受著作权保护。" }
+        {
+          "citation": "https://www.bphv.eu/en/content/picatrix (witness list)",
+          "source_type": "third_party_discovery",
+          "url": "https://www.bphv.eu/en/content/picatrix",
+          "accessed": "2026-12-09",
+          "status": "verified",
+          "note": "页面已读；内容为第三方整理的见证清单，非机构目录。"
+        },
+        {
+          "citation": "Pingree (ed.), Picatrix: The Latin Version of the Ghayat al-Hakim (Warburg Institute, 1986)",
+          "source_type": "academic_secondary",
+          "url": null,
+          "accessed": null,
+          "status": "unverified",
+          "note": "现代校勘本，受著作权保护。"
+        }
       ],
-      "rights_overview": { "work_status": "public_domain_confirmed", "work_status_basis": "阿拉伯原作与 13 世纪拉丁译本，保护期届满；现代校勘本不在其列。", "digital_object_status": "not_allowed", "review_status": "in_review", "register_object_ids": ["vat-reglat1283a", "bl-sloane1302"] },
+      "rights_overview": {
+        "work_status": "public_domain_confirmed",
+        "work_status_basis": "阿拉伯原作与 13 世纪拉丁译本，保护期届满；现代校勘本不在其列。",
+        "digital_object_status": "not_allowed",
+        "review_status": "in_review",
+        "register_object_ids": [
+          "vat-reglat1283a",
+          "bl-sloane1302"
+        ]
+      },
       "research_status": "catalogued",
       "catalogue_file": "catalog/core-20/individual/06-picatrix.md",
-      "open_questions": ["九项见证的馆藏号需逐条核实", "梵蒂冈的许可程序"],
+      "open_questions": [
+        "九项见证的馆藏号需逐条核实",
+        "梵蒂冈的许可程序"
+      ],
       "last_verified": "2026-12-09"
     },
     {
       "work_id": "ARCANA-007",
-      "title": { "original": "De occulta philosophia libri tres", "standardized": "De occulta philosophia libri tres", "english": "Three Books of Occult Philosophy", "chinese": "神秘哲学三书" },
-      "alternative_titles": ["De occulta philosophia"],
-      "category_ids": ["occult-philosophy", "hermeticism", "astrology-divination"],
+      "title": {
+        "original": "De occulta philosophia libri tres",
+        "standardized": "De occulta philosophia libri tres",
+        "english": "Three Books of Occult Philosophy",
+        "chinese": "神秘哲学三书"
+      },
+      "alternative_titles": [
+        "De occulta philosophia"
+      ],
+      "category_ids": [
+        "occult-philosophy",
+        "hermeticism",
+        "astrology-divination"
+      ],
       "traditional_author": "Heinrich Cornelius Agrippa von Nettesheim",
       "historical_author_status": "established",
       "author_dates": "1486–1535",
-      "composition_date": { "description": "1510 年草成；1529—1533 年扩充", "start": 1510, "end": 1533, "certainty": "approximate", "basis": "作者自述与刊本年代的对照。" },
-      "first_print": { "known": true, "description": "前两卷 Antwerp 1531；完整三卷 Cologne 1533（学界通行说法）", "evidence_status": "standard_reference" },
-      "original_languages": ["Latin"],
-      "document_types": ["printed-book", "manuscript"],
-      "research_areas": ["文艺复兴自然哲学", "秘术哲学", "自然魔法的辩护"],
+      "composition_date": {
+        "description": "1510 年草成；1529—1533 年扩充",
+        "start": 1510,
+        "end": 1533,
+        "certainty": "approximate",
+        "basis": "作者自述与刊本年代的对照。"
+      },
+      "first_print": {
+        "known": true,
+        "description": "前两卷 Antwerp 1531；完整三卷 Cologne 1533（学界通行说法）",
+        "evidence_status": "standard_reference"
+      },
+      "original_languages": [
+        "Latin"
+      ],
+      "document_types": [
+        "printed-book",
+        "manuscript"
+      ],
+      "research_areas": [
+        "文艺复兴自然哲学",
+        "秘术哲学",
+        "自然魔法的辩护"
+      ],
       "historical_summary_zh": "《神秘哲学三书》把世界组织为元素界、天界、智性界三层，并在每层讨论相应操作与对应关系，从而为'自然魔法'提供哲学辩护：魔法不是反自然的奇迹，而是对自然界隐秘联系的运作。其出版史本身即争议史，1531 与 1533 两版内容并不等同。",
       "textual_nature": "single_text",
       "important_editions": [
-        { "label": "Two books, Antwerp", "date": "1531", "place": "Antwerp", "printer_publisher": null, "language": "Latin", "evidence_status": "standard_reference" },
-        { "label": "Libri tres, Cologne", "date": "1533", "place": "Cologne", "printer_publisher": null, "language": "Latin", "evidence_status": "standard_reference" },
-        { "label": "Perrone Compagni (ed.), De occulta philosophia libri tres", "date": "1992", "place": "Leiden", "printer_publisher": "Brill", "language": "Latin", "evidence_status": "standard_reference" }
+        {
+          "label": "Two books, Antwerp",
+          "date": "1531",
+          "place": "Antwerp",
+          "printer_publisher": null,
+          "language": "Latin",
+          "evidence_status": "standard_reference"
+        },
+        {
+          "label": "Libri tres, Cologne",
+          "date": "1533",
+          "place": "Cologne",
+          "printer_publisher": null,
+          "language": "Latin",
+          "evidence_status": "standard_reference"
+        },
+        {
+          "label": "Perrone Compagni (ed.), De occulta philosophia libri tres",
+          "date": "1992",
+          "place": "Leiden",
+          "printer_publisher": "Brill",
+          "language": "Latin",
+          "evidence_status": "standard_reference"
+        }
       ],
       "manuscript_witnesses": [],
       "digital_discovery_status": "catalogue_only",
       "digital_resources": [
         {
-          "resource_id": "loc-20007812", "object_id": "loc-20007812", "rights_review_status": "pending",
-          "institution": "Library of Congress", "collection": null, "shelfmark": "LC item 20007812",
-          "title": null, "date": "1533", "language": "Latin",
-          "permanent_url": null, "object_url": "https://www.loc.gov/item/20007812/",
-          "iiif_manifest": null, "download_url": null, "file_format": null, "page_or_folio_count": null,
-          "access_status": "unverified", "rights_statement": null, "institution_terms": null,
-          "verification_status": "unreachable", "verified_date": "2026-12-09",
+          "resource_id": "loc-20007812",
+          "object_id": "loc-20007812",
+          "rights_review_status": "pending",
+          "institution": "Library of Congress",
+          "collection": null,
+          "shelfmark": "LC item 20007812",
+          "title": null,
+          "date": "1533",
+          "language": "Latin",
+          "permanent_url": null,
+          "object_url": "https://www.loc.gov/item/20007812/",
+          "iiif_manifest": null,
+          "download_url": null,
+          "file_format": null,
+          "page_or_folio_count": null,
+          "access_status": "unverified",
+          "rights_statement": null,
+          "institution_terms": null,
+          "verification_status": "unreachable",
+          "verified_date": "2026-12-09",
           "notes": "HTTP 403；题名、出版项与 Rights & Access 均未读。"
         }
       ],
       "bibliography": [
-        { "citation": "Library of Congress, item 20007812", "source_type": "official_catalogue", "url": "https://www.loc.gov/item/20007812/", "accessed": null, "status": "to_obtain", "note": "403。" },
-        { "citation": "Perrone Compagni (ed.), De occulta philosophia libri tres (Brill, 1992)", "source_type": "academic_secondary", "url": null, "accessed": null, "status": "unverified", "note": "现代校勘本。" }
+        {
+          "citation": "Library of Congress, item 20007812",
+          "source_type": "official_catalogue",
+          "url": "https://www.loc.gov/item/20007812/",
+          "accessed": null,
+          "status": "to_obtain",
+          "note": "403。"
+        },
+        {
+          "citation": "Perrone Compagni (ed.), De occulta philosophia libri tres (Brill, 1992)",
+          "source_type": "academic_secondary",
+          "url": null,
+          "accessed": null,
+          "status": "unverified",
+          "note": "现代校勘本。"
+        }
       ],
-      "rights_overview": { "work_status": "public_domain_confirmed", "work_status_basis": "1533 年刊本，作者卒于 1535 年，保护期届满。", "digital_object_status": "unknown", "review_status": "pending", "register_object_ids": ["loc-20007812"] },
+      "rights_overview": {
+        "work_status": "public_domain_confirmed",
+        "work_status_basis": "1533 年刊本，作者卒于 1535 年，保护期届满。",
+        "digital_object_status": "unknown",
+        "review_status": "pending",
+        "register_object_ids": [
+          "loc-20007812"
+        ]
+      },
       "research_status": "catalogued",
       "catalogue_file": "catalog/core-20/individual/07-de-occulta-philosophia.md",
-      "open_questions": ["LOC 权利声明", "1531 与 1533 的实质差异"],
+      "open_questions": [
+        "LOC 权利声明",
+        "1531 与 1533 的实质差异"
+      ],
       "last_verified": "2026-12-09"
     },
     {
       "work_id": "ARCANA-008",
-      "title": { "original": "Corpus Hermeticum", "standardized": "Corpus Hermeticum", "english": "Corpus Hermeticum", "chinese": "赫尔墨斯文集" },
-      "alternative_titles": ["Pimander (Ficino's Latin title)"],
-      "category_ids": ["hermeticism", "ancient-religions", "occult-philosophy"],
+      "title": {
+        "original": "Corpus Hermeticum",
+        "standardized": "Corpus Hermeticum",
+        "english": "Corpus Hermeticum",
+        "chinese": "赫尔墨斯文集"
+      },
+      "alternative_titles": [
+        "Pimander (Ficino's Latin title)"
+      ],
+      "category_ids": [
+        "hermeticism",
+        "ancient-religions",
+        "occult-philosophy"
+      ],
       "traditional_author": "Hermes Trismegistus",
       "historical_author_status": "pseudepigraphic",
       "author_dates": null,
-      "composition_date": { "description": "希腊文本约 2—3 世纪；拉丁译本 1463 年，1471 年刊行", "start": 100, "end": 300, "certainty": "approximate", "basis": "语言、术语与所回应哲学问题的年代。" },
-      "first_print": { "known": true, "description": "Pimander, Venice, 1471（Ficino 拉丁译本）", "evidence_status": "standard_reference" },
-      "original_languages": ["Greek", "Latin"],
-      "document_types": ["manuscript", "printed-book", "translation"],
-      "research_areas": ["古代晚期宗教哲学", "文艺复兴远古神学", "翻译与接受"],
+      "composition_date": {
+        "description": "希腊文本约 2—3 世纪；拉丁译本 1463 年，1471 年刊行",
+        "start": 100,
+        "end": 300,
+        "certainty": "approximate",
+        "basis": "语言、术语与所回应哲学问题的年代。"
+      },
+      "first_print": {
+        "known": true,
+        "description": "Pimander, Venice, 1471（Ficino 拉丁译本）",
+        "evidence_status": "standard_reference"
+      },
+      "original_languages": [
+        "Greek",
+        "Latin"
+      ],
+      "document_types": [
+        "manuscript",
+        "printed-book",
+        "translation"
+      ],
+      "research_areas": [
+        "古代晚期宗教哲学",
+        "文艺复兴远古神学",
+        "翻译与接受"
+      ],
       "historical_summary_zh": "《赫尔墨斯文集》是现代对一批希腊论述的命名，现存十七篇，文风与术语并不统一。1463 年 Ficino 译出、1471 年刊行后，它催生了'远古神学'构想，其影响塑造了此后四百年的神秘学与哲学想象，而这一构想本身后来被历史考证推翻。",
       "textual_nature": "corpus",
       "important_editions": [
-        { "label": "Pimander (Ficino, Latin)", "date": "1471", "place": "Venice", "printer_publisher": null, "language": "Latin", "evidence_status": "standard_reference" },
-        { "label": "Nock & Festugière (eds.), Corpus Hermeticum", "date": null, "place": "Paris", "printer_publisher": "Les Belles Lettres", "language": "Greek", "evidence_status": "standard_reference" }
+        {
+          "label": "Pimander (Ficino, Latin)",
+          "date": "1471",
+          "place": "Venice",
+          "printer_publisher": null,
+          "language": "Latin",
+          "evidence_status": "standard_reference"
+        },
+        {
+          "label": "Nock & Festugière (eds.), Corpus Hermeticum",
+          "date": null,
+          "place": "Paris",
+          "printer_publisher": "Les Belles Lettres",
+          "language": "Greek",
+          "evidence_status": "standard_reference"
+        }
       ],
       "manuscript_witnesses": [],
       "digital_discovery_status": "no_resource_found",
       "digital_resources": [],
       "bibliography": [
-        { "citation": "Nock & Festugière (eds.), Corpus Hermeticum (Les Belles Lettres)", "source_type": "academic_secondary", "url": null, "accessed": null, "status": "unverified", "note": "现代校勘本，受著作权保护。" },
-        { "citation": "https://thehermeticum.com/texts/corpus-hermeticum/", "source_type": "third_party_discovery", "url": "https://thehermeticum.com/texts/corpus-hermeticum/", "accessed": null, "status": "unverified", "note": "第三方汇编；非权利依据。" }
+        {
+          "citation": "Nock & Festugière (eds.), Corpus Hermeticum (Les Belles Lettres)",
+          "source_type": "academic_secondary",
+          "url": null,
+          "accessed": null,
+          "status": "unverified",
+          "note": "现代校勘本，受著作权保护。"
+        },
+        {
+          "citation": "https://thehermeticum.com/texts/corpus-hermeticum/",
+          "source_type": "third_party_discovery",
+          "url": "https://thehermeticum.com/texts/corpus-hermeticum/",
+          "accessed": null,
+          "status": "unverified",
+          "note": "第三方汇编；非权利依据。"
+        }
       ],
-      "rights_overview": { "work_status": "public_domain_confirmed", "work_status_basis": "古代希腊文本与 1471 年拉丁译本；现代校勘本与译本不在其列。", "digital_object_status": "not_applicable", "review_status": "pending", "register_object_ids": [] },
+      "rights_overview": {
+        "work_status": "public_domain_confirmed",
+        "work_status_basis": "古代希腊文本与 1471 年拉丁译本；现代校勘本与译本不在其列。",
+        "digital_object_status": "not_applicable",
+        "review_status": "pending",
+        "register_object_ids": []
+      },
       "research_status": "catalogued",
       "catalogue_file": "catalog/core-20/individual/08-corpus-hermeticum.md",
-      "open_questions": ["是否存在 1471 年印本的数字化对象", "希腊抄本的见证谱系"],
+      "open_questions": [
+        "是否存在 1471 年印本的数字化对象",
+        "希腊抄本的见证谱系"
+      ],
       "last_verified": "2026-12-09"
     },
     {
       "work_id": "ARCANA-009",
-      "title": { "original": "Asclepius (Logos teleios)", "standardized": "Asclepius", "english": "Asclepius: The Perfect Discourse", "chinese": "阿斯克勒庇俄斯篇" },
-      "alternative_titles": ["Logos teleios", "Perfect Discourse"],
-      "category_ids": ["hermeticism", "ancient-religions", "occult-philosophy"],
+      "title": {
+        "original": "Asclepius (Logos teleios)",
+        "standardized": "Asclepius",
+        "english": "Asclepius: The Perfect Discourse",
+        "chinese": "阿斯克勒庇俄斯篇"
+      },
+      "alternative_titles": [
+        "Logos teleios",
+        "Perfect Discourse"
+      ],
+      "category_ids": [
+        "hermeticism",
+        "ancient-religions",
+        "occult-philosophy"
+      ],
       "traditional_author": "Hermes Trismegistus",
       "historical_author_status": "pseudepigraphic",
       "author_dates": null,
-      "composition_date": { "description": "希腊原作约 3 世纪；现存拉丁文本不早于 4 世纪", "start": 200, "end": 400, "certainty": "approximate", "basis": "文本内容、语言与宗教氛围的判断。" },
-      "first_print": { "known": true, "description": "常附于 Ficino 1471 年 Pimander 之后刊行", "evidence_status": "standard_reference" },
-      "original_languages": ["Latin", "Greek"],
-      "document_types": ["manuscript", "printed-book", "translation"],
-      "research_areas": ["赫尔墨斯文献", "拉丁中世纪接受", "宗教衰亡叙事"],
+      "composition_date": {
+        "description": "希腊原作约 3 世纪；现存拉丁文本不早于 4 世纪",
+        "start": 200,
+        "end": 400,
+        "certainty": "approximate",
+        "basis": "文本内容、语言与宗教氛围的判断。"
+      },
+      "first_print": {
+        "known": true,
+        "description": "常附于 Ficino 1471 年 Pimander 之后刊行",
+        "evidence_status": "standard_reference"
+      },
+      "original_languages": [
+        "Latin",
+        "Greek"
+      ],
+      "document_types": [
+        "manuscript",
+        "printed-book",
+        "translation"
+      ],
+      "research_areas": [
+        "赫尔墨斯文献",
+        "拉丁中世纪接受",
+        "宗教衰亡叙事"
+      ],
       "historical_summary_zh": "《阿斯克勒庇俄斯篇》的希腊原文大部分失传，今读为拉丁文对话。它既是古代晚期宗教哲学的遗存，也是拉丁西方直接拥有的赫尔墨斯文本，因而在中世纪即被阅读。其末段关于埃及宗教衰亡的哀歌，是判断文本年代与宗教氛围的重要线索。",
       "textual_nature": "single_text",
       "important_editions": [
-        { "label": "Nock & Festugière (eds.), Corpus Hermeticum IV (Asclepius)", "date": null, "place": "Paris", "printer_publisher": "Les Belles Lettres", "language": "Latin", "evidence_status": "standard_reference" }
+        {
+          "label": "Nock & Festugière (eds.), Corpus Hermeticum IV (Asclepius)",
+          "date": null,
+          "place": "Paris",
+          "printer_publisher": "Les Belles Lettres",
+          "language": "Latin",
+          "evidence_status": "standard_reference"
+        }
       ],
       "manuscript_witnesses": [],
       "digital_discovery_status": "no_resource_found",
       "digital_resources": [],
       "bibliography": [
-        { "citation": "Nock & Festugière (eds.), Corpus Hermeticum IV (Belles Lettres)", "source_type": "academic_secondary", "url": null, "accessed": null, "status": "unverified", "note": "现代校勘本。" },
-        { "citation": "Copenhaver, Hermetica (CUP, 1992)", "source_type": "academic_secondary", "url": null, "accessed": null, "status": "unverified", "note": "现代译本。" }
+        {
+          "citation": "Nock & Festugière (eds.), Corpus Hermeticum IV (Belles Lettres)",
+          "source_type": "academic_secondary",
+          "url": null,
+          "accessed": null,
+          "status": "unverified",
+          "note": "现代校勘本。"
+        },
+        {
+          "citation": "Copenhaver, Hermetica (CUP, 1992)",
+          "source_type": "academic_secondary",
+          "url": null,
+          "accessed": null,
+          "status": "unverified",
+          "note": "现代译本。"
+        }
       ],
-      "rights_overview": { "work_status": "public_domain_confirmed", "work_status_basis": "古代拉丁文本；现代校勘与译本不在其列。", "digital_object_status": "not_applicable", "review_status": "pending", "register_object_ids": [] },
+      "rights_overview": {
+        "work_status": "public_domain_confirmed",
+        "work_status_basis": "古代拉丁文本；现代校勘与译本不在其列。",
+        "digital_object_status": "not_applicable",
+        "review_status": "pending",
+        "register_object_ids": []
+      },
       "research_status": "catalogued",
       "catalogue_file": "catalog/core-20/individual/09-asclepius.md",
-      "open_questions": ["拉丁抄本见证与馆藏", "1471 年刊本中的题名形式"],
+      "open_questions": [
+        "拉丁抄本见证与馆藏",
+        "1471 年刊本中的题名形式"
+      ],
       "last_verified": "2026-12-09"
     },
     {
       "work_id": "ARCANA-010",
-      "title": { "original": "Sefer Yetzirah", "standardized": "Sefer Yetzirah", "english": "Book of Formation", "chinese": "创造之书" },
-      "alternative_titles": ["Sefer Yesira"],
-      "category_ids": ["jewish-mysticism-kabbalah", "occult-philosophy"],
+      "title": {
+        "original": "Sefer Yetzirah",
+        "standardized": "Sefer Yetzirah",
+        "english": "Book of Formation",
+        "chinese": "创造之书"
+      },
+      "alternative_titles": [
+        "Sefer Yesira"
+      ],
+      "category_ids": [
+        "jewish-mysticism-kabbalah",
+        "occult-philosophy"
+      ],
       "traditional_author": "Abraham (legendary)",
       "historical_author_status": "anonymous",
       "author_dates": null,
-      "composition_date": { "description": "约 3—6 世纪（学界分歧较大）", "start": 200, "end": 600, "certainty": "conjectural", "basis": "语言层次、术语与所回应思想环境；无共识性精确年代。" },
-      "first_print": { "known": false, "description": "通常认为十六世纪已有刊本（如 Mantua 1562），本次未核对", "evidence_status": "unverified" },
-      "original_languages": ["Hebrew"],
-      "document_types": ["manuscript", "printed-book"],
-      "research_areas": ["卡巴拉", "字母与数字思辨", "注释传统"],
+      "composition_date": {
+        "description": "约 3—6 世纪（学界分歧较大）",
+        "start": 200,
+        "end": 600,
+        "certainty": "conjectural",
+        "basis": "语言层次、术语与所回应思想环境；无共识性精确年代。"
+      },
+      "first_print": {
+        "known": false,
+        "description": "通常认为十六世纪已有刊本（如 Mantua 1562），本次未核对",
+        "evidence_status": "unverified"
+      },
+      "original_languages": [
+        "Hebrew"
+      ],
+      "document_types": [
+        "manuscript",
+        "printed-book"
+      ],
+      "research_areas": [
+        "卡巴拉",
+        "字母与数字思辨",
+        "注释传统"
+      ],
       "historical_summary_zh": "《创造之书》全文仅数千字，以字母、数字与'书、数、言'三要素构造创造论。其版本形态分歧极大，注释传统层累，因此'它说了什么'必须先确定版本与注释者。它是卡巴拉中字母—数字思维的最早系统表达之一。",
       "textual_nature": "textual_complex",
       "important_editions": [
-        { "label": "Hayman, Sefer Yesira: Edition, Translation and Text-Critical Commentary", "date": "2004", "place": "Tübingen", "printer_publisher": "Mohr Siebeck", "language": "Hebrew", "evidence_status": "standard_reference" }
+        {
+          "label": "Hayman, Sefer Yesira: Edition, Translation and Text-Critical Commentary",
+          "date": "2004",
+          "place": "Tübingen",
+          "printer_publisher": "Mohr Siebeck",
+          "language": "Hebrew",
+          "evidence_status": "standard_reference"
+        }
       ],
       "manuscript_witnesses": [],
       "digital_discovery_status": "no_resource_found",
       "digital_resources": [],
       "bibliography": [
-        { "citation": "Hayman, Sefer Yesira (Mohr Siebeck, 2004)", "source_type": "academic_secondary", "url": null, "accessed": null, "status": "unverified", "note": "现代校勘本。" },
-        { "citation": "Scholem, Kabbalah (relevant entries)", "source_type": "academic_secondary", "url": null, "accessed": null, "status": "unverified", "note": null }
+        {
+          "citation": "Hayman, Sefer Yesira (Mohr Siebeck, 2004)",
+          "source_type": "academic_secondary",
+          "url": null,
+          "accessed": null,
+          "status": "unverified",
+          "note": "现代校勘本。"
+        },
+        {
+          "citation": "Scholem, Kabbalah (relevant entries)",
+          "source_type": "academic_secondary",
+          "url": null,
+          "accessed": null,
+          "status": "unverified",
+          "note": null
+        }
       ],
-      "rights_overview": { "work_status": "public_domain_confirmed", "work_status_basis": "古代希伯来文本；带注释刊本的注释层须分别判断。", "digital_object_status": "not_applicable", "review_status": "pending", "register_object_ids": [] },
+      "rights_overview": {
+        "work_status": "public_domain_confirmed",
+        "work_status_basis": "古代希伯来文本；带注释刊本的注释层须分别判断。",
+        "digital_object_status": "not_applicable",
+        "review_status": "pending",
+        "register_object_ids": []
+      },
       "research_status": "catalogued",
       "catalogue_file": "catalog/core-20/individual/10-sefer-yetzirah.md",
-      "open_questions": ["主要版本形态的见证", "十六世纪刊本的确切出版信息"],
+      "open_questions": [
+        "主要版本形态的见证",
+        "十六世纪刊本的确切出版信息"
+      ],
       "last_verified": "2026-12-09"
     },
     {
       "work_id": "ARCANA-011",
-      "title": { "original": "Zohar", "standardized": "Zohar", "english": "The Book of Splendour", "chinese": "光辉之书" },
-      "alternative_titles": ["Sefer ha-Zohar"],
-      "category_ids": ["jewish-mysticism-kabbalah", "ancient-religions"],
+      "title": {
+        "original": "Zohar",
+        "standardized": "Zohar",
+        "english": "The Book of Splendour",
+        "chinese": "光辉之书"
+      },
+      "alternative_titles": [
+        "Sefer ha-Zohar"
+      ],
+      "category_ids": [
+        "jewish-mysticism-kabbalah",
+        "ancient-religions"
+      ],
       "traditional_author": "Shimon bar Yochai (traditional attribution)",
       "historical_author_status": "pseudepigraphic",
       "author_dates": null,
-      "composition_date": { "description": "13 世纪晚期（约 1280—1290 年代）", "start": 1270, "end": 1300, "certainty": "approximate", "basis": "抄本年代上限、同时代引用与阿拉姆语的文学性。" },
-      "first_print": { "known": false, "description": "通常认为十六世纪在意大利刊行（Mantua/Cremona，1558—1560 前后），本次未核对", "evidence_status": "unverified" },
-      "original_languages": ["Aramaic", "Hebrew"],
-      "document_types": ["manuscript", "printed-book"],
-      "research_areas": ["卡巴拉", "圣经注释", "文本形成史"],
+      "composition_date": {
+        "description": "13 世纪晚期（约 1280—1290 年代）",
+        "start": 1270,
+        "end": 1300,
+        "certainty": "approximate",
+        "basis": "抄本年代上限、同时代引用与阿拉姆语的文学性。"
+      },
+      "first_print": {
+        "known": false,
+        "description": "通常认为十六世纪在意大利刊行（Mantua/Cremona，1558—1560 前后），本次未核对",
+        "evidence_status": "unverified"
+      },
+      "original_languages": [
+        "Aramaic",
+        "Hebrew"
+      ],
+      "document_types": [
+        "manuscript",
+        "printed-book"
+      ],
+      "research_areas": [
+        "卡巴拉",
+        "圣经注释",
+        "文本形成史"
+      ],
       "historical_summary_zh": "《光辉之书》是一个文集而非单部著作，核心为对摩西五经的阿拉姆语讲道式注释，另有 Idra 诸篇等相对独立单元。传统归于二世纪的 Shimon bar Yochai，现代学术普遍归于十三世纪晚期卡斯蒂利亚的编纂者，通常与 Moses de León 相联系。",
       "textual_nature": "corpus",
       "important_editions": [
-        { "label": "Matt (trans.), The Zohar: Pritzker Edition", "date": null, "place": "Stanford", "printer_publisher": "Stanford UP", "language": "English", "evidence_status": "standard_reference" }
+        {
+          "label": "Matt (trans.), The Zohar: Pritzker Edition",
+          "date": null,
+          "place": "Stanford",
+          "printer_publisher": "Stanford UP",
+          "language": "English",
+          "evidence_status": "standard_reference"
+        }
       ],
       "manuscript_witnesses": [],
       "digital_discovery_status": "catalogue_only",
       "digital_resources": [],
       "bibliography": [
-        { "citation": "https://www.nli.org.il/en/discover/judaism/jewish-bookshelf/zohar", "source_type": "third_party_discovery", "url": "https://www.nli.org.il/en/discover/judaism/jewish-bookshelf/zohar", "accessed": null, "status": "to_obtain", "note": "HTTP 403；该页为专题导引，非具体对象。" },
-        { "citation": "Scholem, Major Trends in Jewish Mysticism", "source_type": "academic_secondary", "url": null, "accessed": null, "status": "unverified", "note": null }
+        {
+          "citation": "https://www.nli.org.il/en/discover/judaism/jewish-bookshelf/zohar",
+          "source_type": "third_party_discovery",
+          "url": "https://www.nli.org.il/en/discover/judaism/jewish-bookshelf/zohar",
+          "accessed": null,
+          "status": "to_obtain",
+          "note": "HTTP 403；该页为专题导引，非具体对象。"
+        },
+        {
+          "citation": "Scholem, Major Trends in Jewish Mysticism",
+          "source_type": "academic_secondary",
+          "url": null,
+          "accessed": null,
+          "status": "unverified",
+          "note": null
+        }
       ],
-      "rights_overview": { "work_status": "public_domain_confirmed", "work_status_basis": "十三世纪阿拉姆语文本；现代译本不在其列。", "digital_object_status": "unknown", "review_status": "pending", "register_object_ids": [] },
+      "rights_overview": {
+        "work_status": "public_domain_confirmed",
+        "work_status_basis": "十三世纪阿拉姆语文本；现代译本不在其列。",
+        "digital_object_status": "unknown",
+        "review_status": "pending",
+        "register_object_ids": []
+      },
       "research_status": "catalogued",
       "catalogue_file": "catalog/core-20/individual/11-zohar.md",
-      "open_questions": ["各单元的独立见证", "十六世纪刊本的卷次划分", "NLI 对象的权利声明"],
+      "open_questions": [
+        "各单元的独立见证",
+        "十六世纪刊本的卷次划分",
+        "NLI 对象的权利声明"
+      ],
       "last_verified": "2026-12-09"
     },
     {
       "work_id": "ARCANA-012",
-      "title": { "original": "Sefer Raziel HaMalakh", "standardized": "Sefer Raziel HaMalakh", "english": "The Book of Raziel the Angel", "chinese": "天使拉结尔之书" },
-      "alternative_titles": ["Sefer Raziel"],
-      "category_ids": ["jewish-mysticism-kabbalah", "angelology-demonology"],
+      "title": {
+        "original": "Sefer Raziel HaMalakh",
+        "standardized": "Sefer Raziel HaMalakh",
+        "english": "The Book of Raziel the Angel",
+        "chinese": "天使拉结尔之书"
+      },
+      "alternative_titles": [
+        "Sefer Raziel"
+      ],
+      "category_ids": [
+        "jewish-mysticism-kabbalah",
+        "angelology-demonology"
+      ],
       "traditional_author": "The angel Raziel (narrative frame)",
       "historical_author_status": "pseudepigraphic",
       "author_dates": null,
-      "composition_date": { "description": "核心材料或可上溯至中世纪；现存刊本形态为近代早期", "start": 1200, "end": 1701, "certainty": "partially_established", "basis": "刊本年代明确（1701），手稿层的年代与层累关系尚无定论。" },
-      "first_print": { "known": true, "description": "Amsterdam, 1701（希伯来文刊本）", "evidence_status": "standard_reference" },
-      "original_languages": ["Hebrew", "Aramaic"],
-      "document_types": ["manuscript", "printed-book", "compilation"],
-      "research_areas": ["实用卡巴拉", "护符与天使学", "印刷与文本变迁"],
+      "composition_date": {
+        "description": "核心材料或可上溯至中世纪；现存刊本形态为近代早期",
+        "start": 1200,
+        "end": 1701,
+        "certainty": "partially_established",
+        "basis": "刊本年代明确（1701），手稿层的年代与层累关系尚无定论。"
+      },
+      "first_print": {
+        "known": true,
+        "description": "Amsterdam, 1701（希伯来文刊本）",
+        "evidence_status": "standard_reference"
+      },
+      "original_languages": [
+        "Hebrew",
+        "Aramaic"
+      ],
+      "document_types": [
+        "manuscript",
+        "printed-book",
+        "compilation"
+      ],
+      "research_areas": [
+        "实用卡巴拉",
+        "护符与天使学",
+        "印刷与文本变迁"
+      ],
       "historical_summary_zh": "《天使拉结尔之书》以天使向亚当传授奥秘为框架，内容涵盖创世论、天使学、占星与护符、祈祷文与实用指示。不同版本差异极大，'书名传统'比'单一著作'更准确。1701 年阿姆斯特丹刊本使其广泛流通，但该刊本可能含编纂者增补。",
       "textual_nature": "compilation",
       "important_editions": [
-        { "label": "Amsterdam, 1701 (Hebrew)", "date": "1701", "place": "Amsterdam", "printer_publisher": null, "language": "Hebrew", "evidence_status": "standard_reference" }
+        {
+          "label": "Amsterdam, 1701 (Hebrew)",
+          "date": "1701",
+          "place": "Amsterdam",
+          "printer_publisher": null,
+          "language": "Hebrew",
+          "evidence_status": "standard_reference"
+        }
       ],
       "manuscript_witnesses": [],
       "digital_discovery_status": "catalogue_only",
       "digital_resources": [
         {
-          "resource_id": "usm-sefer-raziel", "object_id": null, "rights_review_status": "pending",
-          "institution": "University of Southern Maine (digital repository)", "collection": null, "shelfmark": "not recorded",
-          "title": null, "date": null, "language": "Hebrew",
-          "permanent_url": null, "object_url": "https://digitalcommons.usm.maine.edu/jud_sefer_raziel/1/",
-          "iiif_manifest": null, "download_url": null, "file_format": null, "page_or_folio_count": null,
-          "access_status": "unverified", "rights_statement": "reported as CC BY-NC-ND 4.0 (not verified in this review)",
+          "resource_id": "usm-sefer-raziel",
+          "object_id": null,
+          "rights_review_status": "pending",
+          "institution": "University of Southern Maine (digital repository)",
+          "collection": null,
+          "shelfmark": "not recorded",
+          "title": null,
+          "date": null,
+          "language": "Hebrew",
+          "permanent_url": null,
+          "object_url": "https://digitalcommons.usm.maine.edu/jud_sefer_raziel/1/",
+          "iiif_manifest": null,
+          "download_url": null,
+          "file_format": null,
+          "page_or_folio_count": null,
+          "access_status": "unverified",
+          "rights_statement": "reported as CC BY-NC-ND 4.0 (not verified in this review)",
           "institution_terms": null,
-          "verification_status": "unverified", "verified_date": "2026-12-09",
+          "verification_status": "unverified",
+          "verified_date": "2026-12-09",
           "notes": "若确为 ND 许可，则转录与翻译均属演绎，不可进行；须读原文核实。"
         }
       ],
       "bibliography": [
-        { "citation": "https://digitalcommons.usm.maine.edu/jud_sefer_raziel/1/", "source_type": "third_party_discovery", "url": "https://digitalcommons.usm.maine.edu/jud_sefer_raziel/1/", "accessed": null, "status": "to_obtain", "note": "未打开；许可为转述，未核实。" },
-        { "citation": "Scholem, Kabbalah (relevant entry)", "source_type": "academic_secondary", "url": null, "accessed": null, "status": "unverified", "note": null }
+        {
+          "citation": "https://digitalcommons.usm.maine.edu/jud_sefer_raziel/1/",
+          "source_type": "third_party_discovery",
+          "url": "https://digitalcommons.usm.maine.edu/jud_sefer_raziel/1/",
+          "accessed": null,
+          "status": "to_obtain",
+          "note": "未打开；许可为转述，未核实。"
+        },
+        {
+          "citation": "Scholem, Kabbalah (relevant entry)",
+          "source_type": "academic_secondary",
+          "url": null,
+          "accessed": null,
+          "status": "unverified",
+          "note": null
+        }
       ],
-      "rights_overview": { "work_status": "public_domain_confirmed", "work_status_basis": "1701 年刊本文本；手稿与刊本差异不改变就文本而言的公有领域状态。", "digital_object_status": "unknown", "review_status": "pending", "register_object_ids": [] },
+      "rights_overview": {
+        "work_status": "public_domain_confirmed",
+        "work_status_basis": "1701 年刊本文本；手稿与刊本差异不改变就文本而言的公有领域状态。",
+        "digital_object_status": "unknown",
+        "review_status": "pending",
+        "register_object_ids": []
+      },
       "research_status": "catalogued",
       "catalogue_file": "catalog/core-20/individual/12-sefer-raziel.md",
-      "open_questions": ["USM 对象的许可原文", "1701 刊本与手稿的内容差异"],
+      "open_questions": [
+        "USM 对象的许可原文",
+        "1701 刊本与手稿的内容差异"
+      ],
       "last_verified": "2026-12-09"
     },
     {
       "work_id": "ARCANA-013",
-      "title": { "original": "Apotelesmatika (Tetrabiblos)", "standardized": "Tetrabiblos", "english": "Tetrabiblos", "chinese": "四书" },
-      "alternative_titles": ["Apotelesmatika", "Quadripartitum"],
-      "category_ids": ["astrology-divination", "ancient-religions", "occult-philosophy"],
+      "title": {
+        "original": "Apotelesmatika (Tetrabiblos)",
+        "standardized": "Tetrabiblos",
+        "english": "Tetrabiblos",
+        "chinese": "四书"
+      },
+      "alternative_titles": [
+        "Apotelesmatika",
+        "Quadripartitum"
+      ],
+      "category_ids": [
+        "astrology-divination",
+        "ancient-religions",
+        "occult-philosophy"
+      ],
       "traditional_author": "Claudius Ptolemaeus",
       "historical_author_status": "established",
       "author_dates": "c. 100 – c. 170",
-      "composition_date": { "description": "2 世纪", "start": 100, "end": 200, "certainty": "approximate", "basis": "作者活动期与文本所引材料。" },
-      "first_print": { "known": true, "description": "希腊文印本 1535 年前后（Nuremberg）；本次未核对", "evidence_status": "unverified" },
-      "original_languages": ["Greek", "Latin", "Arabic"],
-      "document_types": ["manuscript", "printed-book", "translation"],
-      "research_areas": ["古代占星术", "阿拉伯—拉丁转译", "天文与占星的区分"],
+      "composition_date": {
+        "description": "2 世纪",
+        "start": 100,
+        "end": 200,
+        "certainty": "approximate",
+        "basis": "作者活动期与文本所引材料。"
+      },
+      "first_print": {
+        "known": true,
+        "description": "希腊文印本 1535 年前后（Nuremberg）；本次未核对",
+        "evidence_status": "unverified"
+      },
+      "original_languages": [
+        "Greek",
+        "Latin",
+        "Arabic"
+      ],
+      "document_types": [
+        "manuscript",
+        "printed-book",
+        "translation"
+      ],
+      "research_areas": [
+        "古代占星术",
+        "阿拉伯—拉丁转译",
+        "天文与占星的区分"
+      ],
       "historical_summary_zh": "《四书》是古代占星术最系统的理论著作，把占星建立于自然哲学论证之上，并把技术规则整理为可教学体系。其传播经希腊、叙利亚、阿拉伯、拉丁多条链条，决定了中世纪拉丁西方占星知识的形态。它与《天文学大成》是两部不同的书。",
       "textual_nature": "single_text",
       "important_editions": [
-        { "label": "Greek edition, Nuremberg", "date": "c. 1535", "place": "Nuremberg", "printer_publisher": null, "language": "Greek", "evidence_status": "unverified" },
-        { "label": "Robbins (trans.), Tetrabiblos (Loeb)", "date": null, "place": null, "printer_publisher": "Loeb Classical Library", "language": "Greek", "evidence_status": "standard_reference" }
+        {
+          "label": "Greek edition, Nuremberg",
+          "date": "c. 1535",
+          "place": "Nuremberg",
+          "printer_publisher": null,
+          "language": "Greek",
+          "evidence_status": "unverified"
+        },
+        {
+          "label": "Robbins (trans.), Tetrabiblos (Loeb)",
+          "date": null,
+          "place": null,
+          "printer_publisher": "Loeb Classical Library",
+          "language": "Greek",
+          "evidence_status": "standard_reference"
+        }
       ],
       "manuscript_witnesses": [],
       "digital_discovery_status": "no_resource_found",
       "digital_resources": [],
       "bibliography": [
-        { "citation": "https://ptolemaeus.badw.de/work/27", "source_type": "third_party_discovery", "url": "https://ptolemaeus.badw.de/work/27", "accessed": "2026-12-09", "status": "verified", "note": "学术项目页面，可访问；属研究基础设施，非馆藏数字化对象。" },
-        { "citation": "Robbins (trans.), Ptolemy: Tetrabiblos (Loeb)", "source_type": "academic_secondary", "url": null, "accessed": null, "status": "unverified", "note": "现代译本。" }
+        {
+          "citation": "https://ptolemaeus.badw.de/work/27",
+          "source_type": "third_party_discovery",
+          "url": "https://ptolemaeus.badw.de/work/27",
+          "accessed": "2026-12-09",
+          "status": "verified",
+          "note": "学术项目页面，可访问；属研究基础设施，非馆藏数字化对象。"
+        },
+        {
+          "citation": "Robbins (trans.), Ptolemy: Tetrabiblos (Loeb)",
+          "source_type": "academic_secondary",
+          "url": null,
+          "accessed": null,
+          "status": "unverified",
+          "note": "现代译本。"
+        }
       ],
-      "rights_overview": { "work_status": "public_domain_confirmed", "work_status_basis": "2 世纪希腊文本；现代校勘与译本不在其列。", "digital_object_status": "not_applicable", "review_status": "pending", "register_object_ids": [] },
+      "rights_overview": {
+        "work_status": "public_domain_confirmed",
+        "work_status_basis": "2 世纪希腊文本；现代校勘与译本不在其列。",
+        "digital_object_status": "not_applicable",
+        "review_status": "pending",
+        "register_object_ids": []
+      },
       "research_status": "catalogued",
       "catalogue_file": "catalog/core-20/individual/13-tetrabiblos.md",
-      "open_questions": ["早期刊本的可获取数字化对象", "阿拉伯译本谱系"],
+      "open_questions": [
+        "早期刊本的可获取数字化对象",
+        "阿拉伯译本谱系"
+      ],
       "last_verified": "2026-12-09"
     },
     {
       "work_id": "ARCANA-014",
-      "title": { "original": "Malleus maleficarum", "standardized": "Malleus maleficarum", "english": "Hammer of Witches", "chinese": "女巫之锤" },
-      "alternative_titles": ["Malleus Maleficarum"],
-      "category_ids": ["folk-magic-witchcraft", "angelology-demonology"],
+      "title": {
+        "original": "Malleus maleficarum",
+        "standardized": "Malleus maleficarum",
+        "english": "Hammer of Witches",
+        "chinese": "女巫之锤"
+      },
+      "alternative_titles": [
+        "Malleus Maleficarum"
+      ],
+      "category_ids": [
+        "folk-magic-witchcraft",
+        "angelology-demonology"
+      ],
       "traditional_author": "Heinrich Kramer (Henricus Institoris)",
       "historical_author_status": "attributed",
       "author_dates": "c. 1430–1505",
-      "composition_date": { "description": "约 1486 年成书，1487 年首印", "start": 1486, "end": 1487, "certainty": "approximate", "basis": "首印本年代与作者活动期的对照。" },
-      "first_print": { "known": true, "description": "Speyer, 1487（Peter Drach）", "evidence_status": "standard_reference" },
-      "original_languages": ["Latin"],
-      "document_types": ["printed-book"],
-      "research_areas": ["猎巫史", "司法与神学", "印刷传播"],
+      "composition_date": {
+        "description": "约 1486 年成书，1487 年首印",
+        "start": 1486,
+        "end": 1487,
+        "certainty": "approximate",
+        "basis": "首印本年代与作者活动期的对照。"
+      },
+      "first_print": {
+        "known": true,
+        "description": "Speyer, 1487（Peter Drach）",
+        "evidence_status": "standard_reference"
+      },
+      "original_languages": [
+        "Latin"
+      ],
+      "document_types": [
+        "printed-book"
+      ],
+      "research_areas": [
+        "猎巫史",
+        "司法与神学",
+        "印刷传播"
+      ],
       "historical_summary_zh": "《女巫之锤》是论'如何识别、审讯与处置巫'的法律—神学论著，而非魔法手册。它在此后两个世纪被广泛引用，但现代研究强调不应把它视为猎巫的唯一原因。Kramer 为主要作者，Sprenger 的合著署名存疑。",
       "textual_nature": "single_text",
       "important_editions": [
-        { "label": "Speyer, Peter Drach", "date": "1487", "place": "Speyer", "printer_publisher": "Peter Drach", "language": "Latin", "evidence_status": "standard_reference" },
-        { "label": "Nuremberg, Anton Koberger", "date": "1494", "place": "Nuremberg", "printer_publisher": "Anton Koberger", "language": "Latin", "evidence_status": "standard_reference" }
+        {
+          "label": "Speyer, Peter Drach",
+          "date": "1487",
+          "place": "Speyer",
+          "printer_publisher": "Peter Drach",
+          "language": "Latin",
+          "evidence_status": "standard_reference"
+        },
+        {
+          "label": "Nuremberg, Anton Koberger",
+          "date": "1494",
+          "place": "Nuremberg",
+          "printer_publisher": "Anton Koberger",
+          "language": "Latin",
+          "evidence_status": "standard_reference"
+        }
       ],
       "manuscript_witnesses": [],
       "digital_discovery_status": "catalogue_only",
       "digital_resources": [
         {
-          "resource_id": "loc-2012663406", "object_id": "loc-2012663406", "rights_review_status": "pending",
-          "institution": "Library of Congress", "collection": null, "shelfmark": "LC item 2012663406",
-          "title": null, "date": "1494", "language": "Latin",
-          "permanent_url": null, "object_url": "https://www.loc.gov/item/2012663406/",
-          "iiif_manifest": null, "download_url": null, "file_format": null, "page_or_folio_count": null,
-          "access_status": "unverified", "rights_statement": null, "institution_terms": null,
-          "verification_status": "unreachable", "verified_date": "2026-12-09",
+          "resource_id": "loc-2012663406",
+          "object_id": "loc-2012663406",
+          "rights_review_status": "pending",
+          "institution": "Library of Congress",
+          "collection": null,
+          "shelfmark": "LC item 2012663406",
+          "title": null,
+          "date": "1494",
+          "language": "Latin",
+          "permanent_url": null,
+          "object_url": "https://www.loc.gov/item/2012663406/",
+          "iiif_manifest": null,
+          "download_url": null,
+          "file_format": null,
+          "page_or_folio_count": null,
+          "access_status": "unverified",
+          "rights_statement": null,
+          "institution_terms": null,
+          "verification_status": "unreachable",
+          "verified_date": "2026-12-09",
           "notes": "HTTP 403；imprint 与权利声明未读。"
         }
       ],
       "bibliography": [
-        { "citation": "Library of Congress, item 2012663406", "source_type": "official_catalogue", "url": "https://www.loc.gov/item/2012663406/", "accessed": null, "status": "to_obtain", "note": "403。" },
-        { "citation": "Broedel, The Malleus Maleficarum and the Construction of Witchcraft (Manchester UP, 2003)", "source_type": "academic_secondary", "url": null, "accessed": null, "status": "unverified", "note": null }
+        {
+          "citation": "Library of Congress, item 2012663406",
+          "source_type": "official_catalogue",
+          "url": "https://www.loc.gov/item/2012663406/",
+          "accessed": null,
+          "status": "to_obtain",
+          "note": "403。"
+        },
+        {
+          "citation": "Broedel, The Malleus Maleficarum and the Construction of Witchcraft (Manchester UP, 2003)",
+          "source_type": "academic_secondary",
+          "url": null,
+          "accessed": null,
+          "status": "unverified",
+          "note": null
+        }
       ],
-      "rights_overview": { "work_status": "public_domain_confirmed", "work_status_basis": "1487/1494 刊本，保护期届满。", "digital_object_status": "unknown", "review_status": "pending", "register_object_ids": ["loc-2012663406"] },
+      "rights_overview": {
+        "work_status": "public_domain_confirmed",
+        "work_status_basis": "1487/1494 刊本，保护期届满。",
+        "digital_object_status": "unknown",
+        "review_status": "pending",
+        "register_object_ids": [
+          "loc-2012663406"
+        ]
+      },
       "research_status": "catalogued",
       "catalogue_file": "catalog/core-20/individual/14-malleus-maleficarum.md",
-      "open_questions": ["LOC 权利声明与页数", "1487 与 1494 的文本差异", "Sprenger 署名的制度背景"],
+      "open_questions": [
+        "LOC 权利声明与页数",
+        "1487 与 1494 的文本差异",
+        "Sprenger 署名的制度背景"
+      ],
       "last_verified": "2026-12-09"
     },
     {
       "work_id": "ARCANA-015",
-      "title": { "original": "De praestigiis daemonum", "standardized": "De praestigiis daemonum", "english": "On the Illusions of Demons", "chinese": "论恶魔幻术" },
-      "alternative_titles": ["De praestigiis daemonum, et incantationibus, ac veneficiis"],
-      "category_ids": ["folk-magic-witchcraft", "occult-philosophy", "angelology-demonology"],
+      "title": {
+        "original": "De praestigiis daemonum",
+        "standardized": "De praestigiis daemonum",
+        "english": "On the Illusions of Demons",
+        "chinese": "论恶魔幻术"
+      },
+      "alternative_titles": [
+        "De praestigiis daemonum, et incantationibus, ac veneficiis"
+      ],
+      "category_ids": [
+        "folk-magic-witchcraft",
+        "occult-philosophy",
+        "angelology-demonology"
+      ],
       "traditional_author": "Johann Weyer",
       "historical_author_status": "established",
       "author_dates": "1515–1588",
-      "composition_date": { "description": "1563 年初版（五卷）；1568 年增订为六卷", "start": 1563, "end": 1568, "certainty": "certain", "basis": "以刊本年代为准。" },
-      "first_print": { "known": true, "description": "Basel, 1563, Libri V (Oporinus)", "evidence_status": "verified" },
-      "original_languages": ["Latin"],
-      "document_types": ["printed-book"],
-      "research_areas": ["反猎巫论述", "十六世纪医学与司法", "怀疑论传统"],
+      "composition_date": {
+        "description": "1563 年初版（五卷）；1568 年增订为六卷",
+        "start": 1563,
+        "end": 1568,
+        "certainty": "certain",
+        "basis": "以刊本年代为准。"
+      },
+      "first_print": {
+        "known": true,
+        "description": "Basel, 1563, Libri V (Oporinus)",
+        "evidence_status": "verified"
+      },
+      "original_languages": [
+        "Latin"
+      ],
+      "document_types": [
+        "printed-book"
+      ],
+      "research_areas": [
+        "反猎巫论述",
+        "十六世纪医学与司法",
+        "怀疑论传统"
+      ],
       "historical_summary_zh": "《论恶魔幻术》是十六世纪最重要的反猎巫论著之一。作者 Weyer 以医学与神学论证'巫'多为受欺瞒或患病者，而非具有真实施法能力的行为人。他并未否认魔鬼存在，否认的是具体指控的事实基础与处刑的正当性。1563 与 1568 两版结构不同。",
       "textual_nature": "single_text",
       "important_editions": [
-        { "label": "De praestigiis daemonum… Libri V, Basel (Oporinus)", "date": "1563", "place": "Basel", "printer_publisher": "Oporinus", "language": "Latin", "evidence_status": "verified" },
-        { "label": "… Libri sex, aucti et recogniti", "date": "1568", "place": null, "printer_publisher": null, "language": "Latin", "evidence_status": "standard_reference" }
+        {
+          "label": "De praestigiis daemonum… Libri V, Basel (Oporinus)",
+          "date": "1563",
+          "place": "Basel",
+          "printer_publisher": "Oporinus",
+          "language": "Latin",
+          "evidence_status": "verified"
+        },
+        {
+          "label": "… Libri sex, aucti et recogniti",
+          "date": "1568",
+          "place": null,
+          "printer_publisher": null,
+          "language": "Latin",
+          "evidence_status": "standard_reference"
+        }
       ],
       "manuscript_witnesses": [],
       "digital_discovery_status": "download_available_rights_unknown",
       "digital_resources": [
         {
-          "resource_id": "erara-e99943", "object_id": "erara-e99943", "rights_review_status": "in_review",
-          "institution": "Universitätsbibliothek Basel (via e-rara)", "collection": null, "shelfmark": "e-rara:99943",
-          "title": "De praestigiis daemonum, et incantationibus, ac veneficiis, Libri V", "date": "1563", "language": "Latin",
+          "resource_id": "erara-e99943",
+          "object_id": "erara-e99943",
+          "rights_review_status": "in_review",
+          "institution": "Universitätsbibliothek Basel (via e-rara)",
+          "collection": null,
+          "shelfmark": "e-rara:99943",
+          "title": "De praestigiis daemonum, et incantationibus, ac veneficiis, Libri V",
+          "date": "1563",
+          "language": "Latin",
           "permanent_url": "https://doi.org/10.3931/e-rara-99943",
           "object_url": "https://www.e-rara.ch/bau_1/content/titleinfo/27751740",
-          "iiif_manifest": null, "download_url": null, "file_format": null, "page_or_folio_count": null,
+          "iiif_manifest": null,
+          "download_url": null,
+          "file_format": null,
+          "page_or_folio_count": null,
           "access_status": "open_with_download",
           "rights_statement": "Public Domain Mark（对象页显示）",
           "institution_terms": null,
-          "verification_status": "verified", "verified_date": "2026-12-09",
+          "verification_status": "verified",
+          "verified_date": "2026-12-09",
           "notes": "Nutzungsbedingungen 链接存在但未读；印刷本馆藏号未记录。"
         },
         {
-          "resource_id": "wellcome-xs3kfk3p", "object_id": "wellcome-xs3kfk3p", "rights_review_status": "in_review",
-          "institution": "Wellcome Collection", "collection": null, "shelfmark": "work xs3kfk3p",
-          "title": "De praestigiis daemonum, et incantationibus, ac veneficiis libri sex, aucti et recogniti", "date": "1568", "language": "Latin",
-          "permanent_url": null, "object_url": "https://wellcomecollection.org/works/xs3kfk3p",
-          "iiif_manifest": null, "download_url": null, "file_format": null, "page_or_folio_count": null,
-          "access_status": "open_viewer", "rights_statement": null, "institution_terms": null,
-          "verification_status": "verified", "verified_date": "2026-12-09",
+          "resource_id": "wellcome-xs3kfk3p",
+          "object_id": "wellcome-xs3kfk3p",
+          "rights_review_status": "in_review",
+          "institution": "Wellcome Collection",
+          "collection": null,
+          "shelfmark": "work xs3kfk3p",
+          "title": "De praestigiis daemonum, et incantationibus, ac veneficiis libri sex, aucti et recogniti",
+          "date": "1568",
+          "language": "Latin",
+          "permanent_url": null,
+          "object_url": "https://wellcomecollection.org/works/xs3kfk3p",
+          "iiif_manifest": null,
+          "download_url": null,
+          "file_format": null,
+          "page_or_folio_count": null,
+          "access_status": "open_viewer",
+          "rights_statement": null,
+          "institution_terms": null,
+          "verification_status": "verified",
+          "verified_date": "2026-12-09",
           "notes": "经目录 API 读取；item licence 字段返回 null，故未记录许可。"
         }
       ],
       "bibliography": [
-        { "citation": "Basel, Universitätsbibliothek, De praestigiis daemonum… Libri V (1563), e-rara:99943", "source_type": "primary_source", "url": "https://doi.org/10.3931/e-rara-99943", "accessed": "2026-12-09", "status": "verified", "note": "对象页已读。" },
-        { "citation": "Wellcome Collection catalogue API, work xs3kfk3p", "source_type": "official_catalogue", "url": "https://api.wellcomecollection.org/catalogue/v2/works/xs3kfk3p", "accessed": "2026-12-09", "status": "verified", "note": "API 响应已读；licence 为 null。" }
+        {
+          "citation": "Basel, Universitätsbibliothek, De praestigiis daemonum… Libri V (1563), e-rara:99943",
+          "source_type": "primary_source",
+          "url": "https://doi.org/10.3931/e-rara-99943",
+          "accessed": "2026-12-09",
+          "status": "verified",
+          "note": "对象页已读。"
+        },
+        {
+          "citation": "Wellcome Collection catalogue API, work xs3kfk3p",
+          "source_type": "official_catalogue",
+          "url": "https://api.wellcomecollection.org/catalogue/v2/works/xs3kfk3p",
+          "accessed": "2026-12-09",
+          "status": "verified",
+          "note": "API 响应已读；licence 为 null。"
+        }
       ],
-      "rights_overview": { "work_status": "public_domain_confirmed", "work_status_basis": "1563 年刊本，作者卒于 1588 年。", "digital_object_status": "unknown", "review_status": "in_review", "register_object_ids": ["erara-e99943", "wellcome-xs3kfk3p"] },
+      "rights_overview": {
+        "work_status": "public_domain_confirmed",
+        "work_status_basis": "1563 年刊本，作者卒于 1588 年。",
+        "digital_object_status": "unknown",
+        "review_status": "in_review",
+        "register_object_ids": [
+          "erara-e99943",
+          "wellcome-xs3kfk3p"
+        ]
+      },
       "research_status": "catalogued",
       "catalogue_file": "catalog/core-20/individual/15-de-praestigiis-daemonum.md",
-      "open_questions": ["e-rara 条款", "Wellcome 许可", "五卷与六卷的结构差异"],
+      "open_questions": [
+        "e-rara 条款",
+        "Wellcome 许可",
+        "五卷与六卷的结构差异"
+      ],
       "last_verified": "2026-12-09"
     },
     {
       "work_id": "ARCANA-016",
-      "title": { "original": "Compendium maleficarum", "standardized": "Compendium maleficarum", "english": "Compendium of Witches", "chinese": "女巫汇编" },
-      "alternative_titles": ["Compendium Maleficarum"],
-      "category_ids": ["folk-magic-witchcraft", "angelology-demonology"],
+      "title": {
+        "original": "Compendium maleficarum",
+        "standardized": "Compendium maleficarum",
+        "english": "Compendium of Witches",
+        "chinese": "女巫汇编"
+      },
+      "alternative_titles": [
+        "Compendium Maleficarum"
+      ],
+      "category_ids": [
+        "folk-magic-witchcraft",
+        "angelology-demonology"
+      ],
       "traditional_author": "Francesco Maria Guazzo",
       "historical_author_status": "established",
       "author_dates": "c. 1570 – after c. 1630 (dates not precisely established)",
-      "composition_date": { "description": "1608 年初版；1626 年增订", "start": 1608, "end": 1626, "certainty": "certain", "basis": "以刊本年代为准。" },
-      "first_print": { "known": true, "description": "Milan, 1608", "evidence_status": "standard_reference" },
-      "original_languages": ["Latin"],
-      "document_types": ["printed-book"],
-      "research_areas": ["猎巫史", "恶魔学分类", "木刻插图史"],
+      "composition_date": {
+        "description": "1608 年初版；1626 年增订",
+        "start": 1608,
+        "end": 1626,
+        "certainty": "certain",
+        "basis": "以刊本年代为准。"
+      },
+      "first_print": {
+        "known": true,
+        "description": "Milan, 1608",
+        "evidence_status": "standard_reference"
+      },
+      "original_languages": [
+        "Latin"
+      ],
+      "document_types": [
+        "printed-book"
+      ],
+      "research_areas": [
+        "猎巫史",
+        "恶魔学分类",
+        "木刻插图史"
+      ],
       "historical_summary_zh": "《女巫汇编》是十七世纪初意大利北部的系统性恶魔学论著。其价值在于分类与汇编的组织方式、木刻插图对'巫魔会'视觉想象的影响，以及 1608 与 1626 两版之间的差异。它记录的是审讯压力下形成的陈述，其可信度属史学问题。",
       "textual_nature": "single_text",
       "important_editions": [
-        { "label": "Milan", "date": "1608", "place": "Milan", "printer_publisher": null, "language": "Latin", "evidence_status": "standard_reference" },
-        { "label": "Milan (enlarged)", "date": "1626", "place": "Milan", "printer_publisher": null, "language": "Latin", "evidence_status": "standard_reference" }
+        {
+          "label": "Milan",
+          "date": "1608",
+          "place": "Milan",
+          "printer_publisher": null,
+          "language": "Latin",
+          "evidence_status": "standard_reference"
+        },
+        {
+          "label": "Milan (enlarged)",
+          "date": "1626",
+          "place": "Milan",
+          "printer_publisher": null,
+          "language": "Latin",
+          "evidence_status": "standard_reference"
+        }
       ],
       "manuscript_witnesses": [],
       "digital_discovery_status": "catalogue_only",
       "digital_resources": [
         {
-          "resource_id": "upenn-colenda-compendium", "object_id": null, "rights_review_status": "pending",
-          "institution": "University of Pennsylvania Libraries (Colenda)", "collection": null, "shelfmark": "not confirmed",
-          "title": null, "date": null, "language": "Latin",
-          "permanent_url": null, "object_url": "https://colenda.library.upenn.edu/catalog/81431-p3cf9k77v",
-          "iiif_manifest": null, "download_url": null, "file_format": null, "page_or_folio_count": null,
-          "access_status": "unverified", "rights_statement": null, "institution_terms": null,
-          "verification_status": "unverified", "verified_date": "2026-12-09",
+          "resource_id": "upenn-colenda-compendium",
+          "object_id": null,
+          "rights_review_status": "pending",
+          "institution": "University of Pennsylvania Libraries (Colenda)",
+          "collection": null,
+          "shelfmark": "not confirmed",
+          "title": null,
+          "date": null,
+          "language": "Latin",
+          "permanent_url": null,
+          "object_url": "https://colenda.library.upenn.edu/catalog/81431-p3cf9k77v",
+          "iiif_manifest": null,
+          "download_url": null,
+          "file_format": null,
+          "page_or_folio_count": null,
+          "access_status": "unverified",
+          "rights_statement": null,
+          "institution_terms": null,
+          "verification_status": "unverified",
+          "verified_date": "2026-12-09",
           "notes": "URL 返回 301 重定向；对象页、版次与许可均未确认。"
         }
       ],
       "bibliography": [
-        { "citation": "https://colenda.library.upenn.edu/catalog/81431-p3cf9k77v", "source_type": "third_party_discovery", "url": "https://colenda.library.upenn.edu/catalog/81431-p3cf9k77v", "accessed": "2026-12-09", "status": "unverified", "note": "301 重定向，未跟随。" },
-        { "citation": "https://gredos.usal.es/handle/10366/45848", "source_type": "third_party_discovery", "url": "https://gredos.usal.es/handle/10366/45848", "accessed": "2026-12-09", "status": "unverified", "note": "301 重定向，未跟随。" }
+        {
+          "citation": "https://colenda.library.upenn.edu/catalog/81431-p3cf9k77v",
+          "source_type": "third_party_discovery",
+          "url": "https://colenda.library.upenn.edu/catalog/81431-p3cf9k77v",
+          "accessed": "2026-12-09",
+          "status": "unverified",
+          "note": "301 重定向，未跟随。"
+        },
+        {
+          "citation": "https://gredos.usal.es/handle/10366/45848",
+          "source_type": "third_party_discovery",
+          "url": "https://gredos.usal.es/handle/10366/45848",
+          "accessed": "2026-12-09",
+          "status": "unverified",
+          "note": "301 重定向，未跟随。"
+        }
       ],
-      "rights_overview": { "work_status": "public_domain_confirmed", "work_status_basis": "1608/1626 刊本，保护期届满。", "digital_object_status": "unknown", "review_status": "pending", "register_object_ids": [] },
+      "rights_overview": {
+        "work_status": "public_domain_confirmed",
+        "work_status_basis": "1608/1626 刊本，保护期届满。",
+        "digital_object_status": "unknown",
+        "review_status": "pending",
+        "register_object_ids": []
+      },
       "research_status": "catalogued",
       "catalogue_file": "catalog/core-20/individual/16-compendium-maleficarum.md",
-      "open_questions": ["两馆对象的确切版次与页数", "插图在两版中的差异"],
+      "open_questions": [
+        "两馆对象的确切版次与页数",
+        "插图在两版中的差异"
+      ],
       "last_verified": "2026-12-09"
     },
     {
       "work_id": "ARCANA-017",
-      "title": { "original": "Splendor Solis", "standardized": "Splendor Solis", "english": "The Splendour of the Sun", "chinese": "太阳的光辉" },
+      "title": {
+        "original": "Splendor Solis",
+        "standardized": "Splendor Solis",
+        "english": "The Splendour of the Sun",
+        "chinese": "太阳的光辉"
+      },
       "alternative_titles": [],
-      "category_ids": ["alchemy", "hermeticism"],
+      "category_ids": [
+        "alchemy",
+        "hermeticism"
+      ],
       "traditional_author": "Salomon Trismosin (attributed, disputed)",
       "historical_author_status": "disputed",
       "author_dates": null,
-      "composition_date": { "description": "现存最早重要副本纪年 1582", "start": 1500, "end": 1582, "certainty": "partially_established", "basis": "Harley MS 3469 的纪年；更早副本的存在与年代尚有讨论。" },
-      "first_print": { "known": false, "description": "以手稿副本流传；现代影印与译本为 20 世纪成果", "evidence_status": "unverified" },
-      "original_languages": ["German"],
-      "document_types": ["manuscript"],
-      "research_areas": ["炼金术图像", "图文关系", "宫廷手稿工坊"],
+      "composition_date": {
+        "description": "现存最早重要副本纪年 1582",
+        "start": 1500,
+        "end": 1582,
+        "certainty": "partially_established",
+        "basis": "Harley MS 3469 的纪年；更早副本的存在与年代尚有讨论。"
+      },
+      "first_print": {
+        "known": false,
+        "description": "以手稿副本流传；现代影印与译本为 20 世纪成果",
+        "evidence_status": "unverified"
+      },
+      "original_languages": [
+        "German"
+      ],
+      "document_types": [
+        "manuscript"
+      ],
+      "research_areas": [
+        "炼金术图像",
+        "图文关系",
+        "宫廷手稿工坊"
+      ],
       "historical_summary_zh": "《太阳的光辉》以一组寓言性彩色图版为核心，文字以引语与评注方式把图像嵌入宇宙论框架。图版与文字互为解释，构成炼金术视觉语言研究的核心材料。归于 Salomon Trismosin 属旧有归属，现代学界多不采信。",
       "textual_nature": "textual_complex",
       "important_editions": [
-        { "label": "Harley MS 3469 (manuscript copy)", "date": "1582", "place": null, "printer_publisher": null, "language": "German", "evidence_status": "standard_reference" }
+        {
+          "label": "Harley MS 3469 (manuscript copy)",
+          "date": "1582",
+          "place": null,
+          "printer_publisher": null,
+          "language": "German",
+          "evidence_status": "standard_reference"
+        }
       ],
       "manuscript_witnesses": [
-        { "shelfmark": "Harley MS 3469", "institution": "British Library", "date": "1582", "language": "German", "source_status": "official_catalogue", "source_url": null, "evidence_status": "reported", "notes": "学界最常引副本；对象页未打开。" }
+        {
+          "shelfmark": "Harley MS 3469",
+          "institution": "British Library",
+          "date": "1582",
+          "language": "German",
+          "source_status": "official_catalogue",
+          "source_url": null,
+          "evidence_status": "reported",
+          "notes": "学界最常引副本；对象页未打开。"
+        }
       ],
       "digital_discovery_status": "catalogue_only",
       "digital_resources": [
         {
-          "resource_id": "bl-harley3469", "object_id": "bl-harley3469", "rights_review_status": "pending",
-          "institution": "British Library", "collection": null, "shelfmark": "Harley MS 3469",
-          "title": null, "date": "1582", "language": "German",
-          "permanent_url": null, "object_url": "https://www.bl.uk/manuscripts/FullDisplay.aspx?ref=Harley_MS_3469",
-          "iiif_manifest": null, "download_url": null, "file_format": null, "page_or_folio_count": null,
-          "access_status": "unverified", "rights_statement": null, "institution_terms": "https://www.bl.uk/terms",
-          "verification_status": "unverified", "verified_date": "2026-12-09",
+          "resource_id": "bl-harley3469",
+          "object_id": "bl-harley3469",
+          "rights_review_status": "pending",
+          "institution": "British Library",
+          "collection": null,
+          "shelfmark": "Harley MS 3469",
+          "title": null,
+          "date": "1582",
+          "language": "German",
+          "permanent_url": null,
+          "object_url": "https://www.bl.uk/manuscripts/FullDisplay.aspx?ref=Harley_MS_3469",
+          "iiif_manifest": null,
+          "download_url": null,
+          "file_format": null,
+          "page_or_folio_count": null,
+          "access_status": "unverified",
+          "rights_statement": null,
+          "institution_terms": "https://www.bl.uk/terms",
+          "verification_status": "unverified",
+          "verified_date": "2026-12-09",
           "notes": "查看器地址按长期惯例记录，但本次未打开确认。"
         }
       ],
       "bibliography": [
-        { "citation": "British Library, Harley MS 3469", "source_type": "official_catalogue", "url": null, "accessed": null, "status": "to_obtain", "note": "未打开。" },
-        { "citation": "https://artsandculture.google.com/asset/splendor-solis/_AH6a-MiAplZRg", "source_type": "third_party_discovery", "url": "https://artsandculture.google.com/asset/splendor-solis/_AH6a-MiAplZRg", "accessed": null, "status": "unverified", "note": "第三方平台；非权利依据；权利说明按地区而异。" }
+        {
+          "citation": "British Library, Harley MS 3469",
+          "source_type": "official_catalogue",
+          "url": null,
+          "accessed": null,
+          "status": "to_obtain",
+          "note": "未打开。"
+        },
+        {
+          "citation": "https://artsandculture.google.com/asset/splendor-solis/_AH6a-MiAplZRg",
+          "source_type": "third_party_discovery",
+          "url": "https://artsandculture.google.com/asset/splendor-solis/_AH6a-MiAplZRg",
+          "accessed": null,
+          "status": "unverified",
+          "note": "第三方平台；非权利依据；权利说明按地区而异。"
+        }
       ],
-      "rights_overview": { "work_status": "public_domain_confirmed", "work_status_basis": "十六世纪德意志炼金术文本与图版，年代据现存最早副本纪年（1582）判定，保护期届满。", "digital_object_status": "unknown", "review_status": "pending", "register_object_ids": ["bl-harley3469"] },
+      "rights_overview": {
+        "work_status": "public_domain_confirmed",
+        "work_status_basis": "十六世纪德意志炼金术文本与图版，年代据现存最早副本纪年（1582）判定，保护期届满。",
+        "digital_object_status": "unknown",
+        "review_status": "pending",
+        "register_object_ids": [
+          "bl-harley3469"
+        ]
+      },
       "research_status": "catalogued",
       "catalogue_file": "catalog/core-20/individual/17-splendor-solis.md",
-      "open_questions": ["对象页与图版数目", "其他副本的年代", "图版次序的稳定性"],
+      "open_questions": [
+        "对象页与图版数目",
+        "其他副本的年代",
+        "图版次序的稳定性"
+      ],
       "last_verified": "2026-12-09"
     },
     {
       "work_id": "ARCANA-018",
-      "title": { "original": "Aurora consurgens", "standardized": "Aurora consurgens", "english": "The Rising Dawn", "chinese": "曙光初现" },
+      "title": {
+        "original": "Aurora consurgens",
+        "standardized": "Aurora consurgens",
+        "english": "The Rising Dawn",
+        "chinese": "曙光初现"
+      },
       "alternative_titles": [],
-      "category_ids": ["alchemy", "hermeticism"],
+      "category_ids": [
+        "alchemy",
+        "hermeticism"
+      ],
       "traditional_author": "Thomas Aquinas (attributed, disputed)",
       "historical_author_status": "disputed",
       "author_dates": null,
-      "composition_date": { "description": "15 世纪", "start": 1400, "end": 1500, "certainty": "approximate", "basis": "现存见证年代上限与所引文献年代。" },
-      "first_print": { "known": false, "description": "以手稿流传；现代研究与译本为 20 世纪成果", "evidence_status": "unverified" },
-      "original_languages": ["Latin"],
-      "document_types": ["composite-manuscript"],
-      "research_areas": ["炼金术与宗教语言", "寓意图版", "合抄文本"],
+      "composition_date": {
+        "description": "15 世纪",
+        "start": 1400,
+        "end": 1500,
+        "certainty": "approximate",
+        "basis": "现存见证年代上限与所引文献年代。"
+      },
+      "first_print": {
+        "known": false,
+        "description": "以手稿流传；现代研究与译本为 20 世纪成果",
+        "evidence_status": "unverified"
+      },
+      "original_languages": [
+        "Latin"
+      ],
+      "document_types": [
+        "composite-manuscript"
+      ],
+      "research_areas": [
+        "炼金术与宗教语言",
+        "寓意图版",
+        "合抄文本"
+      ],
       "historical_summary_zh": "《曙光初现》以《雅歌》的语汇为框架，把炼金过程表述为带有救赎色彩的精神剧，并配寓言图版。它以合抄形式出现于更大的炼金术文集之中，因此'这份手稿是什么'必须先回答。归于阿奎那是旧有归属，现代学界多不采信。",
       "textual_nature": "composite_work",
       "important_editions": [
-        { "label": "von Franz, Aurora Consurgens (study and edition)", "date": null, "place": null, "printer_publisher": null, "language": "German", "evidence_status": "standard_reference" }
+        {
+          "label": "von Franz, Aurora Consurgens (study and edition)",
+          "date": null,
+          "place": null,
+          "printer_publisher": null,
+          "language": "German",
+          "evidence_status": "standard_reference"
+        }
       ],
       "manuscript_witnesses": [
-        { "shelfmark": "Ms. Rh. 172", "institution": "Zentralbibliothek Zürich", "date": null, "language": "Latin", "source_status": "third_party_list", "source_url": "https://www.e-codices.ch/en/list/one/zbz/Ms-Rh-0172", "evidence_status": "reported", "notes": "复合手稿，同时含其他炼金术文本。" }
+        {
+          "shelfmark": "Ms. Rh. 172",
+          "institution": "Zentralbibliothek Zürich",
+          "date": null,
+          "language": "Latin",
+          "source_status": "third_party_list",
+          "source_url": "https://www.e-codices.ch/en/list/one/zbz/Ms-Rh-0172",
+          "evidence_status": "reported",
+          "notes": "复合手稿，同时含其他炼金术文本。"
+        }
       ],
       "digital_discovery_status": "catalogue_only",
       "digital_resources": [
         {
-          "resource_id": "zbz-rh-172", "object_id": "zbz-rh-172", "rights_review_status": "pending",
-          "institution": "Zentralbibliothek Zürich (via e-codices)", "collection": null, "shelfmark": "Ms. Rh. 172",
-          "title": null, "date": null, "language": "Latin",
-          "permanent_url": null, "object_url": "https://www.e-codices.ch/en/list/one/zbz/Ms-Rh-0172",
-          "iiif_manifest": null, "download_url": null, "file_format": null, "page_or_folio_count": null,
-          "access_status": "unverified", "rights_statement": null, "institution_terms": null,
-          "verification_status": "unreachable", "verified_date": "2026-12-09",
+          "resource_id": "zbz-rh-172",
+          "object_id": "zbz-rh-172",
+          "rights_review_status": "pending",
+          "institution": "Zentralbibliothek Zürich (via e-codices)",
+          "collection": null,
+          "shelfmark": "Ms. Rh. 172",
+          "title": null,
+          "date": null,
+          "language": "Latin",
+          "permanent_url": null,
+          "object_url": "https://www.e-codices.ch/en/list/one/zbz/Ms-Rh-0172",
+          "iiif_manifest": null,
+          "download_url": null,
+          "file_format": null,
+          "page_or_folio_count": null,
+          "access_status": "unverified",
+          "rights_statement": null,
+          "institution_terms": null,
+          "verification_status": "unreachable",
+          "verified_date": "2026-12-09",
           "notes": "连接超时；内容构成与权利声明均未读。"
         }
       ],
       "bibliography": [
-        { "citation": "e-codices, Zentralbibliothek Zürich, Ms. Rh. 172", "source_type": "official_catalogue", "url": "https://www.e-codices.ch/en/list/one/zbz/Ms-Rh-0172", "accessed": null, "status": "to_obtain", "note": "连接超时。" },
-        { "citation": "von Franz, Aurora Consurgens", "source_type": "academic_secondary", "url": null, "accessed": null, "status": "unverified", "note": "现代学术著作。" }
+        {
+          "citation": "e-codices, Zentralbibliothek Zürich, Ms. Rh. 172",
+          "source_type": "official_catalogue",
+          "url": "https://www.e-codices.ch/en/list/one/zbz/Ms-Rh-0172",
+          "accessed": null,
+          "status": "to_obtain",
+          "note": "连接超时。"
+        },
+        {
+          "citation": "von Franz, Aurora Consurgens",
+          "source_type": "academic_secondary",
+          "url": null,
+          "accessed": null,
+          "status": "unverified",
+          "note": "现代学术著作。"
+        }
       ],
-      "rights_overview": { "work_status": "mixed_or_partial", "work_status_basis": "该手稿为复合文本：Aurora 部分为 15 世纪文本，合抄的其他文本各有来源与年代，不可一概而论。", "digital_object_status": "unknown", "review_status": "pending", "register_object_ids": ["zbz-rh-172"] },
+      "rights_overview": {
+        "work_status": "mixed_or_partial",
+        "work_status_basis": "该手稿为复合文本：Aurora 部分为 15 世纪文本，合抄的其他文本各有来源与年代，不可一概而论。",
+        "digital_object_status": "unknown",
+        "review_status": "pending",
+        "register_object_ids": [
+          "zbz-rh-172"
+        ]
+      },
       "research_status": "catalogued",
       "catalogue_file": "catalog/core-20/individual/18-aurora-consurgens.md",
-      "open_questions": ["Ms. Rh. 172 的叶序与内容构成", "e-codices 权利声明"],
+      "open_questions": [
+        "Ms. Rh. 172 的叶序与内容构成",
+        "e-codices 权利声明"
+      ],
       "last_verified": "2026-12-09"
     },
     {
       "work_id": "ARCANA-019",
-      "title": { "original": "Rosarium philosophorum", "standardized": "Rosarium philosophorum", "english": "The Rosary of the Philosophers", "chinese": "哲人玫瑰园" },
-      "alternative_titles": ["Rosarium philosophorum. Secunda pars alchimiae"],
-      "category_ids": ["alchemy", "hermeticism"],
+      "title": {
+        "original": "Rosarium philosophorum",
+        "standardized": "Rosarium philosophorum",
+        "english": "The Rosary of the Philosophers",
+        "chinese": "哲人玫瑰园"
+      },
+      "alternative_titles": [
+        "Rosarium philosophorum. Secunda pars alchimiae"
+      ],
+      "category_ids": [
+        "alchemy",
+        "hermeticism"
+      ],
       "traditional_author": "Arnaldus de Villa Nova (attributed)",
       "historical_author_status": "pseudepigraphic",
       "author_dates": null,
-      "composition_date": { "description": "16 世纪中叶；1550 年 Frankfurt 刊本", "start": 1500, "end": 1550, "certainty": "certain", "basis": "以刊本年代为准。" },
-      "first_print": { "known": true, "description": "Frankfurt am Main, 1550", "evidence_status": "verified" },
-      "original_languages": ["Latin"],
-      "document_types": ["printed-book", "compilation"],
-      "research_areas": ["炼金术图像志", "哲人石象征", "20 世纪接受史"],
+      "composition_date": {
+        "description": "16 世纪中叶；1550 年 Frankfurt 刊本",
+        "start": 1500,
+        "end": 1550,
+        "certainty": "certain",
+        "basis": "以刊本年代为准。"
+      },
+      "first_print": {
+        "known": true,
+        "description": "Frankfurt am Main, 1550",
+        "evidence_status": "verified"
+      },
+      "original_languages": [
+        "Latin"
+      ],
+      "document_types": [
+        "printed-book",
+        "compilation"
+      ],
+      "research_areas": [
+        "炼金术图像志",
+        "哲人石象征",
+        "20 世纪接受史"
+      ],
       "historical_summary_zh": "《哲人玫瑰园》把既有拉丁材料与一组系列图版（国王与王后序列）编排为连贯著作，'哲人石'象征系统很大程度上经此标准化。它在 20 世纪被深度引入心理学解读，但荣格学派的解释是 20 世纪著作，不是 16 世纪文本的内容。",
       "textual_nature": "compilation",
       "important_editions": [
-        { "label": "Rosarium philosophorum. Secunda pars alchimiae…, Frankfurt am Main", "date": "1550", "place": "Frankfurt am Main", "printer_publisher": null, "language": "Latin", "evidence_status": "verified" }
+        {
+          "label": "Rosarium philosophorum. Secunda pars alchimiae…, Frankfurt am Main",
+          "date": "1550",
+          "place": "Frankfurt am Main",
+          "printer_publisher": null,
+          "language": "Latin",
+          "evidence_status": "verified"
+        }
       ],
       "manuscript_witnesses": [],
       "digital_discovery_status": "download_available_rights_unknown",
       "digital_resources": [
         {
-          "resource_id": "erara-e10570", "object_id": "erara-e10570", "rights_review_status": "in_review",
-          "institution": "Stiftung der Werke von C. G. Jung, Zürich (via e-rara)", "collection": null, "shelfmark": "e-rara:10570",
-          "title": "Rosarium philosophorum. Secunda pars alchimiae de lapide philosophico vero modo praeparando… Cum figuris", "date": "1550", "language": "Latin",
+          "resource_id": "erara-e10570",
+          "object_id": "erara-e10570",
+          "rights_review_status": "in_review",
+          "institution": "Stiftung der Werke von C. G. Jung, Zürich (via e-rara)",
+          "collection": null,
+          "shelfmark": "e-rara:10570",
+          "title": "Rosarium philosophorum. Secunda pars alchimiae de lapide philosophico vero modo praeparando… Cum figuris",
+          "date": "1550",
+          "language": "Latin",
           "permanent_url": "https://doi.org/10.3931/e-rara-10570",
           "object_url": "https://www.e-rara.ch/cgj/content/titleinfo/3179372",
-          "iiif_manifest": null, "download_url": null, "file_format": null, "page_or_folio_count": null,
+          "iiif_manifest": null,
+          "download_url": null,
+          "file_format": null,
+          "page_or_folio_count": null,
           "access_status": "open_with_download",
           "rights_statement": "Public Domain Mark（对象页显示）",
           "institution_terms": null,
-          "verification_status": "verified", "verified_date": "2026-12-09",
+          "verification_status": "verified",
+          "verified_date": "2026-12-09",
           "notes": "持有者为基金会；其附加条件可能超出一般图书馆条款。"
         }
       ],
       "bibliography": [
-        { "citation": "Zürich, Stiftung der Werke von C. G. Jung, Rosarium philosophorum (1550), e-rara:10570", "source_type": "primary_source", "url": "https://doi.org/10.3931/e-rara-10570", "accessed": "2026-12-09", "status": "verified", "note": "对象页已读。" },
-        { "citation": "Jung, Psychology and Alchemy (relevant plates discussion)", "source_type": "academic_secondary", "url": null, "accessed": null, "status": "unverified", "note": "现代著作，属接受史。" }
+        {
+          "citation": "Zürich, Stiftung der Werke von C. G. Jung, Rosarium philosophorum (1550), e-rara:10570",
+          "source_type": "primary_source",
+          "url": "https://doi.org/10.3931/e-rara-10570",
+          "accessed": "2026-12-09",
+          "status": "verified",
+          "note": "对象页已读。"
+        },
+        {
+          "citation": "Jung, Psychology and Alchemy (relevant plates discussion)",
+          "source_type": "academic_secondary",
+          "url": null,
+          "accessed": null,
+          "status": "unverified",
+          "note": "现代著作，属接受史。"
+        }
       ],
-      "rights_overview": { "work_status": "public_domain_confirmed", "work_status_basis": "1550 年刊本，保护期届满。", "digital_object_status": "unknown", "review_status": "in_review", "register_object_ids": ["erara-e10570"] },
+      "rights_overview": {
+        "work_status": "public_domain_confirmed",
+        "work_status_basis": "1550 年刊本，保护期届满。",
+        "digital_object_status": "unknown",
+        "review_status": "in_review",
+        "register_object_ids": [
+          "erara-e10570"
+        ]
+      },
       "research_status": "catalogued",
       "catalogue_file": "catalog/core-20/individual/19-rosarium-philosophorum.md",
-      "open_questions": ["基金会层面的附加条件", "图版数量与次序", "与其他 16 世纪汇编的关系"],
+      "open_questions": [
+        "基金会层面的附加条件",
+        "图版数量与次序",
+        "与其他 16 世纪汇编的关系"
+      ],
       "last_verified": "2026-12-09"
     },
     {
       "work_id": "ARCANA-020",
-      "title": { "original": "Atalanta fugiens", "standardized": "Atalanta fugiens", "english": "Atalanta Fleeing", "chinese": "逃逸的阿塔兰忒" },
-      "alternative_titles": ["Atalanta fugiens, hoc est, Emblemata nova de secretis naturae chymica"],
-      "category_ids": ["alchemy", "hermeticism", "occult-philosophy"],
+      "title": {
+        "original": "Atalanta fugiens",
+        "standardized": "Atalanta fugiens",
+        "english": "Atalanta Fleeing",
+        "chinese": "逃逸的阿塔兰忒"
+      },
+      "alternative_titles": [
+        "Atalanta fugiens, hoc est, Emblemata nova de secretis naturae chymica"
+      ],
+      "category_ids": [
+        "alchemy",
+        "hermeticism",
+        "occult-philosophy"
+      ],
       "traditional_author": "Michael Maier",
       "historical_author_status": "established",
       "author_dates": "1568–1622",
-      "composition_date": { "description": "1617 年 Oppenheim 刊本", "start": 1617, "end": 1617, "certainty": "certain", "basis": "以刊本年代为准。" },
-      "first_print": { "known": true, "description": "Oppenheim, 1617", "evidence_status": "standard_reference" },
-      "original_languages": ["Latin"],
-      "document_types": ["printed-book"],
-      "research_areas": ["寓言与图像", "早期印刷音乐", "炼金术文化"],
+      "composition_date": {
+        "description": "1617 年 Oppenheim 刊本",
+        "start": 1617,
+        "end": 1617,
+        "certainty": "certain",
+        "basis": "以刊本年代为准。"
+      },
+      "first_print": {
+        "known": true,
+        "description": "Oppenheim, 1617",
+        "evidence_status": "standard_reference"
+      },
+      "original_languages": [
+        "Latin"
+      ],
+      "document_types": [
+        "printed-book"
+      ],
+      "research_areas": [
+        "寓言与图像",
+        "早期印刷音乐",
+        "炼金术文化"
+      ],
       "historical_summary_zh": "《逃逸的阿塔兰忒》由五十则寓言组成，每则含铜版画、拉丁警句诗与一首三声部赋格，三者被设计为同一炼金过程的并行表达。这种图—诗—乐结构在当时的印刷实践中极罕见，使其在音乐史、图像史与文学史各有位置。",
       "textual_nature": "single_text",
       "important_editions": [
-        { "label": "Atalanta fugiens, Oppenheim", "date": "1617", "place": "Oppenheim", "printer_publisher": null, "language": "Latin", "evidence_status": "standard_reference" }
+        {
+          "label": "Atalanta fugiens, Oppenheim",
+          "date": "1617",
+          "place": "Oppenheim",
+          "printer_publisher": null,
+          "language": "Latin",
+          "evidence_status": "standard_reference"
+        }
       ],
       "manuscript_witnesses": [],
       "digital_discovery_status": "catalogue_only",
       "digital_resources": [],
       "bibliography": [
-        { "citation": "Folger Shakespeare Library, record 378386", "source_type": "official_catalogue", "url": "https://catalog.folger.edu/record/378386", "accessed": "2026-12-09", "status": "unverified", "note": "返回 202 挑战页，内容未读。" },
-        { "citation": "https://cds.lib.brown.edu/cds-project/furnace-and-fugue", "source_type": "third_party_discovery", "url": "https://cds.lib.brown.edu/cds-project/furnace-and-fugue", "accessed": null, "status": "unverified", "note": "现代数字学术项目（含译文、注释与录音），受独立著作权保护。" }
+        {
+          "citation": "Folger Shakespeare Library, record 378386",
+          "source_type": "official_catalogue",
+          "url": "https://catalog.folger.edu/record/378386",
+          "accessed": "2026-12-09",
+          "status": "unverified",
+          "note": "返回 202 挑战页，内容未读。"
+        },
+        {
+          "citation": "https://cds.lib.brown.edu/cds-project/furnace-and-fugue",
+          "source_type": "third_party_discovery",
+          "url": "https://cds.lib.brown.edu/cds-project/furnace-and-fugue",
+          "accessed": null,
+          "status": "unverified",
+          "note": "现代数字学术项目（含译文、注释与录音），受独立著作权保护。"
+        }
       ],
-      "rights_overview": { "work_status": "public_domain_confirmed", "work_status_basis": "1617 年印本；现代学术版与录音不在其列。", "digital_object_status": "unknown", "review_status": "pending", "register_object_ids": [] },
+      "rights_overview": {
+        "work_status": "public_domain_confirmed",
+        "work_status_basis": "1617 年印本；现代学术版与录音不在其列。",
+        "digital_object_status": "unknown",
+        "review_status": "pending",
+        "register_object_ids": []
+      },
       "research_status": "catalogued",
       "catalogue_file": "catalog/core-20/individual/20-atalanta-fugiens.md",
-      "open_questions": ["Folger 藏本的对象页与数字化状态", "可下载且权利明确的欧洲对象"],
+      "open_questions": [
+        "Folger 藏本的对象页与数字化状态",
+        "可下载且权利明确的欧洲对象"
+      ],
       "last_verified": "2026-12-09"
     }
   ]

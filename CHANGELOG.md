@@ -38,6 +38,30 @@ project releases.
 - `.github/workflows/validate-digitization.yml`: 1365 checks covering manifest consistency, state
   claims, rights linkage, no-committed-images, file size and secret patterns.
 
+### Phase III update — 2026-12-10, later the same day
+
+The maintainer supplied a Gallica PDF for the pilot shelfmark. What it changed:
+
+- **Added** `bnf-fr14783-pdf` as a second digital object (register row
+  `rr-bnf-fr14783-pdf-2026-12-10`) because its identifier is `ark:/12148/btv1b10855360r`, not the
+  `btv1b9061405q` the record had used. Both are kept; their relationship is unverified.
+- **Read BnF's reuse statement**, reproduced verbatim on page 2 of the object's own PDF: non-commercial
+  and academic reuse free with the source mention; commercial reuse licensed; Gallica declared a
+  database protected under CPI L.341-1 ff. Recorded in `rights/INSTITUTION_TERMS.md` §2.1 with the
+  answer to each of the eight open questions.
+- **Conclusion moved** from `METADATA_AND_LINK_ONLY` to `TEXT_PUBLICATION_ALLOWED` for this object —
+  on a verbatim institutional statement, not on the work's age. Image redistribution stays `unknown`.
+- **Pilot record refined**: shelfmark confirmed from the file itself; `verification.level` raised to
+  `partially-verified`; `rights_status` moved from `rights-unknown` to `institution-terms`.
+- **Page index built from the PDF**: 152 pages (2 front-matter pages with a text layer, 150 image
+  pages), indexed page by page with dimensions and effective resolution; two pages inspected visually
+  and checksummed.
+- **Two discrepancies recorded, neither resolved**: 150 image pages against the catalogue's 142; and
+  1024 px / ~72 dpi images against the 300 ppi threshold this project requires for diplomatic
+  transcription.
+- Still **no transcription**: no OCR/HTR engine is available, and the delivered resolution would not
+  support a scholarly one even if it were.
+
 ### Phase III findings worth recording
 - **No OCR/HTR engine exists in the build environment** and none could be installed (no tesseract, no
   package manager, no compiled wheels obtainable). No machine draft, CER or WER was produced, and no

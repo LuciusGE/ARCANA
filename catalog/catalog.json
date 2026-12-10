@@ -23,12 +23,15 @@
       "title": "Clavicule de Salamon",
       "institution": "Bibliothèque nationale de France",
       "shelfmark": "Français 14783",
-      "categories": ["solomonic-ceremonial", "grimoires-ritual"],
-      "rights_status": "rights-unknown",
+      "categories": [
+        "solomonic-ceremonial",
+        "grimoires-ritual"
+      ],
+      "rights_status": "institution-terms",
       "transcription_status": "not-started",
       "translation_status": "not-started",
-      "verification_level": "reported",
-      "last_verified": "2026-12-09"
+      "verification_level": "partially-verified",
+      "last_verified": "2026-12-10"
     }
   ]
 }

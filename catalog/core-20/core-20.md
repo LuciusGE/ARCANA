@@ -108,7 +108,7 @@ III F/下载入口已确认"三件事同时成立。本次仅 BSB、e-rara、Wel
 <!-- BEGIN GENERATED TABLE -->
 | 编号 | 典籍 | 主要语言 | 重要版本 | 官方数字化来源 | 下载状态 | 版权状态 | 当前可执行操作 |
 |---|---|---|---|---|---|---|---|
-| 01 | **Clavicula Salomonis**<br>所罗门之钥 | Latin、Middle French、Italian、German、English | Mathers, The Key of Solomon the King (Clavicula Salomonis) 1889；Gollancz, Sepher Maphteah Shelomo (Book of the Key of Solomon) 1903 | Bibliothèque nationale de France｜Français 14783 | 未核实 | 仅元数据与链接 | 仅元数据与链接 |
+| 01 | **Clavicula Salomonis**<br>所罗门之钥 | Latin、Middle French、Italian、German、English | Mathers, The Key of Solomon the King (Clavicula Salomonis) 1889；Gollancz, Sepher Maphteah Shelomo (Book of the Key of Solomon) 1903 | Bibliothèque nationale de France｜Français 14783 | 有下载入口（权利未定）；未核实 | 仅元数据与链接 / 可发布文本 | 仅元数据与链接 |
 | 02 | **Lemegeton (The Lesser Key of Solomon)**<br>所罗门小钥匙 | English、Latin | 现代英语刊本（十九至二十世纪多种） | British Library｜Sloane MS 3648 | 仅馆藏目录 | 暂停，待许可 | 暂停，待许可 |
 | 03 | **Ars notoria**<br>神秘艺术 | Latin | Véronèse (ed.), L'Ars notoria au Moyen Âge 2007 | Bayerische Staatsbibliothek｜Clm 30010 | 有下载入口（权利未定） | 仅元数据与链接 | 仅元数据与链接 |
 | 04 | **Liber iuratus Honorii**<br>贺诺留斯誓书 | Latin | Hedegård, Liber iuratus Honorii: A Critical Edition of the Latin Version 2002 | 未找到已核实的官方数字化对象 | — | 未审核（无登记行） | 仅元数据与链接 |

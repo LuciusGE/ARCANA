@@ -107,3 +107,30 @@ Cite ARCANA only for the record itself, and say which version:
 
 Do not cite this record for a date, an extent or a content summary without reading
 `verification.pending` first: those fields are *reported*, not *verified*.
+
+## Update 2026-12-10: the PDF arrived
+
+A Gallica PDF for this shelfmark was supplied by the project maintainer and examined. It changes the
+record in four ways, none of them a claim of completion:
+
+1. **The shelfmark is confirmed from the object itself** — page 1 of the PDF reads
+   *"Source gallica.bnf.fr / Bibliothèque nationale de France. Département des Manuscrits. Français 14783"*.
+2. **The extent is now measured, not merely reported**: 152 PDF pages, of which pages 1–2 are BnF's
+   cover sheet and reuse statement and pages 3–152 are images of the object. That gives **150 image
+   pages against the catalogue's 142**, a difference of 8 that is recorded and *not* explained
+   (covers, binding shots, guards and counting conventions are all candidates).
+3. **The identifier does not match.** The PDF is `ark:/12148/btv1b10855360r`; this record was built
+   on `ark:/12148/btv1b9061405q`. Two objects are now registered for one shelfmark, and their
+   relationship is unverified because Gallica remains unreachable from here.
+4. **The rights question is partly answered, by BnF's own words** on page 2: non-commercial and
+   academic reuse is free with the source mention; commercial reuse requires a paid licence. Text
+   publication is therefore permitted under conditions; **images are still not published**, because
+   redistribution is not named and Gallica's database right is asserted.
+
+What has *not* changed: **no transcription exists**, no page has been OCR'd (no engine is available),
+and the delivered resolution — about 1024 px wide, ~72 dpi at page size — sits below the 300 ppi
+threshold this project requires for diplomatic transcription. The PDF makes the manuscript readable;
+it does not make it transcribable at scholarly quality, and those are different things.
+
+Full record: `rights.md` §9 · review `rights/reviews/BNF-FR14783.md` §12 · register rows
+`bnf-fr14783`, `bnf-fr14783-pdf` · manifests `digitization/manifests/`.

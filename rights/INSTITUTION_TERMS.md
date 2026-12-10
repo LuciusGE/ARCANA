@@ -18,7 +18,7 @@ Every entry distinguishes three things that are routinely conflated:
 
 | Institution | Portal | Statement observed | Permission for redistribution | Read on |
 |---|---|---|---|---|
-| Bibliothèque nationale de France | Gallica | Not read | `unknown` | — (HTTP 403) |
+| Bibliothèque nationale de France | Gallica | **Reuse statement read verbatim** (from the object's own PDF, p. 2) | `unknown` for images; `allowed_with_conditions` for text | 2026-12-10 |
 | Bayerische Staatsbibliothek | digitale-sammlungen.de | Public Domain Mark 1.0 (on object `bsb00137282`) | `unknown` | 2026-12-09 |
 | Universitätsbibliothek Basel / e-rara | e-rara.ch | Public Domain Mark (on object) | `unknown` | 2026-12-09 |
 | Stiftung der Werke von C. G. Jung / e-rara | e-rara.ch | Public Domain Mark (on object) | `unknown` | 2026-12-09 |
@@ -39,13 +39,56 @@ redistribute files.
 
 - Terms page recorded as a target: `https://gallica.bnf.fr/accueil/fr/html/conditions-dutilisation-de-gallica`
 - Reproduction and reuse: `https://www.bnf.fr/en/reproduction-documents`
-- **Status: not read.** Requests to `gallica.bnf.fr` returned HTTP 403 (edge protection) on
-  2026-12-09, both for the terms page and for object pages.
-- Consequence: every BnF object in ARCANA is `unknown` for redistribution, and the pilot
-  manuscript remains `METADATA_AND_LINK_ONLY`.
-- The eight questions to put to BnF are recorded in
-  `../manuscripts/clavicula-salomonis-bnf14783/rights.md` §4 and mirrored in
-  `reviews/BNF-FR14783.md`.
+- **The website is still unreachable from this environment** (HTTP 403, edge protection, 2026-12-09 and
+  2026-12-10). The terms were **not** read from that page.
+- **However, the object carries the same statement.** Every Gallica PDF begins with a cover sheet and a
+  reuse-statement page, and the maintainer supplied such a PDF for Français 14783
+  (`ark:/12148/btv1b10855360r`). Its page 2 was read on 2026-12-10 and is quoted verbatim below.
+
+### 2.1 The statement, verbatim
+
+> « 1/ Les contenus accessibles sur le site Gallica sont pour la plupart des reproductions numériques
+> d'oeuvres tombées dans le domaine public provenant des collections de la BnF. Leur réutilisation
+> s'inscrit dans le cadre de la loi n°78-753 du 17 juillet 1978 :
+> — La réutilisation non commerciale de ces contenus ou dans le cadre d'une publication académique ou
+> scientifique **est libre et gratuite** dans le respect de la législation en vigueur et notamment du
+> maintien de la mention de source des contenus telle que précisée ci-après : « Source gallica.bnf.fr /
+> Bibliothèque nationale de France » ou « Source gallica.bnf.fr / BnF ».
+> — La réutilisation commerciale de ces contenus **est payante** et fait l'objet d'une licence. […]
+> 2/ Les contenus de Gallica sont la propriété de la BnF au sens de l'article L.2112-1 du code général
+> de la propriété des personnes publiques.
+> 3/ Quelques contenus sont soumis à un régime de réutilisation particulier. Il s'agit : — des
+> reproductions de documents protégés par un droit d'auteur appartenant à un tiers […] — des
+> reproductions de documents conservés dans les bibliothèques ou autres institutions partenaires. […]
+> 4/ Gallica constitue une base de données, dont la BnF est le producteur, protégée au sens des articles
+> L341-1 et suivants du code de la propriété intellectuelle.
+> 5/ Les présentes conditions d'utilisation des contenus de Gallica sont régies par la loi française.
+> En cas de réutilisation prévue dans un autre pays, il appartient à chaque utilisateur de vérifier la
+> conformité de son projet avec le droit de ce pays. […] »
+
+— read 2026-12-10, page 2 of the PDF for `ark:/12148/btv1b10855360r`.
+
+### 2.2 What this settles, and what it does not
+
+| Question ARCANA had asked | Now answered? |
+|---|---|
+| 1. Is non-commercial open publication of a transcription permitted? | **Yes** — "réutilisation non commerciale … ou dans le cadre d'une publication académique ou scientifique est libre et gratuite", with the source mention. Recorded as `allowed_with_conditions` |
+| 5. What credit line is required? | **Yes, verbatim** — « Source gallica.bnf.fr / Bibliothèque nationale de France » ou « Source gallica.bnf.fr / BnF ». It is also printed at the foot of every page image |
+| 2. May the image files be redistributed in a public repository? | **Not answered.** The statement names reuse, not redistribution; and point 4 asserts a database right (CPI L.341-1 ff.) over Gallica as a database. `image_redistribution_permission` stays `unknown` |
+| 3. Is automated processing (HTR) permitted? | **Not named.** Non-commercial reuse is free, but processing is not addressed; `ocr_htr_permission` is `allowed_with_conditions` on the strength of the reuse clause, `ai_training_permission` stays `unknown` because the database right makes corpus-building the least safe act |
+| 4. Bulk access / IIIF conditions? | **Partially**: point 4 (database right) is the operative constraint. No API conditions are stated in the document |
+| 6–8 (shelfmark, extent, dating) | **Partly**: the shelfmark is confirmed by page 1 ("Département des Manuscrits. Français 14783"); the dating appears as "1401-1500" on page 2; the 142-vs-150 question is not resolved |
+
+**Two further points that matter operationally:**
+
+- The statement covers "la plupart" of Gallica — *most* contents. Point 3 carves out third-party
+  copyrighted documents and partner-library holdings. The burden of checking which case applies is
+  explicitly the user's, which is why ARCANA records a determination per object rather than a
+  blanket reading.
+- Commercial reuse requires a paid licence (`utilisation.commerciale@bnf.fr`, per point 7). ARCANA's
+  own output is CC BY 4.0, which permits commercial reuse downstream — the conflict described in
+  `RIGHTS_DECISION_MATRIX.md` §7 now has concrete terms behind it for BnF objects and remains
+  unresolved.
 
 ## 3. Bayerische Staatsbibliothek (digitale-sammlungen.de)
 

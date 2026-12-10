@@ -17,18 +17,31 @@
     "certainty": "approximate",
     "basis": "Dating as reported in the BnF catalogue description supplied with this record. Not independently verified in this repository: the catalogue page could not be retrieved during record creation (see verification.method)."
   },
-  "date_range": [1401, 1500],
-  "language": ["frm"],
-  "script": ["Latn"],
+  "date_range": [
+    1401,
+    1500
+  ],
+  "language": [
+    "frm"
+  ],
+  "script": [
+    "Latn"
+  ],
   "document_type": "manuscript",
-  "genre": ["ritual manual", "grimoire"],
+  "genre": [
+    "ritual manual",
+    "grimoire"
+  ],
   "subjects": [
     "Solomonic magic",
     "ceremonial magic",
     "conjuration",
     "French vernacular transmission"
   ],
-  "categories": ["solomonic-ceremonial", "grimoires-ritual"],
+  "categories": [
+    "solomonic-ceremonial",
+    "grimoires-ritual"
+  ],
   "institution": "Bibliothèque nationale de France",
   "collection": "Français",
   "shelfmark": "Français 14783",
@@ -49,14 +62,14 @@
   },
   "folio_count": null,
   "page_count": 142,
-  "rights_status": "rights-unknown",
+  "rights_status": "institution-terms",
   "digital_object_rights": {
-    "status": "rights-unknown",
-    "reuse": "unknown",
-    "statement": null,
+    "status": "institution-terms",
+    "reuse": "partial",
+    "statement": "BnF reuse statement reproduced on page 2 of the supplied Gallica PDF: non-commercial reuse, or reuse within an academic or scientific publication, is free provided the source mention is kept; commercial reuse requires a paid licence; Gallica is declared to be a database protected under CPI L.341-1 ff.",
     "terms_url": null,
-    "consulted_on": null,
-    "notes": "No institutional terms of use have been read and recorded for this object. Until they are, ARCANA publishes no image of it and links to Gallica instead. The applicable terms page URL must be located, recorded here with the date consulted, and summarised in rights.md before any file derived from a BnF surrogate is added to the repository."
+    "consulted_on": "2026-12-10",
+    "notes": "terms_url is null because gallica.bnf.fr remained unreachable (HTTP 403), so the statement was read from the object's own PDF rather than from the website. 'reuse: partial' records the split the statement itself creates: reuse of the contents for non-commercial and academic purposes is allowed with attribution, while redistribution of the image files is not named and stays unknown."
   },
   "rights_evidence": [
     {
@@ -104,24 +117,21 @@
     }
   ],
   "verification": {
-    "level": "reported",
-    "verified_by": "ARCANA maintainer",
-    "verified_on": "2026-12-09",
-    "method": "Record assembled from catalogue data supplied by the project maintainer. An independent check against the institution's catalogue page or digital surrogate was attempted on 2026-12-09 but the request to gallica.bnf.fr returned HTTP 403 (edge protection), so no third party can yet repeat a verification of these fields.",
+    "level": "partially-verified",
+    "verified_by": "ARCANA maintainer (@LuciusGE)",
+    "verified_on": "2026-12-10",
+    "method": "Shelfmark, title and dating confirmed from a Gallica PDF supplied by the maintainer and opened on 2026-12-10: page 1 reads 'Source gallica.bnf.fr / Bibliothèque nationale de France. Département des Manuscrits. Français 14783'; page 2 carries the title and the date range '1401-1500'. The PDF's 152 pages were counted and indexed page by page; two page images were inspected visually at their delivered resolution (~1024 px wide). The rights statement on page 2 was read verbatim. What remains unverified is listed in pending.",
     "pending": [
-      "shelfmark form as used by BnF (spacing, abbreviation, 'fr.' vs 'Français')",
-      "date of production and its basis",
-      "page count, and whether the object is counted in pages or folios",
-      "language periodisation (frm vs fr)",
-      "presence, number and position of illustrations or sigilla",
+      "relation between Gallica identifiers btv1b10855360r (supplied PDF) and btv1b9061405q (catalogue target)",
+      "folio-level correspondence between PDF pages and the manuscript's own numbering",
+      "reconciliation of 150 image pages with the catalogue's reported 142",
+      "physical description: dimensions, material, binding, number of hands",
       "provenance and earlier ownership",
-      "IIIF Presentation manifest URL",
-      "stability of the Gallica permalink and ARK",
-      "exact title as it appears on the object, if any"
+      "IIIF manifest for the object, and whether a machine-readable text layer exists for the manuscript pages"
     ]
   },
   "related_manuscripts": [],
   "record_status": "active",
-  "notes": "Title and attribution. 'Clavicule de Salamon' is the title under which the object is described in the source data; 'Clavicula Salomonis' is the conventional Latin title of the text. The attribution to Solomon is traditional and legendary: it is recorded in attributed_author, not in author, because no authorship is established for this or any other witness of the text, and the attribution is itself an object of historical study rather than a fact about the book. Nothing in this record asserts that Solomon wrote it, or that the text is a translation of a Hebrew original. Extent. The source gives 142 pages; the folio count is therefore not derivable, and citing 'fol. 12v' from this record alone would be unsafe until the numbering system is confirmed against the images. Rights. No BnF terms of use have been read, so the record is metadata-only by design: the ARK and the Gallica URL are published, the images are not. See rights.md for the five questions that must be answered before that changes.",
-  "last_verified": "2026-12-09"
+  "notes": "Title and attribution. 'Clavicule de Salamon' is the title under which the object is described in the source data; 'Clavicula Salomonis' is the conventional Latin title of the text. The attribution to Solomon is traditional and legendary: it is recorded in attributed_author, not in author, because no authorship is established for this or any other witness of the text, and the attribution is itself an object of historical study rather than a fact about the book. Nothing in this record asserts that Solomon wrote it, or that the text is a translation of a Hebrew original. Extent. The source gives 142 pages; the folio count is therefore not derivable, and citing 'fol. 12v' from this record alone would be unsafe until the numbering system is confirmed against the images. Rights. No BnF terms of use have been read, so the record is metadata-only by design: the ARK and the Gallica URL are published, the images are not. See rights.md for the five questions that must be answered before that changes. Update 2026-12-10: a Gallica PDF for this shelfmark was supplied by the maintainer and indexed (152 pages: 2 front-matter pages with a text layer, 150 image pages at ~1024 px). Its identifier is ark:/12148/btv1b10855360r, not the btv1b9061405q recorded here; both are kept and their relationship is unverified. The manuscript's own foliation has not been read, so no folio numbers are asserted. The PDF's page count does not reconcile with the reported extent of 142, and the difference is recorded rather than explained away. No page has been transcribed; the delivered text layer covers only the two front-matter pages and is BnF's catalogue text, not a transcription of the manuscript.",
+  "last_verified": "2026-12-10"
 }

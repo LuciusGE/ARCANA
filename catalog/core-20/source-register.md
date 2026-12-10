@@ -43,6 +43,7 @@ redirect not followed; `timeout` no response.
 |---|---|---|
 | https://gallica.bnf.fr/ark:/12148/btv1b9061405q | 403 | Pilot object's page, rights statement and extent cannot be confirmed |
 | https://gallica.bnf.fr/accueil/fr/html/conditions-dutilisation-de-gallica | 403 | BnF terms unread; every BnF act stays `unknown` |
+| https://gallica.bnf.fr/ark:/12148/btv1b10855360r | not fetched (403) | The second ARK for the same shelfmark, carried in the filename of the maintainer-supplied PDF and printed nowhere inside the file. Recorded so that the identifier is traceable even though Gallica cannot be reached |
 | https://www.bnf.fr/en/reproduction-documents | not read | BnF reproduction policy unread |
 | https://www.loc.gov/item/20007812/ | 403 | Agrippa 1533: title, imprint, Rights & Access unread |
 | https://www.loc.gov/item/2012663406/ | 403 | Malleus 1494: imprint and rights note unread |

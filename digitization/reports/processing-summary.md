@@ -3,24 +3,25 @@
 
 # Processing Summary
 
-Objects: **12** · pages indexed: **53** · pages inspected: **3**
+Objects: **13** · pages indexed: **205** · pages inspected: **5**
 
 ## Per object
 
 | Object | Acquisition | Processing | Coverage | Pages | Inspection |
 |---|---|---|---|---|---|
-| `bnf-fr14783` | rights_blocked | not_started | none | None | none |
-| `bsb-clm30010` | acquired | sample_inspected | sample_3_of_53 | 53 | iiif_manifest_v2 |
-| `erara-e99943` | rights_pending | not_started | none | None | — |
-| `erara-e10570` | rights_pending | not_started | none | None | — |
-| `vat-reglat1283a` | rights_blocked | not_started | none | None | — |
-| `bl-sloane3648` | rights_pending | not_started | none | None | — |
 | `bl-harley3469` | rights_pending | not_started | none | None | — |
+| `bl-sloane1302` | rights_pending | not_started | none | None | — |
+| `bl-sloane3648` | rights_pending | not_started | none | None | — |
+| `bnf-fr14783` | rights_blocked | not_started | none | None | none |
+| `bnf-fr14783-pdf` | acquired | sample_inspected | sample_2_of_152 | 152 | pdf |
+| `bsb-clm30010` | acquired | sample_inspected | sample_3_of_53 | 53 | iiif_manifest_v2 |
+| `erara-e10570` | rights_pending | not_started | none | None | — |
+| `erara-e99943` | rights_pending | not_started | none | None | — |
 | `loc-20007812` | rights_blocked | not_started | none | None | — |
 | `loc-2012663406` | rights_blocked | not_started | none | None | — |
-| `zbz-rh-172` | rights_blocked | not_started | none | None | — |
+| `vat-reglat1283a` | rights_blocked | not_started | none | None | — |
 | `wellcome-xs3kfk3p` | rights_pending | not_started | none | None | — |
-| `bl-sloane1302` | rights_pending | not_started | none | None | — |
+| `zbz-rh-172` | rights_blocked | not_started | none | None | — |
 
 ## What the numbers do not say
 

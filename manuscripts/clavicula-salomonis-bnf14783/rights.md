@@ -153,3 +153,28 @@ built to be publishable *before* the rights were resolved, not after.
 
 *This record is superseded, never deleted. A revised determination becomes a new
 `review_id` with the earlier one marked `superseded`.*
+
+## 9. 更新：2026-12-10 — 声明本身就在文件里
+
+维护者提供了该馆藏号的 Gallica PDF（`ark:/12148/btv1b10855360r`）。其第 2 页完整印有 BnF 的再利用声明，
+据此本记录把此前只能挂在"待问"下的问题改判如下：
+
+| 层 | 2026-12-09 | 2026-12-10 |
+|---|---|---|
+| 原始作品 | `public_domain_confirmed` | 不变 |
+| 数字副本 | `rights-unknown` | `allowed_with_conditions`（非商业研究/学术出版免费，须保留来源声明） |
+| 现代校勘/译本 | `not-assessed` | 不变——本 PDF 不含任何现代校勘层 |
+| 数据库 | `rights-unknown` | **BnF 明确主张**（CPI L.341-1 及以下），批量采集仍为 `unknown` |
+| AI 输出 | `not-applicable` | 推断 `allowed_with_conditions`；**训练仍为 `unknown`** |
+
+**结论：`METADATA_AND_LINK_ONLY` → `TEXT_PUBLICATION_ALLOWED`（仅文本）。** 图像不发布：声明未提及
+再分发，且其主张的数据库权利使"整批重新发布"成为风险最高的行为。
+
+**署名格式（原文照录）：** « Source gallica.bnf.fr / Bibliothèque nationale de France » 或
+« Source gallica.bnf.fr / BnF »。该行已印在每一页图像的页脚，故裁剪或抹除它同时违反条款与本项目规则。
+
+**标识符不一致（必须记录）：** 本 PDF 为 `btv1b10855360r`，而记录原用的是 `btv1b9061405q`。
+两者并存，均不假定有误；其关系因 Gallica 不可达而未核实。此外 PDF 共 152 页（2 页前置 + 150 页图像），
+与目录所载 142 页的差额未解释——封面、装订照、衬页或不同的计数惯例均有可能，不作推定。
+
+本节的判断依据与逐条引文见 `rights/INSTITUTION_TERMS.md` §2.1 与 `rights/reviews/BNF-FR14783.md` §12。

@@ -222,10 +222,16 @@ def main() -> int:
             if len(parts) != 2 or not SHA_RE.match(parts[0]):
                 r.err(f"checksums.sha256: malformed line: {line[:60]}")
             else:
+                # Sources live outside git. Check the usual working directory, then the
+                # workspace root (a maintainer-supplied file sits there), before warning.
+                candidates = [
+                    Path("/tmp/arcana-work") / parts[1],
+                    REPO_ROOT.parent / parts[1],
+                ]
                 r.c()
-                if not (Path("/tmp/arcana-work") / parts[1]).exists():
-                    r.warn(f"checksums.sha256: {parts[1]} is not present at the recorded external location "
-                           "(expected for ephemeral working files)")
+                if not any(c.exists() for c in candidates):
+                    r.warn(f"checksums.sha256: {parts[1]} not found in the working directory or the "
+                           "workspace root (expected for files held in an external store)")
     else:
         r.err("digitization/manifests/checksums.sha256: missing")
 
