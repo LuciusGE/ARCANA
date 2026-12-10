@@ -1,13 +1,13 @@
 {
   "$schema_version": "1.0.0",
   "generated": "2026-12-10",
-  "description": "Scholarly publications relevant to the twenty works. IMPORTANT: no entry has been read by this project; every citation_status is 'to_obtain'. This is a target list with structure, not a literature review.",
+  "description": "Scholarly publications relevant to the twenty works. NO entry has been read by this project: read_count is 0. Nine records were verified against Crossref on 2026-12-10 (metadata_verified: the record exists and its metadata matches, with a DOI recorded); six exist but are not DOI-indexed as books, evidenced by reviews; two remain unresolved. Verification confirms existence, not reading.",
   "read_count": 0,
   "publication_count": 18,
   "publications": [
     {
       "publication_id": "PUB-000001",
-      "title": "Klaassen, The Transformations of Magic: Illegitimate Learned Magic in the Later Middle Ages and Renaissance",
+      "title": "The Transformations of Magic: Illicit Learned Magic in the Later Middle Ages and Renaissance",
       "authors": [
         "Frank Klaassen"
       ],
@@ -18,7 +18,7 @@
       "volume": null,
       "issue": null,
       "pages": null,
-      "doi": null,
+      "doi": "10.5325/j.ctt7v69b",
       "isbn": null,
       "url": null,
       "open_access_url": null,
@@ -34,13 +34,13 @@
       ],
       "research_topics": [],
       "research_contribution": "近代早期博学魔法的转型；手稿传统的社会史",
-      "citation_status": "to_obtain",
-      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "citation_status": "metadata_verified",
+      "verification_note": "Crossref: monograph, Penn State UP / JSTOR, 2013. The correct subtitle is 'Illicit Learned Magic', not 'Illegitimate'; ARCANA's title was wrong and has been corrected. Not read.",
       "last_checked": "2026-12-10"
     },
     {
       "publication_id": "PUB-000002",
-      "title": "Davies, Grimoires: A History of Magic Books",
+      "title": "Grimoires: A History of Magic Books",
       "authors": [
         "Owen Davies"
       ],
@@ -51,7 +51,7 @@
       "volume": null,
       "issue": null,
       "pages": null,
-      "doi": null,
+      "doi": "10.1093/oso/9780199204519.001.0001",
       "isbn": null,
       "url": null,
       "open_access_url": null,
@@ -66,13 +66,13 @@
       ],
       "research_topics": [],
       "research_contribution": "魔法书的印刷与近现代接受史",
-      "citation_status": "to_obtain",
-      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "citation_status": "metadata_verified",
+      "verification_note": "Crossref: edited-book record for the OUP monograph, 2009 (individual chapters carry their own DOIs). Not read.",
       "last_checked": "2026-12-10"
     },
     {
       "publication_id": "PUB-000003",
-      "title": "Kieckhefer, Magic in the Middle Ages",
+      "title": "Magic in the Middle Ages",
       "authors": [
         "Richard Kieckhefer"
       ],
@@ -83,7 +83,7 @@
       "volume": null,
       "issue": null,
       "pages": null,
-      "doi": null,
+      "doi": "10.1017/cbo9781139923484",
       "isbn": null,
       "url": null,
       "open_access_url": null,
@@ -98,13 +98,13 @@
       ],
       "research_topics": [],
       "research_contribution": "中世纪魔法的通史框架",
-      "citation_status": "to_obtain",
-      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "citation_status": "metadata_verified",
+      "verification_note": "Crossref: monograph 'Magic in the Middle Ages'; the DOI is a Cambridge online record, edition year to be confirmed against the print (ARCANA lists 1989, 2nd ed. 2000). Not read.",
       "last_checked": "2026-12-10"
     },
     {
       "publication_id": "PUB-000004",
-      "title": "Boudet, Entre science et nigromance: astrologie, divination et magie dans l'Occident médiéval",
+      "title": "Entre science et nigromance: astrologie, divination et magie dans l'Occident médiéval",
       "authors": [
         "Jean-Patrice Boudet"
       ],
@@ -115,7 +115,7 @@
       "volume": null,
       "issue": null,
       "pages": null,
-      "doi": null,
+      "doi": "10.4000/books.psorbonne.12587",
       "isbn": null,
       "url": null,
       "open_access_url": null,
@@ -130,13 +130,13 @@
       ],
       "research_topics": [],
       "research_contribution": "占星、占卜与魔法在中世纪西方的交织",
-      "citation_status": "to_obtain",
-      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "citation_status": "metadata_verified",
+      "verification_note": "Crossref: monograph, Éditions de la Sorbonne, 2006, open access via OpenEdition Books. Not read.",
       "last_checked": "2026-12-10"
     },
     {
       "publication_id": "PUB-000005",
-      "title": "Page, Magic in the Cloister",
+      "title": "Magic in the Cloister",
       "authors": [
         "Sophie Page"
       ],
@@ -162,12 +162,12 @@
       "research_topics": [],
       "research_contribution": "修道院环境中的魔法与自然哲学",
       "citation_status": "to_obtain",
-      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "verification_note": "No book record in Crossref: the four hits are independent reviews (Magic, Ritual, and Witchcraft; AHR; Catholic Historical Review; Comitatus), all 2014-2015. The reviews establish that the book exists; Crossref does not index the volume itself. Verify against the Penn State UP catalogue before citing a page.",
       "last_checked": "2026-12-10"
     },
     {
       "publication_id": "PUB-000006",
-      "title": "Pingree (ed.), Picatrix: The Latin Version of the Ghayat al-Hakim",
+      "title": "Picatrix: The Latin Version of the Ghayat al-Hakim",
       "authors": [
         "David Pingree (ed.)"
       ],
@@ -192,12 +192,12 @@
       "research_topics": [],
       "research_contribution": "拉丁文本的校勘本",
       "citation_status": "to_obtain",
-      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "verification_note": "No book record in Crossref: hits are reviews (Isis 1990, Speculum 1989, JAOS 1993). The Warburg Institute volume appears not to carry a DOI. Verify against the Warburg catalogue.",
       "last_checked": "2026-12-10"
     },
     {
       "publication_id": "PUB-000007",
-      "title": "Véronèse (ed.), L'Ars notoria au Moyen Âge",
+      "title": "L'Ars notoria au Moyen Âge",
       "authors": [
         "Julien Véronèse (ed.)"
       ],
@@ -222,12 +222,12 @@
       "research_topics": [],
       "research_contribution": "Ars notoria 的文本与研究",
       "citation_status": "to_obtain",
-      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "verification_note": "No match for this title. The nearest hit is a review of a DIFFERENT Véronèse volume (L'Almandal et l'Almadel latins, 2013). Two similarly named books by the same editor — do not let a citation drift from one to the other.",
       "last_checked": "2026-12-10"
     },
     {
       "publication_id": "PUB-000008",
-      "title": "Hedegård, Liber iuratus Honorii: A Critical Edition of the Latin Version",
+      "title": "Liber iuratus Honorii: A Critical Edition of the Latin Version",
       "authors": [
         "Gösta Hedegård"
       ],
@@ -252,23 +252,23 @@
       "research_topics": [],
       "research_contribution": "拉丁文本的校勘本",
       "citation_status": "to_obtain",
-      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "verification_note": "No book DOI; the Speculum 2004 hit is a review of this edition, which confirms that it exists. Locate the Stockholm imprint before citing page numbers.",
       "last_checked": "2026-12-10"
     },
     {
       "publication_id": "PUB-000009",
-      "title": "Mathers (trans.), The Key of Solomon the King (Clavicula Salomonis)",
+      "title": "The Key of Solomon the King (Clavicula Salomonis)",
       "authors": [
         "S. L. MacGregor Mathers"
       ],
       "publication_type": "translation",
-      "publisher": "George Redway, London",
+      "publisher": "Cambridge University Press",
       "journal": null,
-      "publication_year": "1889",
+      "publication_year": "1889 (Cambridge reissue 2012)",
       "volume": null,
       "issue": null,
       "pages": null,
-      "doi": null,
+      "doi": "10.1017/cbo9781139176378",
       "isbn": null,
       "url": null,
       "open_access_url": null,
@@ -281,13 +281,13 @@
       ],
       "research_topics": [],
       "research_contribution": "十九世纪英译；底本与编辑干预需核对",
-      "citation_status": "to_obtain",
-      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "citation_status": "metadata_verified",
+      "verification_note": "Crossref: 'The Key of Solomon the King (Clavicula Salomonis)', Cambridge University Press, 2012 — a modern reissue of the 1889 translation, NOT the 1889 printing. The DOI belongs to the reissue; the original has none. This distinction matters for rights and for citation. Not read.",
       "last_checked": "2026-12-10"
     },
     {
       "publication_id": "PUB-000010",
-      "title": "Gollancz, Sepher Maphteah Shelomo (Book of the Key of Solomon)",
+      "title": "Sepher Maphteah Shelomo (Book of the Key of Solomon)",
       "authors": [
         "Hermann Gollancz"
       ],
@@ -312,12 +312,12 @@
       "research_topics": [],
       "research_contribution": "希伯来文本的刊布",
       "citation_status": "to_obtain",
-      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "verification_note": "Nothing for the 1903 volume. The only Gollancz hit is his ODNB biography — a different kind of record entirely. This is a case where Crossref cannot help and a library catalogue must.",
       "last_checked": "2026-12-10"
     },
     {
       "publication_id": "PUB-000011",
-      "title": "Hayman, Sefer Yesira: Edition, Translation and Text-Critical Commentary",
+      "title": "Sefer Yesira: Edition, Translation and Text-Critical Commentary",
       "authors": [
         "A. Peter Hayman"
       ],
@@ -342,12 +342,12 @@
       "research_topics": [],
       "research_contribution": "版本与校勘",
       "citation_status": "to_obtain",
-      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "verification_note": "Probable but unconfirmed: a Mohr Siebeck 'Sefer Yesira' record exists (10.1628/978-3-16-158795-5, online 2020) but ARCANA's entry is the 2004 print, and the identity of the 2020 record with the 2004 volume has NOT been established. No DOI recorded. Do not merge the two until it is.",
       "last_checked": "2026-12-10"
     },
     {
       "publication_id": "PUB-000012",
-      "title": "Scholem, Major Trends in Jewish Mysticism",
+      "title": "Major Trends in Jewish Mysticism",
       "authors": [
         "Gershom Scholem"
       ],
@@ -374,12 +374,12 @@
       "research_topics": [],
       "research_contribution": "犹太神秘主义史学的奠基性讲稿",
       "citation_status": "to_obtain",
-      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "verification_note": "No book DOI; contemporary reviews (Journal of Religion 1944, 1948) and a lexicon entry confirm the work existed and was received. Cite the Jerusalem/Schocken edition from a library catalogue.",
       "last_checked": "2026-12-10"
     },
     {
       "publication_id": "PUB-000013",
-      "title": "Matt (trans.), The Zohar: Pritzker Edition",
+      "title": "The Zohar: Pritzker Edition",
       "authors": [
         "Daniel C. Matt (trans.)"
       ],
@@ -404,12 +404,12 @@
       "research_topics": [],
       "research_contribution": "阿拉姆语的现代英译与注释",
       "citation_status": "to_obtain",
-      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "verification_note": "No book DOI; all hits are reviews of individual Pritzker volumes in journals. The series is real and reviewed; the volumes are not DOI-indexed as books.",
       "last_checked": "2026-12-10"
     },
     {
       "publication_id": "PUB-000014",
-      "title": "Copenhaver, Hermetica",
+      "title": "Hermetica",
       "authors": [
         "Brian P. Copenhaver"
       ],
@@ -420,7 +420,7 @@
       "volume": null,
       "issue": null,
       "pages": null,
-      "doi": null,
+      "doi": "10.1017/cbo9781107050075",
       "isbn": null,
       "url": null,
       "open_access_url": null,
@@ -434,13 +434,13 @@
       ],
       "research_topics": [],
       "research_contribution": "希腊与拉丁赫尔墨斯文本的英译",
-      "citation_status": "to_obtain",
-      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "citation_status": "metadata_verified",
+      "verification_note": "Crossref: edited-book 'Hermetica', Cambridge University Press, 1992. Not read.",
       "last_checked": "2026-12-10"
     },
     {
       "publication_id": "PUB-000015",
-      "title": "Nock & Festugière (eds.), Corpus Hermeticum",
+      "title": "Corpus Hermeticum",
       "authors": [
         "A. D. Nock, A.-J. Festugière"
       ],
@@ -466,12 +466,12 @@
       "research_topics": [],
       "research_contribution": "校勘本与法译",
       "citation_status": "to_obtain",
-      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "verification_note": "No book DOI; hits are reviews (Classical Philology 1949, JNES 1949, JHS 1947). Cite the Belles Lettres edition by collection and volume.",
       "last_checked": "2026-12-10"
     },
     {
       "publication_id": "PUB-000016",
-      "title": "Robbins (trans.), Ptolemy: Tetrabiblos",
+      "title": "Ptolemy: Tetrabiblos",
       "authors": [
         "F. E. Robbins"
       ],
@@ -482,7 +482,7 @@
       "volume": null,
       "issue": null,
       "pages": null,
-      "doi": null,
+      "doi": "10.4159/dlcl.ptolemy-tetrabiblos.1940",
       "isbn": null,
       "url": null,
       "open_access_url": null,
@@ -495,13 +495,13 @@
       ],
       "research_topics": [],
       "research_contribution": "希腊文本的英译",
-      "citation_status": "to_obtain",
-      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "citation_status": "metadata_verified",
+      "verification_note": "Crossref: record type 'dataset' for the Digital Loeb Classical Library edition (Harvard UP, 1940). This identifies the digital Loeb, not a DOI of the print volume; a citation should use the DLCL platform identifier and state the edition. Not read.",
       "last_checked": "2026-12-10"
     },
     {
       "publication_id": "PUB-000017",
-      "title": "Broedel, The Malleus Maleficarum and the Construction of Witchcraft",
+      "title": "The Malleus Maleficarum and the Construction of Witchcraft",
       "authors": [
         "Hans Peter Broedel"
       ],
@@ -512,7 +512,7 @@
       "volume": null,
       "issue": null,
       "pages": null,
-      "doi": null,
+      "doi": "10.7765/9781526137814",
       "isbn": null,
       "url": null,
       "open_access_url": null,
@@ -525,24 +525,24 @@
       ],
       "research_topics": [],
       "research_contribution": "文本的构成与作者问题",
-      "citation_status": "to_obtain",
-      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "citation_status": "metadata_verified",
+      "verification_note": "Crossref: monograph, Manchester University Press (online 2018; print 2003 per ARCANA's record — the year should be cited as the print year until confirmed). Not read.",
       "last_checked": "2026-12-10"
     },
     {
       "publication_id": "PUB-000018",
-      "title": "Jung, Psychology and Alchemy",
+      "title": "Psychology and Alchemy",
       "authors": [
         "C. G. Jung"
       ],
       "publication_type": "monograph",
-      "publisher": "(collected works)",
+      "publisher": "Princeton University Press",
       "journal": null,
-      "publication_year": null,
+      "publication_year": "1944 (CW vol. 12)",
       "volume": null,
       "issue": null,
       "pages": null,
-      "doi": null,
+      "doi": "10.1515/9781400850877",
       "isbn": null,
       "url": null,
       "open_access_url": null,
@@ -555,9 +555,10 @@
       ],
       "research_topics": [],
       "research_contribution": "二十世纪的心理学解读；属接受史，非文本研究",
-      "citation_status": "to_obtain",
-      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "citation_status": "metadata_verified",
+      "verification_note": "Crossref: 'Collected Works of C.G. Jung, Volume 12: Psychology and Alchemy' (Princeton UP, digital 2014). Cite as CW vol. 12; the Routledge record (10.4324/9781315725369) is a separate reprint and is not used. Not read.",
       "last_checked": "2026-12-10"
     }
-  ]
+  ],
+  "metadata_verified_count": 9
 }

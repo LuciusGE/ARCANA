@@ -12,6 +12,11 @@ Phase V 的学术层：出版物库、文献综述、史学史与研究前沿。
 ## 必须先读的一句话
 
 `publications.json` 的 `read_count` 是 **0**。它是一个**带结构的目标清单**，不是文献综述。
+
+**2026-12-10 更新：** 18 条已逐条对照 Crossref/OpenAlex 核实 —— 9 条 `metadata_verified`（存在且有 DOI），
+6 条「确实存在但未被 DOI 索引」（有书评为证），2 条未确认。核实过程与四条被纠正的错误见
+[`verification-2026-12-10.md`](verification-2026-12-10.md)。**"元数据已核实"不等于"已读"**：
+`read_count` 仍为 0。
 把目标清单冒充综述，是本领域最常见也最难察觉的失实——因为它看起来完全像真的。
 
 扩充规则：每读一条，把 `citation_status` 改为 `read` 或 `verified`，补 `verification_note` 与 `last_checked`；

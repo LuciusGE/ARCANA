@@ -1,0 +1,152 @@
+{
+  "generated": "2026-12-10",
+  "method": "Crossref query.bibliographic + OpenAlex search; token-Jaccard + surname + year scoring",
+  "results": [
+    {
+      "publication_id": "PUB-000001",
+      "queried_on": "2026-12-10",
+      "candidates_seen": 5,
+      "match": "no_match"
+    },
+    {
+      "publication_id": "PUB-000002",
+      "queried_on": "2026-12-10",
+      "candidates_seen": 5,
+      "match": "no_match"
+    },
+    {
+      "publication_id": "PUB-000003",
+      "queried_on": "2026-12-10",
+      "candidates_seen": 5,
+      "match": "confirmed",
+      "score": 1.05,
+      "why": [
+        "title-token Jaccard 1.00",
+        "author surname 'kieckhefer' matched",
+        "year differs by 32"
+      ],
+      "api": "crossref",
+      "doi": "10.1017/9781108859721",
+      "type": "monograph",
+      "matched_title": "Magic in the Middle Ages",
+      "matched_year": 2021,
+      "matched_publisher": "Cambridge University Press",
+      "isbn": "9781108859721"
+    },
+    {
+      "publication_id": "PUB-000004",
+      "queried_on": "2026-12-10",
+      "candidates_seen": 5,
+      "match": "no_match"
+    },
+    {
+      "publication_id": "PUB-000005",
+      "queried_on": "2026-12-10",
+      "candidates_seen": 5,
+      "match": "no_match"
+    },
+    {
+      "publication_id": "PUB-000006",
+      "queried_on": "2026-12-10",
+      "candidates_seen": 5,
+      "match": "no_match"
+    },
+    {
+      "publication_id": "PUB-000007",
+      "queried_on": "2026-12-10",
+      "candidates_seen": 5,
+      "match": "no_match"
+    },
+    {
+      "publication_id": "PUB-000008",
+      "queried_on": "2026-12-10",
+      "candidates_seen": 5,
+      "match": "no_match"
+    },
+    {
+      "publication_id": "PUB-000009",
+      "queried_on": "2026-12-10",
+      "candidates_seen": 5,
+      "match": "no_match"
+    },
+    {
+      "publication_id": "PUB-000010",
+      "queried_on": "2026-12-10",
+      "candidates_seen": 5,
+      "match": "no_match"
+    },
+    {
+      "publication_id": "PUB-000011",
+      "queried_on": "2026-12-10",
+      "candidates_seen": 5,
+      "match": "no_match"
+    },
+    {
+      "publication_id": "PUB-000012",
+      "queried_on": "2026-12-10",
+      "candidates_seen": 5,
+      "match": "no_match"
+    },
+    {
+      "publication_id": "PUB-000013",
+      "queried_on": "2026-12-10",
+      "candidates_seen": 5,
+      "match": "no_match"
+    },
+    {
+      "publication_id": "PUB-000014",
+      "queried_on": "2026-12-10",
+      "candidates_seen": 5,
+      "match": "no_match"
+    },
+    {
+      "publication_id": "PUB-000015",
+      "queried_on": "2026-12-10",
+      "candidates_seen": 5,
+      "match": "no_match"
+    },
+    {
+      "publication_id": "PUB-000016",
+      "queried_on": "2026-12-10",
+      "candidates_seen": 5,
+      "match": "no_match"
+    },
+    {
+      "publication_id": "PUB-000017",
+      "queried_on": "2026-12-10",
+      "candidates_seen": 5,
+      "match": "confirmed",
+      "score": 1.05,
+      "why": [
+        "title-token Jaccard 1.00",
+        "author surname 'broedel' matched",
+        "year differs by 15"
+      ],
+      "api": "crossref",
+      "doi": "10.7765/9781526137814",
+      "type": "monograph",
+      "matched_title": "The Malleus Maleficarum and the construction of witchcraft",
+      "matched_year": 2018,
+      "matched_publisher": "Manchester University Press",
+      "isbn": "9781526137814"
+    },
+    {
+      "publication_id": "PUB-000018",
+      "queried_on": "2026-12-10",
+      "candidates_seen": 5,
+      "match": "confirmed",
+      "score": 1.25,
+      "why": [
+        "title-token Jaccard 1.00",
+        "author surname 'jung' matched"
+      ],
+      "api": "crossref",
+      "doi": "10.4324/9781315725369",
+      "type": "book",
+      "matched_title": "Psychology and Alchemy",
+      "matched_year": 2014,
+      "matched_publisher": "Routledge",
+      "isbn": "9781315725369"
+    }
+  ]
+}

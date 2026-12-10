@@ -13,7 +13,7 @@
 | Every dossier exists for every work | pass (20) |
 | Every digital resource points to a rights row | pass |
 | Every publication marked `to_obtain` carries no access date | pass |
-| No fabricated DOI: 0 entries carry a DOI field | pass |
+| No fabricated DOI: 9 entries carry a DOI field | pass |
 | Schemas validate | pass |
 | No scan, PDF or image committed | pass |
 

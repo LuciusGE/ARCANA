@@ -14,6 +14,24 @@ project releases.
 
 ## [Unreleased]
 
+### Verified — 2026-12-10: the eighteen publication targets, checked against Crossref/OpenAlex
+
+- 9 records now `metadata_verified` with a DOI: Klaassen, Davies, Kieckhefer, Boudet, Mathers, Copenhaver,
+  Robbins/Loeb, Broedel, Jung (CW vol. 12).
+- 6 records shown to exist but not DOI-indexed as books, each with review evidence: Page, Pingree,
+  Hedegård, Scholem, Matt, Nock–Festugière.
+- 2 unresolved: Véronèse's *Ars notoria* volume (nearest hit is a different book by the same editor) and
+  Gollancz 1903 (nearest hit is his ODNI biography).
+- **Four errors in ARCANA's own records found and corrected**: the Klaassen subtitle is *Illicit*, not
+  *Illegitimate*; the Mathers DOI belongs to the 2012 Cambridge reissue, not the 1889 printing; the Jung
+  record should cite Collected Works vol. 12; Broedel's DOI points at the 2018 online edition while the
+  citation year should remain the print year.
+- **Method finding, recorded in `scholarship/verification-2026-12-10.md`:** the first matching pass
+  "confirmed" four records against *book reviews* (AHR, Speculum, Classical Philology, a Routledge
+  chapter). Review titles contain the book title, so similarity is high and type-blind matching fails.
+  A type/container filter removed every false positive.
+- `read_count` remains **0**. Metadata verification is not reading, and the file says so.
+
 ### Added — Phase V: strategic transformation (2026-12-10)
 
 **Repositioning.** ARCANA becomes *The Esoteric Manuscripts & Scholarship Research Atlas*: a system

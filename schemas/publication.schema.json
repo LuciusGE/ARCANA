@@ -139,10 +139,12 @@
       "enum": [
         "verified",
         "read",
+        "metadata_verified",
         "cited_from_secondary",
         "to_obtain",
         "unverified"
-      ]
+      ],
+      "description": "'metadata_verified' means the record exists and its metadata was matched against Crossref/OpenAlex and a DOI recorded. It explicitly does NOT mean the work was read."
     },
     "verification_note": {
       "type": [
@@ -152,6 +154,13 @@
     },
     "last_checked": {
       "type": "string",
+      "format": "date"
+    },
+    "metadata_verified_on": {
+      "type": [
+        "string",
+        "null"
+      ],
       "format": "date"
     }
   }

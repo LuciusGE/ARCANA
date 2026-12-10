@@ -89,8 +89,11 @@ def main() -> int:
         r.c()
         if p.get("doi"):
             dois+=1
-            if p.get("citation_status")!="verified":
-                r.err(f"{p['publication_id']}: DOI recorded on a record marked {p['citation_status']!r}; an unread DOI is a fabricated one")
+            if p["citation_status"] not in {"verified","read","metadata_verified"}:
+                r.err(f"{p['publication_id']}: DOI recorded on a record marked {p['citation_status']!r}; a DOI must belong to a record whose metadata was checked or whose text was read")
+            r.c()
+            if p["citation_status"]=="metadata_verified" and not p.get("verification_note"):
+                r.err(f"{p['publication_id']}: metadata_verified without a verification_note saying what was matched")
         r.c()
         if p["citation_status"] in {"to_obtain","cited_from_secondary","unverified"} and p.get("open_access_url"):
             r.err(f"{p['publication_id']}: unread record asserts an open-access URL")
