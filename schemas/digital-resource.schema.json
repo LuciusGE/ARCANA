@@ -1,0 +1,187 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/LuciusGE/ARCANA/schemas/digital-resource.schema.json",
+  "title": "ARCANA Digital Resource",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "resource_id",
+    "work_id",
+    "institution_id",
+    "resource_type",
+    "access_type",
+    "download_status",
+    "rights_status",
+    "verification_status",
+    "last_checked",
+    "notes",
+    "source_references"
+  ],
+  "properties": {
+    "resource_id": {
+      "type": "string",
+      "pattern": "^DRES-[0-9]{6}$"
+    },
+    "work_id": {
+      "type": "string",
+      "pattern": "^ARCANA-[0-9]{3}$"
+    },
+    "witness_oid": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "institution_id": {
+      "type": "string",
+      "pattern": "^INST-[0-9]{6}$"
+    },
+    "resource_title": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "resource_type": {
+      "type": "string",
+      "enum": [
+        "digitized_manuscript",
+        "digitized_early_print",
+        "digitized_modern_edition",
+        "facsimile",
+        "ocr_text",
+        "htr_transcription",
+        "tei_transcription",
+        "scholarly_translation",
+        "catalogue_record",
+        "research_database",
+        "academic_article"
+      ]
+    },
+    "shelfmark": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "catalogue_record_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "digital_object_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "iiif_manifest_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "download_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "viewer_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "language": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "digitization_provider": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "digitization_date": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "access_type": {
+      "type": "string",
+      "enum": [
+        "open_access_full_download",
+        "open_access_online_viewing",
+        "partial_preview",
+        "metadata_only",
+        "institutional_access_required",
+        "subscription_required",
+        "purchase_required",
+        "restricted_access",
+        "broken_link",
+        "access_status_unknown"
+      ]
+    },
+    "download_status": {
+      "type": "string",
+      "enum": [
+        "full_object",
+        "partial",
+        "none",
+        "unknown"
+      ]
+    },
+    "rights_status": {
+      "type": "string",
+      "description": "Pointer to rights/register; never a rights conclusion in its own right."
+    },
+    "file_formats": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "page_count": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "completeness": {
+      "type": "string",
+      "enum": [
+        "complete",
+        "partial",
+        "unknown"
+      ]
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": [
+        "verified",
+        "unverified",
+        "unreachable"
+      ]
+    },
+    "last_checked": {
+      "type": "string",
+      "format": "date"
+    },
+    "notes": {
+      "type": "string",
+      "minLength": 8
+    },
+    "source_references": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

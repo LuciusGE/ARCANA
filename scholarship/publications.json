@@ -1,0 +1,563 @@
+{
+  "$schema_version": "1.0.0",
+  "generated": "2026-12-10",
+  "description": "Scholarly publications relevant to the twenty works. IMPORTANT: no entry has been read by this project; every citation_status is 'to_obtain'. This is a target list with structure, not a literature review.",
+  "read_count": 0,
+  "publication_count": 18,
+  "publications": [
+    {
+      "publication_id": "PUB-000001",
+      "title": "Klaassen, The Transformations of Magic: Illegitimate Learned Magic in the Later Middle Ages and Renaissance",
+      "authors": [
+        "Frank Klaassen"
+      ],
+      "publication_type": "monograph",
+      "publisher": "Penn State University Press",
+      "journal": null,
+      "publication_year": "2013",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "isbn": null,
+      "url": null,
+      "open_access_url": null,
+      "abstract": null,
+      "languages": [
+        "en"
+      ],
+      "related_work_ids": [
+        "ARCANA-001",
+        "ARCANA-002",
+        "ARCANA-004",
+        "ARCANA-007"
+      ],
+      "research_topics": [],
+      "research_contribution": "近代早期博学魔法的转型；手稿传统的社会史",
+      "citation_status": "to_obtain",
+      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000002",
+      "title": "Davies, Grimoires: A History of Magic Books",
+      "authors": [
+        "Owen Davies"
+      ],
+      "publication_type": "monograph",
+      "publisher": "Oxford University Press",
+      "journal": null,
+      "publication_year": "2009",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "isbn": null,
+      "url": null,
+      "open_access_url": null,
+      "abstract": null,
+      "languages": [
+        "en"
+      ],
+      "related_work_ids": [
+        "ARCANA-001",
+        "ARCANA-002",
+        "ARCANA-005"
+      ],
+      "research_topics": [],
+      "research_contribution": "魔法书的印刷与近现代接受史",
+      "citation_status": "to_obtain",
+      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000003",
+      "title": "Kieckhefer, Magic in the Middle Ages",
+      "authors": [
+        "Richard Kieckhefer"
+      ],
+      "publication_type": "monograph",
+      "publisher": "Cambridge University Press",
+      "journal": null,
+      "publication_year": "1989 (2nd ed. 2000)",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "isbn": null,
+      "url": null,
+      "open_access_url": null,
+      "abstract": null,
+      "languages": [
+        "en"
+      ],
+      "related_work_ids": [
+        "ARCANA-003",
+        "ARCANA-004",
+        "ARCANA-005"
+      ],
+      "research_topics": [],
+      "research_contribution": "中世纪魔法的通史框架",
+      "citation_status": "to_obtain",
+      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000004",
+      "title": "Boudet, Entre science et nigromance: astrologie, divination et magie dans l'Occident médiéval",
+      "authors": [
+        "Jean-Patrice Boudet"
+      ],
+      "publication_type": "monograph",
+      "publisher": "Publications de la Sorbonne",
+      "journal": null,
+      "publication_year": "2006",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "isbn": null,
+      "url": null,
+      "open_access_url": null,
+      "abstract": null,
+      "languages": [
+        "en"
+      ],
+      "related_work_ids": [
+        "ARCANA-006",
+        "ARCANA-013",
+        "ARCANA-015"
+      ],
+      "research_topics": [],
+      "research_contribution": "占星、占卜与魔法在中世纪西方的交织",
+      "citation_status": "to_obtain",
+      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000005",
+      "title": "Page, Magic in the Cloister",
+      "authors": [
+        "Sophie Page"
+      ],
+      "publication_type": "monograph",
+      "publisher": "Penn State University Press",
+      "journal": null,
+      "publication_year": "2013",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "isbn": null,
+      "url": null,
+      "open_access_url": null,
+      "abstract": null,
+      "languages": [
+        "en"
+      ],
+      "related_work_ids": [
+        "ARCANA-003",
+        "ARCANA-004"
+      ],
+      "research_topics": [],
+      "research_contribution": "修道院环境中的魔法与自然哲学",
+      "citation_status": "to_obtain",
+      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000006",
+      "title": "Pingree (ed.), Picatrix: The Latin Version of the Ghayat al-Hakim",
+      "authors": [
+        "David Pingree (ed.)"
+      ],
+      "publication_type": "critical_edition",
+      "publisher": "Warburg Institute",
+      "journal": null,
+      "publication_year": "1986",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "isbn": null,
+      "url": null,
+      "open_access_url": null,
+      "abstract": null,
+      "languages": [
+        "en"
+      ],
+      "related_work_ids": [
+        "ARCANA-006"
+      ],
+      "research_topics": [],
+      "research_contribution": "拉丁文本的校勘本",
+      "citation_status": "to_obtain",
+      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000007",
+      "title": "Véronèse (ed.), L'Ars notoria au Moyen Âge",
+      "authors": [
+        "Julien Véronèse (ed.)"
+      ],
+      "publication_type": "edited_volume",
+      "publisher": "SISMEL",
+      "journal": null,
+      "publication_year": "2007",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "isbn": null,
+      "url": null,
+      "open_access_url": null,
+      "abstract": null,
+      "languages": [
+        "en"
+      ],
+      "related_work_ids": [
+        "ARCANA-003"
+      ],
+      "research_topics": [],
+      "research_contribution": "Ars notoria 的文本与研究",
+      "citation_status": "to_obtain",
+      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000008",
+      "title": "Hedegård, Liber iuratus Honorii: A Critical Edition of the Latin Version",
+      "authors": [
+        "Gösta Hedegård"
+      ],
+      "publication_type": "critical_edition",
+      "publisher": null,
+      "journal": null,
+      "publication_year": "2002",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "isbn": null,
+      "url": null,
+      "open_access_url": null,
+      "abstract": null,
+      "languages": [
+        "en"
+      ],
+      "related_work_ids": [
+        "ARCANA-004"
+      ],
+      "research_topics": [],
+      "research_contribution": "拉丁文本的校勘本",
+      "citation_status": "to_obtain",
+      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000009",
+      "title": "Mathers (trans.), The Key of Solomon the King (Clavicula Salomonis)",
+      "authors": [
+        "S. L. MacGregor Mathers"
+      ],
+      "publication_type": "translation",
+      "publisher": "George Redway, London",
+      "journal": null,
+      "publication_year": "1889",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "isbn": null,
+      "url": null,
+      "open_access_url": null,
+      "abstract": null,
+      "languages": [
+        "en"
+      ],
+      "related_work_ids": [
+        "ARCANA-001"
+      ],
+      "research_topics": [],
+      "research_contribution": "十九世纪英译；底本与编辑干预需核对",
+      "citation_status": "to_obtain",
+      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000010",
+      "title": "Gollancz, Sepher Maphteah Shelomo (Book of the Key of Solomon)",
+      "authors": [
+        "Hermann Gollancz"
+      ],
+      "publication_type": "critical_edition",
+      "publisher": null,
+      "journal": null,
+      "publication_year": "1903",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "isbn": null,
+      "url": null,
+      "open_access_url": null,
+      "abstract": null,
+      "languages": [
+        "en"
+      ],
+      "related_work_ids": [
+        "ARCANA-001"
+      ],
+      "research_topics": [],
+      "research_contribution": "希伯来文本的刊布",
+      "citation_status": "to_obtain",
+      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000011",
+      "title": "Hayman, Sefer Yesira: Edition, Translation and Text-Critical Commentary",
+      "authors": [
+        "A. Peter Hayman"
+      ],
+      "publication_type": "critical_edition",
+      "publisher": "Mohr Siebeck",
+      "journal": null,
+      "publication_year": "2004",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "isbn": null,
+      "url": null,
+      "open_access_url": null,
+      "abstract": null,
+      "languages": [
+        "en"
+      ],
+      "related_work_ids": [
+        "ARCANA-010"
+      ],
+      "research_topics": [],
+      "research_contribution": "版本与校勘",
+      "citation_status": "to_obtain",
+      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000012",
+      "title": "Scholem, Major Trends in Jewish Mysticism",
+      "authors": [
+        "Gershom Scholem"
+      ],
+      "publication_type": "monograph",
+      "publisher": "Jerusalem",
+      "journal": null,
+      "publication_year": "1941 (rev. 1954)",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "isbn": null,
+      "url": null,
+      "open_access_url": null,
+      "abstract": null,
+      "languages": [
+        "en"
+      ],
+      "related_work_ids": [
+        "ARCANA-010",
+        "ARCANA-011",
+        "ARCANA-012"
+      ],
+      "research_topics": [],
+      "research_contribution": "犹太神秘主义史学的奠基性讲稿",
+      "citation_status": "to_obtain",
+      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000013",
+      "title": "Matt (trans.), The Zohar: Pritzker Edition",
+      "authors": [
+        "Daniel C. Matt (trans.)"
+      ],
+      "publication_type": "translation",
+      "publisher": "Stanford University Press",
+      "journal": null,
+      "publication_year": "2004–",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "isbn": null,
+      "url": null,
+      "open_access_url": null,
+      "abstract": null,
+      "languages": [
+        "en"
+      ],
+      "related_work_ids": [
+        "ARCANA-011"
+      ],
+      "research_topics": [],
+      "research_contribution": "阿拉姆语的现代英译与注释",
+      "citation_status": "to_obtain",
+      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000014",
+      "title": "Copenhaver, Hermetica",
+      "authors": [
+        "Brian P. Copenhaver"
+      ],
+      "publication_type": "translation",
+      "publisher": "Cambridge University Press",
+      "journal": null,
+      "publication_year": "1992",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "isbn": null,
+      "url": null,
+      "open_access_url": null,
+      "abstract": null,
+      "languages": [
+        "en"
+      ],
+      "related_work_ids": [
+        "ARCANA-008",
+        "ARCANA-009"
+      ],
+      "research_topics": [],
+      "research_contribution": "希腊与拉丁赫尔墨斯文本的英译",
+      "citation_status": "to_obtain",
+      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000015",
+      "title": "Nock & Festugière (eds.), Corpus Hermeticum",
+      "authors": [
+        "A. D. Nock, A.-J. Festugière"
+      ],
+      "publication_type": "critical_edition",
+      "publisher": "Les Belles Lettres",
+      "journal": null,
+      "publication_year": "1945–1954",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "isbn": null,
+      "url": null,
+      "open_access_url": null,
+      "abstract": null,
+      "languages": [
+        "en"
+      ],
+      "related_work_ids": [
+        "ARCANA-008",
+        "ARCANA-009"
+      ],
+      "research_topics": [],
+      "research_contribution": "校勘本与法译",
+      "citation_status": "to_obtain",
+      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000016",
+      "title": "Robbins (trans.), Ptolemy: Tetrabiblos",
+      "authors": [
+        "F. E. Robbins"
+      ],
+      "publication_type": "translation",
+      "publisher": "Loeb Classical Library",
+      "journal": null,
+      "publication_year": "1940",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "isbn": null,
+      "url": null,
+      "open_access_url": null,
+      "abstract": null,
+      "languages": [
+        "en"
+      ],
+      "related_work_ids": [
+        "ARCANA-013"
+      ],
+      "research_topics": [],
+      "research_contribution": "希腊文本的英译",
+      "citation_status": "to_obtain",
+      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000017",
+      "title": "Broedel, The Malleus Maleficarum and the Construction of Witchcraft",
+      "authors": [
+        "Hans Peter Broedel"
+      ],
+      "publication_type": "monograph",
+      "publisher": "Manchester University Press",
+      "journal": null,
+      "publication_year": "2003",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "isbn": null,
+      "url": null,
+      "open_access_url": null,
+      "abstract": null,
+      "languages": [
+        "en"
+      ],
+      "related_work_ids": [
+        "ARCANA-014"
+      ],
+      "research_topics": [],
+      "research_contribution": "文本的构成与作者问题",
+      "citation_status": "to_obtain",
+      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000018",
+      "title": "Jung, Psychology and Alchemy",
+      "authors": [
+        "C. G. Jung"
+      ],
+      "publication_type": "monograph",
+      "publisher": "(collected works)",
+      "journal": null,
+      "publication_year": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "isbn": null,
+      "url": null,
+      "open_access_url": null,
+      "abstract": null,
+      "languages": [
+        "en"
+      ],
+      "related_work_ids": [
+        "ARCANA-019"
+      ],
+      "research_topics": [],
+      "research_contribution": "二十世纪的心理学解读；属接受史，非文本研究",
+      "citation_status": "to_obtain",
+      "verification_note": "Not consulted by this project. The entry records a known standard work in the field; it must be read and its imprint verified before any claim rests on it.",
+      "last_checked": "2026-12-10"
+    }
+  ]
+}

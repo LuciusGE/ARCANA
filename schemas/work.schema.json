@@ -1,0 +1,247 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/LuciusGE/ARCANA/schemas/work.schema.json",
+  "title": "ARCANA Work",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "work_id",
+    "titles",
+    "subject_categories",
+    "historical_classification",
+    "document_type",
+    "authorship",
+    "estimated_composition",
+    "original_language",
+    "textual_nature",
+    "abstract_zh",
+    "historical_influence",
+    "open_questions",
+    "scholarly_bibliography",
+    "dossier",
+    "last_researched",
+    "next_review_date"
+  ],
+  "properties": {
+    "work_id": {
+      "type": "string",
+      "pattern": "^ARCANA-[0-9]{3}$",
+      "description": "Unchanged from Phase I; never renumbered."
+    },
+    "titles": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "chinese",
+        "original",
+        "standardized",
+        "english"
+      ],
+      "properties": {
+        "chinese": {
+          "type": "string",
+          "minLength": 1
+        },
+        "original": {
+          "type": "string",
+          "minLength": 1
+        },
+        "standardized": {
+          "type": "string",
+          "minLength": 1
+        },
+        "english": {
+          "type": "string",
+          "minLength": 1
+        },
+        "historical_variants": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "latin_title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "chinese_title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "subject_categories": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "historical_classification": {
+      "type": "string",
+      "description": "Free text; must not merge distinct traditions into one 'esoteric' label."
+    },
+    "document_type": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "authorship": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "historical_author",
+        "traditional_attribution",
+        "attribution_status",
+        "attribution_evidence",
+        "attribution_disputes"
+      ],
+      "properties": {
+        "historical_author": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "traditional_attribution": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "attribution_status": {
+          "type": "string",
+          "enum": [
+            "established",
+            "attributed",
+            "pseudepigraphic",
+            "disputed",
+            "anonymous",
+            "compilation",
+            "unknown"
+          ]
+        },
+        "attribution_evidence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "attribution_disputes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "author_dates": {
+      "type": [
+        "object",
+        "string",
+        "null"
+      ]
+    },
+    "estimated_composition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "description",
+        "certainty",
+        "basis"
+      ],
+      "properties": {
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "start": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "end": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "certainty": {
+          "type": "string",
+          "enum": [
+            "certain",
+            "approximate",
+            "conjectural",
+            "partially_established",
+            "undetermined"
+          ]
+        },
+        "basis": {
+          "type": "string",
+          "minLength": 8
+        }
+      }
+    },
+    "original_language": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "textual_nature": {
+      "type": "string",
+      "enum": [
+        "single_text",
+        "textual_complex",
+        "compilation",
+        "composite_work",
+        "translation_tradition",
+        "corpus"
+      ]
+    },
+    "abstract_zh": {
+      "type": "string",
+      "minLength": 40
+    },
+    "historical_influence": {
+      "type": "string",
+      "minLength": 20
+    },
+    "open_questions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "scholarly_bibliography": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Bibliography ids; an empty array is an honest statement of no verified literature."
+    },
+    "legacy_assets": {
+      "type": "object"
+    },
+    "dossier": {
+      "type": "string"
+    },
+    "last_researched": {
+      "type": "string",
+      "format": "date"
+    },
+    "next_review_date": {
+      "type": "string",
+      "format": "date"
+    }
+  }
+}

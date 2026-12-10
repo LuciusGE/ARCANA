@@ -1,0 +1,1058 @@
+{
+  "$schema_version": "1.0.0",
+  "generated": "2026-12-10",
+  "description": "Phase V canonical work registry. Supersedes catalog/core-20/core-20.json as the primary work record; the Phase I file is retained unchanged and remains valid. Work IDs are unchanged. Legacy digital and editorial assets are linked, not migrated away.",
+  "work_count": 20,
+  "works": [
+    {
+      "work_id": "ARCANA-001",
+      "titles": {
+        "chinese": "所罗门之钥",
+        "original": "Clavicula Salomonis",
+        "standardized": "Clavicula Salomonis",
+        "english": "Key of Solomon",
+        "historical_variants": []
+      },
+      "subject_categories": [
+        "solomonic-ceremonial",
+        "grimoires-ritual"
+      ],
+      "historical_classification": "medieval ritual magic",
+      "document_type": [
+        "manuscript",
+        "compilation"
+      ],
+      "authorship": {
+        "historical_author": null,
+        "traditional_attribution": "Solomon (legendary)",
+        "attribution_status": "pseudepigraphic",
+        "attribution_evidence": null,
+        "attribution_disputes": []
+      },
+      "author_dates": null,
+      "estimated_composition": {
+        "description": "拉丁文本传统成形于中世纪晚期；现存见证多为 15 至 17 世纪",
+        "start": 1350,
+        "end": 1500,
+        "certainty": "partially_established",
+        "basis": "据现存见证年代分布与文本发展；文本群不存在单一起始年"
+      },
+      "original_language": [
+        "la",
+        "frm",
+        "it",
+        "de",
+        "en"
+      ],
+      "textual_nature": "textual_complex",
+      "abstract_zh": "中世纪晚期至近代早期仪式魔法文本群的总称，并非单一著作。以拉丁语为核心，经数百年编纂与方言改写形成差异显著的见证群；归于所罗门属传说性修辞。",
+      "historical_influence": "近代英语世界的接受几乎完全经由 1889 年 Mathers 译本中介，该译本塑造了现代对所罗门魔法的整体想象。",
+      "open_questions": [
+        "是否存在单一祖本",
+        "法语见证与拉丁见证的谱系关系",
+        "Mathers 译本的底本属哪一系"
+      ],
+      "scholarly_bibliography": [
+        "BIB-000003"
+      ],
+      "legacy_assets": {},
+      "dossier": "catalog/works/ARCANA-001/README.md",
+      "last_researched": "2026-12-10",
+      "next_review_date": "2027-06-10"
+    },
+    {
+      "work_id": "ARCANA-002",
+      "titles": {
+        "chinese": "所罗门小钥匙",
+        "original": "Lemegeton",
+        "standardized": "Lemegeton (The Lesser Key of Solomon)",
+        "english": "Lesser Key of Solomon",
+        "historical_variants": []
+      },
+      "subject_categories": [
+        "solomonic-ceremonial",
+        "angelology-demonology"
+      ],
+      "historical_classification": "early modern English ritual magic",
+      "document_type": [
+        "manuscript",
+        "compilation"
+      ],
+      "authorship": {
+        "historical_author": null,
+        "traditional_attribution": null,
+        "attribution_status": "anonymous",
+        "attribution_evidence": null,
+        "attribution_disputes": []
+      },
+      "author_dates": null,
+      "estimated_composition": {
+        "description": "十七世纪英格兰汇编",
+        "start": 1600,
+        "end": 1700,
+        "certainty": "approximate",
+        "basis": "据现存英语手稿的书写特征与内容来源"
+      },
+      "original_language": [
+        "en",
+        "la"
+      ],
+      "textual_nature": "compilation",
+      "abstract_zh": "由五个部分（Goetia、Theurgia Goetia、Ars Paulina、Ars Almadel、Ars Nova）汇编而成，与《所罗门之钥》并非同一作品。各组成部分的来源与成文层次不同。",
+      "historical_influence": "十九至二十世纪英语神秘学出版几乎完全依赖此汇编，它反过来塑造了现代人对所罗门魔法的想象。",
+      "open_questions": [
+        "五个组成部分各自的来源",
+        "Sloane 3648 与 3825 的关系"
+      ],
+      "scholarly_bibliography": [
+        "BIB-000013"
+      ],
+      "legacy_assets": {},
+      "dossier": "catalog/works/ARCANA-002/README.md",
+      "last_researched": "2026-12-10",
+      "next_review_date": "2027-06-10"
+    },
+    {
+      "work_id": "ARCANA-003",
+      "titles": {
+        "chinese": "神秘艺术",
+        "original": "Ars notoria",
+        "standardized": "Ars notoria",
+        "english": "The Notory Art",
+        "historical_variants": []
+      },
+      "subject_categories": [
+        "solomonic-ceremonial",
+        "jewish-mysticism-kabbalah",
+        "occult-philosophy"
+      ],
+      "historical_classification": "medieval ritual magic",
+      "document_type": [
+        "manuscript",
+        "composite-manuscript"
+      ],
+      "authorship": {
+        "historical_author": null,
+        "traditional_attribution": "Solomon (legendary)",
+        "attribution_status": "attributed",
+        "attribution_evidence": null,
+        "attribution_disputes": []
+      },
+      "author_dates": null,
+      "estimated_composition": {
+        "description": "十三世纪成形，十五至十六世纪仍有增补",
+        "start": 1200,
+        "end": 1300,
+        "certainty": "approximate",
+        "basis": "最早见证与十三世纪谴责文献的年代"
+      },
+      "original_language": [
+        "la"
+      ],
+      "textual_nature": "textual_complex",
+      "abstract_zh": "以图式（notae）与祈祷文的组合为特征，主张通过图形与诵读获得知识或记忆能力。常以节本嵌入更大的汇编，故含该文本的手稿不等于该文本的手稿。",
+      "historical_influence": "十三世纪即引起神学家警觉，相关谴责文献是研究中世纪何为许可知识的直接材料。",
+      "open_questions": [
+        "图式系统在不同见证中的差异",
+        "与所罗门传统关系的稳定性"
+      ],
+      "scholarly_bibliography": [
+        "BIB-000004"
+      ],
+      "legacy_assets": {},
+      "dossier": "catalog/works/ARCANA-003/README.md",
+      "last_researched": "2026-12-10",
+      "next_review_date": "2027-06-10"
+    },
+    {
+      "work_id": "ARCANA-004",
+      "titles": {
+        "chinese": "贺诺留斯誓书",
+        "original": "Liber iuratus Honorii",
+        "standardized": "Liber iuratus Honorii",
+        "english": "Sworn Book of Honorius",
+        "historical_variants": []
+      },
+      "subject_categories": [
+        "solomonic-ceremonial",
+        "angelology-demonology"
+      ],
+      "historical_classification": "medieval ritual magic",
+      "document_type": [
+        "manuscript"
+      ],
+      "authorship": {
+        "historical_author": null,
+        "traditional_attribution": "Honorius (legendary pope)",
+        "attribution_status": "attributed",
+        "attribution_evidence": null,
+        "attribution_disputes": []
+      },
+      "author_dates": null,
+      "estimated_composition": {
+        "description": "十三世纪",
+        "start": 1200,
+        "end": 1300,
+        "certainty": "approximate",
+        "basis": "文本内部线索与最早见证的年代上限"
+      },
+      "original_language": [
+        "la"
+      ],
+      "textual_nature": "single_text",
+      "abstract_zh": "中世纪拉丁仪式魔法中最具体系性的手册之一：总纲、仪式序列、灵体等级、操作者资格。序言所述为应对查禁而汇纂的说法是正当化叙事，非可采信史实。",
+      "historical_influence": "见证分布于欧洲多国，被反复节引与方言化，是研究仪式魔法从教士文化转入世俗使用者的核心样本。",
+      "open_questions": [
+        "序言叙事的历史成分",
+        "与所罗门材料并抄的传播机制"
+      ],
+      "scholarly_bibliography": [
+        "BIB-000013"
+      ],
+      "legacy_assets": {},
+      "dossier": "catalog/works/ARCANA-004/README.md",
+      "last_researched": "2026-12-10",
+      "next_review_date": "2027-06-10"
+    },
+    {
+      "work_id": "ARCANA-005",
+      "titles": {
+        "chinese": "七日书",
+        "original": "Heptameron",
+        "standardized": "Heptameron (Magical Elements)",
+        "english": "Heptameron",
+        "historical_variants": []
+      },
+      "subject_categories": [
+        "grimoires-ritual",
+        "astrology-divination",
+        "angelology-demonology"
+      ],
+      "historical_classification": "early modern ritual magic",
+      "document_type": [
+        "manuscript",
+        "printed-book"
+      ],
+      "authorship": {
+        "historical_author": null,
+        "traditional_attribution": "Pietro d'Abano (attribution, unreliable)",
+        "attribution_status": "disputed",
+        "attribution_evidence": null,
+        "attribution_disputes": []
+      },
+      "author_dates": "c. 1250–1316",
+      "estimated_composition": {
+        "description": "未定：现存形态与十六世纪印本关系更清楚",
+        "start": null,
+        "end": null,
+        "certainty": "undetermined",
+        "basis": "缺乏可核实的中世纪见证；不作精确断代"
+      },
+      "original_language": [
+        "la"
+      ],
+      "textual_nature": "single_text",
+      "abstract_zh": "以七天的行星序列组织操作：每日对应一行星、一天使、一祝祷与一套规则。长期作为阿格里帕《神秘哲学》的附录流传，因而常被误认为其作品。",
+      "historical_influence": "把占星术的时间技术直接转化为仪式时间规则的样本；其近代刊本形态塑造了后世的阅读方式。",
+      "open_questions": [
+        "是否存在中世纪见证",
+        "归于达巴诺的依据",
+        "首次刊于何处"
+      ],
+      "scholarly_bibliography": [
+        "BIB-000013"
+      ],
+      "legacy_assets": {},
+      "dossier": "catalog/works/ARCANA-005/README.md",
+      "last_researched": "2026-12-10",
+      "next_review_date": "2027-06-10"
+    },
+    {
+      "work_id": "ARCANA-006",
+      "titles": {
+        "chinese": "皮卡特里克斯",
+        "original": "Ghāyat al-Ḥakīm (Picatrix)",
+        "standardized": "Picatrix",
+        "english": "Picatrix",
+        "historical_variants": []
+      },
+      "subject_categories": [
+        "astrology-divination",
+        "islamic-esotericism",
+        "hermeticism"
+      ],
+      "historical_classification": "arabic astral magic in Latin translation",
+      "document_type": [
+        "manuscript",
+        "translation"
+      ],
+      "authorship": {
+        "historical_author": null,
+        "traditional_attribution": "Maslama al-Majrīṭī (attributed)",
+        "attribution_status": "attributed",
+        "attribution_evidence": null,
+        "attribution_disputes": []
+      },
+      "author_dates": null,
+      "estimated_composition": {
+        "description": "阿拉伯原作约 10 至 11 世纪；拉丁译本 13 世纪中叶",
+        "start": 1000,
+        "end": 1300,
+        "certainty": "approximate",
+        "basis": "阿拉伯原作的断代与卡斯蒂利亚宫廷翻译活动的年代"
+      },
+      "original_language": [
+        "ar",
+        "es",
+        "la"
+      ],
+      "textual_nature": "translation_tradition",
+      "abstract_zh": "阿拉伯占星魔法著作《智者之极》的拉丁译本之名。传播经阿拉伯原作、卡斯蒂利亚语译本、拉丁译本三段链条，今天研究的几乎都是链条末端。",
+      "historical_influence": "拉丁西方接受阿拉伯占星魔法的最大单一通道，其影响见于阿格里帕与文艺复兴星象魔法。",
+      "open_questions": [
+        "拉丁译本所据阿拉伯底本",
+        "九项见证的机构目录核实",
+        "卡斯蒂利亚语环节的存世情况"
+      ],
+      "scholarly_bibliography": [
+        "BIB-000009",
+        "BIB-000014"
+      ],
+      "legacy_assets": {},
+      "dossier": "catalog/works/ARCANA-006/README.md",
+      "last_researched": "2026-12-10",
+      "next_review_date": "2027-06-10"
+    },
+    {
+      "work_id": "ARCANA-007",
+      "titles": {
+        "chinese": "神秘哲学三书",
+        "original": "De occulta philosophia libri tres",
+        "standardized": "De occulta philosophia libri tres",
+        "english": "Three Books of Occult Philosophy",
+        "historical_variants": []
+      },
+      "subject_categories": [
+        "occult-philosophy",
+        "hermeticism",
+        "astrology-divination"
+      ],
+      "historical_classification": "Renaissance occult philosophy",
+      "document_type": [
+        "printed-book",
+        "manuscript"
+      ],
+      "authorship": {
+        "historical_author": null,
+        "traditional_attribution": null,
+        "attribution_status": "established",
+        "attribution_evidence": null,
+        "attribution_disputes": []
+      },
+      "author_dates": "1486–1535",
+      "estimated_composition": {
+        "description": "1510 草成；1529 至 1533 扩充",
+        "start": 1510,
+        "end": 1533,
+        "certainty": "approximate",
+        "basis": "作者自述与刊本年代的对照"
+      },
+      "original_language": [
+        "la"
+      ],
+      "textual_nature": "single_text",
+      "abstract_zh": "把世界组织为元素界、天界、智性界三层，为自然魔法提供哲学辩护：魔法不是反自然的奇迹，而是对自然界隐秘联系的运作。",
+      "historical_influence": "1531 与 1533 两版内容不等同；该书是研究文艺复兴自然哲学与审查制度的核心文本。",
+      "open_questions": [
+        "1531 前两卷与 1533 三卷的实质差异",
+        "教会审查对后续版本的影响"
+      ],
+      "scholarly_bibliography": [
+        "BIB-000013"
+      ],
+      "legacy_assets": {},
+      "dossier": "catalog/works/ARCANA-007/README.md",
+      "last_researched": "2026-12-10",
+      "next_review_date": "2027-06-10"
+    },
+    {
+      "work_id": "ARCANA-008",
+      "titles": {
+        "chinese": "赫尔墨斯文集",
+        "original": "Corpus Hermeticum",
+        "standardized": "Corpus Hermeticum",
+        "english": "Corpus Hermeticum",
+        "historical_variants": []
+      },
+      "subject_categories": [
+        "hermeticism",
+        "ancient-religions",
+        "occult-philosophy"
+      ],
+      "historical_classification": "late antique religious philosophy",
+      "document_type": [
+        "manuscript",
+        "printed-book",
+        "translation"
+      ],
+      "authorship": {
+        "historical_author": null,
+        "traditional_attribution": "Hermes Trismegistus",
+        "attribution_status": "pseudepigraphic",
+        "attribution_evidence": null,
+        "attribution_disputes": []
+      },
+      "author_dates": null,
+      "estimated_composition": {
+        "description": "希腊文本约 2 至 3 世纪；拉丁译本 1463 年，1471 年刊行",
+        "start": 100,
+        "end": 300,
+        "certainty": "approximate",
+        "basis": "语言、术语与所回应哲学问题的年代"
+      },
+      "original_language": [
+        "grc",
+        "la"
+      ],
+      "textual_nature": "corpus",
+      "abstract_zh": "现存十七篇论述的现代命名，文风与术语并不统一。1463 年 Ficino 译出、1471 年刊行后催生了远古神学的构想。",
+      "historical_influence": "其翻译史塑造了此后四百年欧洲对古代智慧的想象，而该构想的瓦解本身成为思想史事件。",
+      "open_questions": [
+        "哪几篇属于同一作者群",
+        "1471 刊本与希腊抄本的关系"
+      ],
+      "scholarly_bibliography": [
+        "BIB-000013"
+      ],
+      "legacy_assets": {},
+      "dossier": "catalog/works/ARCANA-008/README.md",
+      "last_researched": "2026-12-10",
+      "next_review_date": "2027-06-10"
+    },
+    {
+      "work_id": "ARCANA-009",
+      "titles": {
+        "chinese": "阿斯克勒庇俄斯篇",
+        "original": "Asclepius (Logos teleios)",
+        "standardized": "Asclepius",
+        "english": "Asclepius: The Perfect Discourse",
+        "historical_variants": []
+      },
+      "subject_categories": [
+        "hermeticism",
+        "ancient-religions",
+        "occult-philosophy"
+      ],
+      "historical_classification": "late antique religious philosophy",
+      "document_type": [
+        "manuscript",
+        "printed-book",
+        "translation"
+      ],
+      "authorship": {
+        "historical_author": null,
+        "traditional_attribution": "Hermes Trismegistus",
+        "attribution_status": "pseudepigraphic",
+        "attribution_evidence": null,
+        "attribution_disputes": []
+      },
+      "author_dates": null,
+      "estimated_composition": {
+        "description": "希腊原作约 3 世纪；现存拉丁文本不早于 4 世纪",
+        "start": 200,
+        "end": 400,
+        "certainty": "approximate",
+        "basis": "文本内容、语言与宗教氛围"
+      },
+      "original_language": [
+        "la",
+        "grc"
+      ],
+      "textual_nature": "single_text",
+      "abstract_zh": "希腊原文大部分失传，今读为拉丁文对话。既是古代晚期宗教哲学的遗存，也是拉丁西方直接拥有的赫尔墨斯文本，中世纪即被阅读。",
+      "historical_influence": "末段关于埃及宗教衰亡的哀歌，是判断文本年代与宗教氛围的重要线索。",
+      "open_questions": [
+        "主要拉丁抄本见证",
+        "中世纪注释传统与本文的关系"
+      ],
+      "scholarly_bibliography": [
+        "BIB-000013"
+      ],
+      "legacy_assets": {},
+      "dossier": "catalog/works/ARCANA-009/README.md",
+      "last_researched": "2026-12-10",
+      "next_review_date": "2027-06-10"
+    },
+    {
+      "work_id": "ARCANA-010",
+      "titles": {
+        "chinese": "创造之书",
+        "original": "Sefer Yetzirah",
+        "standardized": "Sefer Yetzirah",
+        "english": "Book of Formation",
+        "historical_variants": []
+      },
+      "subject_categories": [
+        "jewish-mysticism-kabbalah",
+        "occult-philosophy"
+      ],
+      "historical_classification": "Jewish mysticism",
+      "document_type": [
+        "manuscript",
+        "printed-book"
+      ],
+      "authorship": {
+        "historical_author": null,
+        "traditional_attribution": "Abraham (legendary)",
+        "attribution_status": "anonymous",
+        "attribution_evidence": null,
+        "attribution_disputes": []
+      },
+      "author_dates": null,
+      "estimated_composition": {
+        "description": "约 3 至 6 世纪，学界分歧较大",
+        "start": 200,
+        "end": 600,
+        "certainty": "conjectural",
+        "basis": "语言层次、术语与所回应的思想环境"
+      },
+      "original_language": [
+        "he"
+      ],
+      "textual_nature": "textual_complex",
+      "abstract_zh": "全文数千字，以字母、数字与书、数、言三要素构造创造论。版本形态分歧极大，注释传统层累。",
+      "historical_influence": "卡巴拉中字母与数字思维的最早系统表达之一；其现代接受史本身值得研究。",
+      "open_questions": [
+        "短本与长本的先后关系",
+        "十六世纪刊本的确切出版信息"
+      ],
+      "scholarly_bibliography": [
+        "BIB-000013"
+      ],
+      "legacy_assets": {},
+      "dossier": "catalog/works/ARCANA-010/README.md",
+      "last_researched": "2026-12-10",
+      "next_review_date": "2027-06-10"
+    },
+    {
+      "work_id": "ARCANA-011",
+      "titles": {
+        "chinese": "光辉之书",
+        "original": "Zohar",
+        "standardized": "Zohar",
+        "english": "The Book of Splendour",
+        "historical_variants": []
+      },
+      "subject_categories": [
+        "jewish-mysticism-kabbalah",
+        "ancient-religions"
+      ],
+      "historical_classification": "Jewish mysticism",
+      "document_type": [
+        "manuscript",
+        "printed-book"
+      ],
+      "authorship": {
+        "historical_author": null,
+        "traditional_attribution": "Shimon bar Yochai (traditional)",
+        "attribution_status": "pseudepigraphic",
+        "attribution_evidence": null,
+        "attribution_disputes": []
+      },
+      "author_dates": null,
+      "estimated_composition": {
+        "description": "13 世纪晚期，约 1280 至 1290 年代",
+        "start": 1270,
+        "end": 1300,
+        "certainty": "approximate",
+        "basis": "抄本年代上限、同时代引用与阿拉姆语的文学性"
+      },
+      "original_language": [
+        "arc",
+        "he"
+      ],
+      "textual_nature": "corpus",
+      "abstract_zh": "文集而非单部著作：核心为对摩西五经的阿拉姆语讲道式注释，另有 Idra 诸篇等独立单元。传统归二世纪，现代学术归十三世纪卡斯蒂利亚的编纂者。",
+      "historical_influence": "重塑此后的卡巴拉：十六世纪 Safed 学派、哈西德运动与现代对犹太神秘主义的想象皆以其为轴。",
+      "open_questions": [
+        "各单元的独立见证与年代层次",
+        "十六世纪刊本的卷次划分"
+      ],
+      "scholarly_bibliography": [
+        "BIB-000013"
+      ],
+      "legacy_assets": {},
+      "dossier": "catalog/works/ARCANA-011/README.md",
+      "last_researched": "2026-12-10",
+      "next_review_date": "2027-06-10"
+    },
+    {
+      "work_id": "ARCANA-012",
+      "titles": {
+        "chinese": "天使拉结尔之书",
+        "original": "Sefer Raziel HaMalakh",
+        "standardized": "Sefer Raziel HaMalakh",
+        "english": "The Book of Raziel the Angel",
+        "historical_variants": []
+      },
+      "subject_categories": [
+        "jewish-mysticism-kabbalah",
+        "angelology-demonology"
+      ],
+      "historical_classification": "Jewish mysticism",
+      "document_type": [
+        "manuscript",
+        "printed-book",
+        "compilation"
+      ],
+      "authorship": {
+        "historical_author": null,
+        "traditional_attribution": "The angel Raziel (narrative frame)",
+        "attribution_status": "pseudepigraphic",
+        "attribution_evidence": null,
+        "attribution_disputes": []
+      },
+      "author_dates": null,
+      "estimated_composition": {
+        "description": "核心材料或可上溯至中世纪；现存刊本形态为近代早期",
+        "start": 1200,
+        "end": 1701,
+        "certainty": "partially_established",
+        "basis": "刊本年代明确（1701），手稿层的年代与层累关系无定论"
+      },
+      "original_language": [
+        "he",
+        "arc"
+      ],
+      "textual_nature": "compilation",
+      "abstract_zh": "以天使向亚当传授奥秘为框架，内容涵盖创世论、天使学、占星与护符、祈祷文与实用指示。不同版本差异极大，书名传统比单一著作更准确。",
+      "historical_influence": "1701 年阿姆斯特丹刊本使其广泛流通，而该刊本可能含编纂者增补，与更早手稿并不等同。",
+      "open_questions": [
+        "1701 刊本与手稿的内容差异",
+        "核心材料的年代上限"
+      ],
+      "scholarly_bibliography": [
+        "BIB-000013"
+      ],
+      "legacy_assets": {},
+      "dossier": "catalog/works/ARCANA-012/README.md",
+      "last_researched": "2026-12-10",
+      "next_review_date": "2027-06-10"
+    },
+    {
+      "work_id": "ARCANA-013",
+      "titles": {
+        "chinese": "四书",
+        "original": "Apotelesmatika (Tetrabiblos)",
+        "standardized": "Tetrabiblos",
+        "english": "Tetrabiblos",
+        "historical_variants": []
+      },
+      "subject_categories": [
+        "astrology-divination",
+        "ancient-religions",
+        "occult-philosophy"
+      ],
+      "historical_classification": "ancient astrology",
+      "document_type": [
+        "manuscript",
+        "printed-book",
+        "translation"
+      ],
+      "authorship": {
+        "historical_author": null,
+        "traditional_attribution": null,
+        "attribution_status": "established",
+        "attribution_evidence": null,
+        "attribution_disputes": []
+      },
+      "author_dates": "c. 100 – c. 170",
+      "estimated_composition": {
+        "description": "2 世纪",
+        "start": 100,
+        "end": 200,
+        "certainty": "approximate",
+        "basis": "作者活动期与文本所引材料"
+      },
+      "original_language": [
+        "grc",
+        "la",
+        "ar"
+      ],
+      "textual_nature": "single_text",
+      "abstract_zh": "古代占星术最系统的理论著作：把占星建立于自然哲学论证之上，并把技术规则整理为可教学体系。",
+      "historical_influence": "经希腊、叙利亚、阿拉伯、拉丁多条链条传播，决定了中世纪拉丁西方占星知识的形态。与《天文学大成》是两部不同的书。",
+      "open_questions": [
+        "阿拉伯译本与拉丁转译本的谱系",
+        "1535 希腊文印本的底本"
+      ],
+      "scholarly_bibliography": [
+        "BIB-000016"
+      ],
+      "legacy_assets": {},
+      "dossier": "catalog/works/ARCANA-013/README.md",
+      "last_researched": "2026-12-10",
+      "next_review_date": "2027-06-10"
+    },
+    {
+      "work_id": "ARCANA-014",
+      "titles": {
+        "chinese": "女巫之锤",
+        "original": "Malleus maleficarum",
+        "standardized": "Malleus maleficarum",
+        "english": "Hammer of Witches",
+        "historical_variants": []
+      },
+      "subject_categories": [
+        "folk-magic-witchcraft",
+        "angelology-demonology"
+      ],
+      "historical_classification": "early modern demonology",
+      "document_type": [
+        "printed-book"
+      ],
+      "authorship": {
+        "historical_author": null,
+        "traditional_attribution": "Heinrich Kramer (principal author)",
+        "attribution_status": "attributed",
+        "attribution_evidence": null,
+        "attribution_disputes": []
+      },
+      "author_dates": {
+        "primary": "c. 1430–1505",
+        "co_attributed": "Jakob Sprenger (disputed)"
+      },
+      "estimated_composition": {
+        "description": "约 1486 成书，1487 首印",
+        "start": 1486,
+        "end": 1487,
+        "certainty": "approximate",
+        "basis": "首印本年代与作者活动期"
+      },
+      "original_language": [
+        "la"
+      ],
+      "textual_nature": "single_text",
+      "abstract_zh": "论如何识别、审讯与处置巫的法律与神学论著，非魔法手册。由三部构成：巫术之性质、识别与对抗、司法程序。",
+      "historical_influence": "此后两个世纪被广泛引用，但现代研究强调不应视为猎巫的唯一原因；地方政治经济条件更能解释审判规模。",
+      "open_questions": [
+        "1487 与 1494 两版的文本差异",
+        "Sprenger 署名的制度背景"
+      ],
+      "scholarly_bibliography": [
+        "BIB-000013"
+      ],
+      "legacy_assets": {},
+      "dossier": "catalog/works/ARCANA-014/README.md",
+      "last_researched": "2026-12-10",
+      "next_review_date": "2027-06-10"
+    },
+    {
+      "work_id": "ARCANA-015",
+      "titles": {
+        "chinese": "论恶魔幻术",
+        "original": "De praestigiis daemonum",
+        "standardized": "De praestigiis daemonum",
+        "english": "On the Illusions of Demons",
+        "historical_variants": []
+      },
+      "subject_categories": [
+        "folk-magic-witchcraft",
+        "occult-philosophy",
+        "angelology-demonology"
+      ],
+      "historical_classification": "early modern demonology",
+      "document_type": [
+        "printed-book"
+      ],
+      "authorship": {
+        "historical_author": null,
+        "traditional_attribution": null,
+        "attribution_status": "established",
+        "attribution_evidence": null,
+        "attribution_disputes": []
+      },
+      "author_dates": "1515–1588",
+      "estimated_composition": {
+        "description": "1563 初版；1568 增订",
+        "start": 1563,
+        "end": 1568,
+        "certainty": "certain",
+        "basis": "以刊本年代为准（以刊本出版年为准，非文本成书年）"
+      },
+      "original_language": [
+        "la"
+      ],
+      "textual_nature": "single_text",
+      "abstract_zh": "十六世纪最重要的反猎巫论著之一：以医学与神学论证巫多为受欺瞒或患病者。并未否认魔鬼存在，否认的是指控的事实基础与处刑的正当性。",
+      "historical_influence": "与后来的 Spee、Bekker 构成怀疑论脉络；1563 的五卷本与 1568 的六卷增订本是不同对象。",
+      "open_questions": [
+        "1563 与 1568 的结构差异",
+        "其对 Malleus 的逐点反驳"
+      ],
+      "scholarly_bibliography": [
+        "BIB-000010"
+      ],
+      "legacy_assets": {},
+      "dossier": "catalog/works/ARCANA-015/README.md",
+      "last_researched": "2026-12-10",
+      "next_review_date": "2027-06-10"
+    },
+    {
+      "work_id": "ARCANA-016",
+      "titles": {
+        "chinese": "女巫汇编",
+        "original": "Compendium maleficarum",
+        "standardized": "Compendium maleficarum",
+        "english": "Compendium of Witches",
+        "historical_variants": []
+      },
+      "subject_categories": [
+        "folk-magic-witchcraft",
+        "angelology-demonology"
+      ],
+      "historical_classification": "early modern demonology",
+      "document_type": [
+        "printed-book"
+      ],
+      "authorship": {
+        "historical_author": null,
+        "traditional_attribution": null,
+        "attribution_status": "established",
+        "attribution_evidence": null,
+        "attribution_disputes": []
+      },
+      "author_dates": {
+        "approx": "c. 1570 – after c. 1630"
+      },
+      "estimated_composition": {
+        "description": "1608 初版；1626 增订",
+        "start": 1608,
+        "end": 1626,
+        "certainty": "certain",
+        "basis": "以刊本年代为准（以刊本出版年为准，非文本成书年）"
+      },
+      "original_language": [
+        "la"
+      ],
+      "textual_nature": "single_text",
+      "abstract_zh": "十七世纪初意大利北部的系统性恶魔学论著。价值在于分类与汇编的组织方式、木刻插图对巫魔会视觉想象的影响，以及两版之间的差异。",
+      "historical_influence": "其插图系统成为后世的视觉来源；所记录的是审讯压力下形成的陈述，可信度属史学问题。",
+      "open_questions": [
+        "两版页数与插图数量差异",
+        "Guazzo 的生卒年"
+      ],
+      "scholarly_bibliography": [
+        "BIB-000013"
+      ],
+      "legacy_assets": {},
+      "dossier": "catalog/works/ARCANA-016/README.md",
+      "last_researched": "2026-12-10",
+      "next_review_date": "2027-06-10"
+    },
+    {
+      "work_id": "ARCANA-017",
+      "titles": {
+        "chinese": "太阳的光辉",
+        "original": "Splendor Solis",
+        "standardized": "Splendor Solis",
+        "english": "The Splendour of the Sun",
+        "historical_variants": []
+      },
+      "subject_categories": [
+        "alchemy",
+        "hermeticism"
+      ],
+      "historical_classification": "early modern alchemy",
+      "document_type": [
+        "manuscript"
+      ],
+      "authorship": {
+        "historical_author": null,
+        "traditional_attribution": "Salomon Trismosin (attributed, disputed)",
+        "attribution_status": "disputed",
+        "attribution_evidence": null,
+        "attribution_disputes": []
+      },
+      "author_dates": null,
+      "estimated_composition": {
+        "description": "现存最早重要副本纪年 1582",
+        "start": 1500,
+        "end": 1582,
+        "certainty": "partially_established",
+        "basis": "Harley MS 3469 的纪年；更早副本的存在与年代尚有讨论"
+      },
+      "original_language": [
+        "de"
+      ],
+      "textual_nature": "textual_complex",
+      "abstract_zh": "以一组寓言性彩色图版为核心，文字以引语与评注把图像嵌入宇宙论框架。图版与文字互为解释，构成炼金术视觉语言的核心材料。",
+      "historical_influence": "图版序列在炼金术图像志中被大量沿用；多副本之间存在图版次序、色彩与措辞差异，构成具体的版本问题。",
+      "open_questions": [
+        "更早副本是否存在",
+        "图版次序在不同副本中的稳定性",
+        "Trismosin 归属的来源"
+      ],
+      "scholarly_bibliography": [
+        "BIB-000013"
+      ],
+      "legacy_assets": {},
+      "dossier": "catalog/works/ARCANA-017/README.md",
+      "last_researched": "2026-12-10",
+      "next_review_date": "2027-06-10"
+    },
+    {
+      "work_id": "ARCANA-018",
+      "titles": {
+        "chinese": "曙光初现",
+        "original": "Aurora consurgens",
+        "standardized": "Aurora consurgens",
+        "english": "The Rising Dawn",
+        "historical_variants": []
+      },
+      "subject_categories": [
+        "alchemy",
+        "hermeticism"
+      ],
+      "historical_classification": "medieval alchemy",
+      "document_type": [
+        "composite-manuscript"
+      ],
+      "authorship": {
+        "historical_author": null,
+        "traditional_attribution": "Thomas Aquinas (attributed, disputed)",
+        "attribution_status": "disputed",
+        "attribution_evidence": null,
+        "attribution_disputes": []
+      },
+      "author_dates": null,
+      "estimated_composition": {
+        "description": "15 世纪",
+        "start": 1400,
+        "end": 1500,
+        "certainty": "approximate",
+        "basis": "现存见证年代上限与所引文献年代"
+      },
+      "original_language": [
+        "la"
+      ],
+      "textual_nature": "composite_work",
+      "abstract_zh": "以《雅歌》的语汇为框架，把炼金过程表述为带救赎色彩的精神剧，并配寓言图版。常以合抄形式出现于更大的炼金术文集。",
+      "historical_influence": "炼金术借用神学修辞的典型样本；其引用的大量前代文献使其成为追溯流传的节点。",
+      "open_questions": [
+        "Ms. Rh. 172 的叶序与内容构成",
+        "归于阿奎那的归属何时由谁提出"
+      ],
+      "scholarly_bibliography": [
+        "BIB-000013"
+      ],
+      "legacy_assets": {},
+      "dossier": "catalog/works/ARCANA-018/README.md",
+      "last_researched": "2026-12-10",
+      "next_review_date": "2027-06-10"
+    },
+    {
+      "work_id": "ARCANA-019",
+      "titles": {
+        "chinese": "哲人玫瑰园",
+        "original": "Rosarium philosophorum",
+        "standardized": "Rosarium philosophorum",
+        "english": "The Rosary of the Philosophers",
+        "historical_variants": []
+      },
+      "subject_categories": [
+        "alchemy",
+        "hermeticism"
+      ],
+      "historical_classification": "early modern alchemy",
+      "document_type": [
+        "printed-book",
+        "compilation"
+      ],
+      "authorship": {
+        "historical_author": null,
+        "traditional_attribution": "Arnaldus de Villa Nova (attributed)",
+        "attribution_status": "pseudepigraphic",
+        "attribution_evidence": null,
+        "attribution_disputes": []
+      },
+      "author_dates": null,
+      "estimated_composition": {
+        "description": "16 世纪中叶；1550 年 Frankfurt 刊本",
+        "start": 1500,
+        "end": 1550,
+        "certainty": "certain",
+        "basis": "以刊本年代为准（以刊本出版年为准，非文本成书年）"
+      },
+      "original_language": [
+        "la"
+      ],
+      "textual_nature": "compilation",
+      "abstract_zh": "把既有拉丁材料与一组系列图版（国王与王后序列）编排为连贯著作。哲人石的象征系统很大程度上经此标准化。",
+      "historical_influence": "二十世纪被深度引入心理学解读，但那是二十世纪的著作，不是十六世纪文本的内容。",
+      "open_questions": [
+        "图版数量与次序",
+        "与其他十六世纪汇编的关系",
+        "基金会层面的附加条件"
+      ],
+      "scholarly_bibliography": [
+        "BIB-000006"
+      ],
+      "legacy_assets": {},
+      "dossier": "catalog/works/ARCANA-019/README.md",
+      "last_researched": "2026-12-10",
+      "next_review_date": "2027-06-10"
+    },
+    {
+      "work_id": "ARCANA-020",
+      "titles": {
+        "chinese": "逃逸的阿塔兰忒",
+        "original": "Atalanta fugiens",
+        "standardized": "Atalanta fugiens",
+        "english": "Atalanta Fleeing",
+        "historical_variants": []
+      },
+      "subject_categories": [
+        "alchemy",
+        "hermeticism",
+        "occult-philosophy"
+      ],
+      "historical_classification": "early modern alchemy",
+      "document_type": [
+        "printed-book"
+      ],
+      "authorship": {
+        "historical_author": null,
+        "traditional_attribution": null,
+        "attribution_status": "established",
+        "attribution_evidence": null,
+        "attribution_disputes": []
+      },
+      "author_dates": "1568–1622",
+      "estimated_composition": {
+        "description": "1617 年 Oppenheim 刊本",
+        "start": 1617,
+        "end": 1617,
+        "certainty": "certain",
+        "basis": "以刊本年代为准（以刊本出版年为准，非文本成书年）"
+      },
+      "original_language": [
+        "la"
+      ],
+      "textual_nature": "single_text",
+      "abstract_zh": "由五十则寓言组成，每则含铜版画、拉丁警句诗与一首三声部赋格，三者被设计为同一炼金过程的并行表达。",
+      "historical_influence": "图、诗、乐三位一体的结构在早期印刷中极罕见，使其在音乐史、图像史与文学史各有独立位置。",
+      "open_questions": [
+        "五十首赋格的记谱与现有研究的差异",
+        "Folger 藏本的版次与数字化状态"
+      ],
+      "scholarly_bibliography": [
+        "BIB-000013"
+      ],
+      "legacy_assets": {},
+      "dossier": "catalog/works/ARCANA-020/README.md",
+      "last_researched": "2026-12-10",
+      "next_review_date": "2027-06-10"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+name: Validate atlas
+
+on:
+  push:
+    branches: [main, "atlas/**"]
+  pull_request:
+    paths: ["catalog/works/**", "digital-resources/**", "scholarship/**", "entities/**", "sources/**", "schemas/**", "reports/**", ".github/workflows/validate-atlas.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+concurrency:
+  group: validate-atlas-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  atlas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python3 -m pip install --disable-pip-version-check --quiet "jsonschema==4.26.0"
+      - name: Validate atlas data
+        run: python3 scripts/validate_atlas.py --strict
+      - name: Dossiers are current
+        run: |
+          python3 scripts/build_work_dossiers.py
+          git diff --exit-code catalog/works || (echo "::error::dossiers are stale; re-run build_work_dossiers.py" && exit 1)
+      - name: Reports are current
+        run: |
+          python3 scripts/generate_atlas_reports.py
+          git diff --exit-code reports || (echo "::error::reports are stale" && exit 1)
+      - name: No unchecked DOI, no invented access
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, sys
+          pubs = json.loads(pathlib.Path("scholarship/publications.json").read_text(encoding="utf-8"))
+          bad = [p["publication_id"] for p in pubs["publications"]
+                 if p.get("doi") and p.get("citation_status") != "verified"]
+          for b in bad: print(f"::error::{b} carries a DOI but is not verified")
+          sys.exit(1 if bad else 0)
+          PY

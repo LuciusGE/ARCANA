@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/LuciusGE/ARCANA/schemas/institution.schema.json",
+  "title": "ARCANA Institution",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "institution_id",
+    "official_name",
+    "website",
+    "institution_type",
+    "digital_collections_url",
+    "access_policy_label",
+    "reachable_2026_12_10",
+    "last_checked"
+  ],
+  "properties": {
+    "institution_id": {
+      "type": "string",
+      "pattern": "^INST-[0-9]{6}$"
+    },
+    "official_name": {
+      "type": "string",
+      "minLength": 3
+    },
+    "website": {
+      "type": "string",
+      "format": "uri"
+    },
+    "institution_type": {
+      "type": "string",
+      "enum": [
+        "national_library",
+        "university_library",
+        "monastic_library",
+        "specialist_research",
+        "foundation",
+        "museum",
+        "consortium",
+        "aggregator",
+        "bibliographic_database",
+        "publisher",
+        "other"
+      ]
+    },
+    "country": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "digital_collections_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "catalogue_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "iiif_support": {
+      "type": "string",
+      "enum": [
+        "2",
+        "3",
+        "2+3",
+        "none",
+        "via_aggregator",
+        "unknown",
+        "n_a"
+      ]
+    },
+    "access_policy_label": {
+      "type": "string",
+      "description": "Free-text label; the binding terms live in rights/INSTITUTION_TERMS.md."
+    },
+    "reachable_2026_12_10": {
+      "type": "string",
+      "enum": [
+        "yes",
+        "partial",
+        "no_403",
+        "no_timeout",
+        "no_challenge",
+        "no_405",
+        "n_a"
+      ],
+      "description": "Observed from one machine on one day. A property of that network, not of the institution."
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "last_checked": {
+      "type": "string",
+      "format": "date"
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": [
+        "portal_probed",
+        "unreachable",
+        "unverified"
+      ]
+    }
+  }
+}

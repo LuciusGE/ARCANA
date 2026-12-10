@@ -14,6 +14,41 @@ project releases.
 
 ## [Unreleased]
 
+### Added — Phase V: strategic transformation (2026-12-10)
+
+**Repositioning.** ARCANA becomes *The Esoteric Manuscripts & Scholarship Research Atlas*: a system
+that discovers, verifies and connects existing digitization and scholarship, rather than one that
+digitises and translates at scale. New: `PROJECT_CHARTER.md` (v2.0), `SOURCE_POLICY.md`,
+`RESEARCH_POLICY.md`; README carries the repositioning banner and the honest status summary.
+
+**Data architecture.** `catalog/works/works.json` becomes the canonical work registry (20 records,
+full §7 field set, IDs unchanged); `catalog/core-20/` is retained unchanged as the valid Phase I
+record. Five new schemas (`schemas/`): work, digital-resource, publication, institution, source.
+`scripts/validate_atlas.py` enforces id uniqueness, cross-reference resolution, dossier existence,
+and the rule that a DOI may not appear on an unverified publication.
+
+**New layers.** `digital-resources/` (35 institutions with the reachability actually observed, 13
+digitized objects with access status separated from rights); `scholarship/publications.json` (18
+targets, **all `to_obtain`, 0 read**); `entities/`, `sources/`, `research-guides/`,
+`catalog/candidate-works/`.
+
+**Twenty dossiers.** `catalog/works/<id>/README.md`. Two were written by hand (001, 002); eighteen
+were assembled by `scripts/build_work_dossiers.py` from the hand-written Phase I prose plus the new
+data layers, and each states which parts are carried over.
+
+**Seven reports**, generated from data: audit, positioning, migration, discovery, legacy
+integration, quality, roadmap.
+
+### Phase V findings worth recording
+- The audit's headline: four phases produced 205 indexed pages, 13 object records, **0
+  transcriptions, 0 translations**; the bottleneck was the premise, not the effort.
+- **The scholarship layer has read_count 0.** It is a structured target list, and saying so is the
+  only way it can later become a literature review without having lied first.
+- **Eight works still have no digital object**, and each dossier says why rather than gesturing at
+  a search.
+- Reachability was probed once, on one machine: 12 institutions returned 403/challenge/timeout.
+  Recorded as a property of that network, not of the institutions.
+
 ### Added — Phase IV (2026-12-10)
 
 **Editorial infrastructure (`editorial/`)**

@@ -3,6 +3,18 @@
 ### The Open Digital Library of Esoteric Manuscripts
 ### 开放神秘学数字典籍计划
 
+**现名 / Current name:** ARCANA — The Esoteric Manuscripts & Scholarship Research Atlas
+**中文名:** ARCANA — 神秘学历史文献与学术研究知识库
+
+> **2026-12-10 · Phase V 战略转型。** 项目重心已从「自行数字化与翻译」转为「系统发现、核实与关联
+> 全球已有的数字化资源与学术研究」。四个阶段的全部成果保留，并被重新定位为本图集所索引的资源。
+> 转型依据见 [`reports/strategic-transformation-audit.md`](reports/strategic-transformation-audit.md)，
+> 定位见 [`PROJECT_CHARTER.md`](PROJECT_CHARTER.md)，规则见
+> [`SOURCE_POLICY.md`](SOURCE_POLICY.md) 与 [`RESEARCH_POLICY.md`](RESEARCH_POLICY.md)。
+>
+> **现状摘要：** 20 部作品有完整档案与开放问题；13 个数字对象登记；205 页已索引；**0 份转录、0 部译著**；
+> 18 条出版目标**全部尚未阅读**。空白处均写着原因，不用推测填补。
+
 **Project stage:** Initial Development · **Version:** 0.2.0-dev · **Status:** framework, a rights review system, one pilot manuscript record, and a 20-work Phase I catalogue — no transcription or translation completed
 
 ---
@@ -242,6 +254,13 @@ ARCANA/
 ├── manuscripts/               one folder per physical object
 ├── digitization/              Phase III: acquisition, manifests, transcription, QC
 ├── editorial/                 Phase IV: translation, annotation, terminology, collation, graph
+├── catalog/works/              Phase V: 20 research dossiers (one folder per work)
+├── digital-resources/         repository directory, digitized objects, access status
+├── scholarship/               publications, literature reviews, historiography
+├── entities/                  persons, places, institutions, concepts, traditions
+├── sources/                   source records with access dates and grades
+├── schemas/                   work / resource / publication / institution / source schemas
+├── reports/                   Phase V transformation reports (generated)
 │   └── clavicula-salomonis-bnf14783/   ← pilot record
 ├── research/                  contextual studies, terminology, bibliography, comparison
 ├── documentation/             the project's own methodology, in full
