@@ -5,7 +5,7 @@
 ## 1. Next 3 months: close the cheapest gaps
 
 1. Read the 4 unread institutional terms pages (BnF, BSB, e-rara, Wellcome).
-2. Verify the 18 publication targets against Crossref/OpenAlex and mark what is real.
+2. Verify the 19 publication targets against Crossref/OpenAlex and mark what is real.
 3. Add a second reader, so any record can exceed `draft`.
 4. Reconcile the two BnF ARKs against the catalogue.
 

@@ -14,6 +14,25 @@ project releases.
 
 ## [Unreleased]
 
+### Read — 2026-12-10: the first text actually read, and it is Boudet
+
+Boudet's *Entre science et nigromance* remains unobtainable (OpenEdition times out, the archive mirror unavailable,
+HAL holds only a bibliographic notice). But HAL did hold a **full-text deposit of another Boudet text**:
+« Naissance et conception : autour de la proposition 51 du *Centiloquium* attribué à Ptolémée »
+(Droz, 2019, pp. 165–178; `hal-03388551`), 12 pages, 43,849 characters. **Read in full.**
+
+- `PUB-000019` added with `citation_status: read`; `read_count` moves from 0 to **1** — and the record says which
+  text that 1 refers to.
+- `scholarship/reading-notes/PUB-000019-boudet-2019.md`: the divergence between the authentic Ptolemy (Tetrabiblos
+  III.1–2, which admits the moment of conception is practically unknowable and resorts to rectification) and the
+  pseudo-Ptolemaic proposition 51 (which asserts a strict correspondence); five Latin translations with their base
+  manuscripts; the *Trutina Hermetis* appendix, its three gestation schemas (258/273/288 days), and Boudet's argument
+  that Abraham ibn Ezra introduced or inspired it in the Latin West. Also his counter to the "oriental origin" reading:
+  Vettius Valens has an analogous method, so the Hermes attribution is not a marker of eastern provenance.
+- The Boudet-2006 note gains a §9 that states precisely what this reading does **not** settle: nothing in it touches
+  the book's thesis about the science/nigromance boundary, nor its treatment of Picatrix or Ars notoria.
+- `SRC-000010` records the HAL PDF as a grade-B source that was actually read.
+
 ### Added — 2026-12-10 (final): resource search for the empty works, and a scope decision
 
 **Resource search.** Ten works without any digital object were searched systematically against the

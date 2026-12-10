@@ -96,6 +96,7 @@
 |---|---|---|---|
 | Entre science et nigromance: astrologie, divination et magie dans l'Occident médiéval; Jean-Patrice Boudet | `monograph` | 占星、占卜与魔法在中世纪西方的交织 | `metadata_verified` · [读书笔记](/scholarship/reading-notes/PUB-000004-boudet.md) |
 | Ptolemy: Tetrabiblos; F. E. Robbins | `translation` | 希腊文本的英译 | `metadata_verified` |
+| Naissance et conception : autour de la proposition 51 du Centiloquium attribué à Ptolémée; Jean-Patrice Boudet | `book_chapter` | Shows the authentic/apocryphal Ptolemy divergence on one proposition, with five translations and their witnesses. | `read` · [读书笔记](/scholarship/reading-notes/PUB-000019-boudet-2019.md) |
 
 ## 11. 数字资源（汇总）
 

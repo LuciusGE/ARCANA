@@ -11,7 +11,7 @@ Phase V 的学术层：出版物库、文献综述、史学史与研究前沿。
 
 ## 必须先读的一句话
 
-`publications.json` 的 `read_count` 是 **0**。它是一个**带结构的目标清单**，不是文献综述。
+`publications.json` 的 `read_count` 为 **1**（Boudet 2019 那篇；其余 18 条未读）。它是一个**带结构的目标清单**，不是文献综述。
 
 **2026-12-10 更新：** 18 条已逐条对照 Crossref/OpenAlex 核实 —— 9 条 `metadata_verified`（存在且有 DOI），
 6 条「确实存在但未被 DOI 索引」（有书评为证），2 条未确认。核实过程与四条被纠正的错误见
@@ -29,6 +29,7 @@ DOI 只有在能解析到真实出版物时才允许写入（校验器会拒绝�
 | [`reading-notes/PUB-000001-klaassen.md`](reading-notes/PUB-000001-klaassen.md) | Klaassen, *The Transformations of Magic* | **一篇开放书评全文**（TMR 2013），专著未读 | `metadata_verified` + 二手阅读 |
 | [`reading-notes/PUB-000004-boudet.md`](reading-notes/PUB-000004-boudet.md) | Boudet, *Entre science et nigromance* | **仅书目与目录**（Crossref 章节记录）；全文与书评均不可达 | `metadata_verified`，未读 |
 | [`reading-notes/PUB-000017-broedel.md`](reading-notes/PUB-000017-broedel.md) | Broedel, *The Malleus Maleficarum…* | **仅书目与目录**（Crossref 章节记录）；章节展示 403 | `metadata_verified`，未读 |
+| [`reading-notes/PUB-000019-boudet-2019.md`](reading-notes/PUB-000019-boudet-2019.md) | Boudet, "Naissance et conception" (2019) | **全文已读**（HAL 开放获取，12 页） | `read` ✓ |
 
 规则：读书笔记可以据书评写，但**必须在开头声明读了什么、没读什么**，并对每处转述署明出处。
 `read_count` 只在读完**著作本身**后才增加。

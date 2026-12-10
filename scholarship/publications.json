@@ -1,9 +1,9 @@
 {
   "$schema_version": "1.0.0",
   "generated": "2026-12-10",
-  "description": "Scholarly publications relevant to the twenty works. read_count is 0: no book or article has been read in full. Nine records are metadata_verified against Crossref. Three records carry reading notes: one grounded in a full open-access review (Klaassen), two grounded only in bibliographic records and reconstructed tables of contents (Boudet, Broedel), each stating which it is.",
-  "read_count": 0,
-  "publication_count": 18,
+  "description": "Scholarly publications relevant to the twenty works. read_count is now 1: Boudet's 2019 chapter on Centiloquium proposition 51, read in full from its open-access HAL deposit. The monograph on Boudet's list (PUB-000004) remains unread; so does everything else. Klaassen has a note built on a full review; Boudet 2006 and Broedel have notes built on bibliographic records and reconstructed tables of contents. Each note states which it is.",
+  "read_count": 1,
+  "publication_count": 19,
   "publications": [
     {
       "publication_id": "PUB-000001",
@@ -578,9 +578,48 @@
       "citation_status": "metadata_verified",
       "verification_note": "Crossref: 'Collected Works of C.G. Jung, Volume 12: Psychology and Alchemy' (Princeton UP, digital 2014). Cite as CW vol. 12; the Routledge record (10.4324/9781315725369) is a separate reprint and is not used. Not read.",
       "last_checked": "2026-12-10"
+    },
+    {
+      "publication_id": "PUB-000019",
+      "title": "Naissance et conception : autour de la proposition 51 du Centiloquium attribué à Ptolémée",
+      "authors": [
+        "Jean-Patrice Boudet"
+      ],
+      "publication_type": "book_chapter",
+      "journal": null,
+      "publisher": "Droz",
+      "publication_year": "2019",
+      "volume": null,
+      "issue": null,
+      "pages": "165-178",
+      "doi": null,
+      "isbn": null,
+      "url": "https://hal.science/hal-03388551",
+      "open_access_url": "https://hal.science/hal-03388551/document",
+      "abstract": "Compares five Latin translations of proposition 51 of the Centiloquium and edits the appendix known as Trutina Hermetis; argues that Abraham ibn Ezra introduced or inspired it in the Latin West.",
+      "languages": [
+        "fr"
+      ],
+      "related_work_ids": [
+        "ARCANA-013",
+        "ARCANA-006",
+        "ARCANA-011"
+      ],
+      "research_topics": [
+        "Pseudo-Ptolemy",
+        "Centiloquium",
+        "translation traditions",
+        "astrology and authority"
+      ],
+      "research_contribution": "Shows the authentic/apocryphal Ptolemy divergence on one proposition, with five translations and their witnesses.",
+      "citation_status": "read",
+      "verification_note": "Full text read 2026-12-10 from the HAL deposit (12 pages, 43,849 characters). The first work this project has read in full.",
+      "reading_note": "scholarship/reading-notes/PUB-000019-boudet-2019.md",
+      "secondary_reading": null,
+      "last_checked": "2026-12-10"
     }
   ],
   "metadata_verified_count": 9,
   "review_read_count": 1,
-  "reading_notes_count": 3
+  "reading_notes_count": 4
 }

@@ -134,6 +134,8 @@ REQUIRED_FILES = [
     "scholarship/reading-notes/PUB-000001-klaassen.md",
     "scholarship/reading-notes/PUB-000004-boudet.md",
     "scholarship/reading-notes/PUB-000017-broedel.md",
+    "scholarship/reading-notes/PUB-000019-boudet-2019.md",
+    "digital-resources/search-log-2026-12-10.json",
     "reports/strategic-transformation-audit.md",
     "scripts/validate_atlas.py",
     ".github/workflows/validate-atlas.yml",

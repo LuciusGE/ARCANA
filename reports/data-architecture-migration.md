@@ -10,7 +10,7 @@
 | `manuscripts/` + witnesses | `catalog/schema/manuscript.schema.json`, `editorial/collation/witness-schema.json` | 1 manuscript record, 20 witnesses |
 | `editions/` | `catalog/schema/edition.schema.json` | Phase II edition records, unchanged |
 | `digital-resources/` | `schemas/digital-resource.schema.json` | 13 objects from the rights register and object manifest |
-| `scholarship/` | `schemas/publication.schema.json` | 18 targets; 0 read |
+| `scholarship/` | `schemas/publication.schema.json` | 19 targets; 0 read |
 | `entities/` + graph | `editorial/knowledge-graph/*.schema.json` | 62 entities, 56 relations |
 | `sources/` | `schemas/source.schema.json` | source registers from Phases II–IV |
 

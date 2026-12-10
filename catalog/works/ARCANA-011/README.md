@@ -102,6 +102,7 @@
 |---|---|---|---|
 | Major Trends in Jewish Mysticism; Gershom Scholem | `monograph` | 犹太神秘主义史学的奠基性讲稿 | `to_obtain` |
 | The Zohar: Pritzker Edition; Daniel C. Matt (trans.) | `translation` | 阿拉姆语的现代英译与注释 | `to_obtain` |
+| Naissance et conception : autour de la proposition 51 du Centiloquium attribué à Ptolémée; Jean-Patrice Boudet | `book_chapter` | Shows the authentic/apocryphal Ptolemy divergence on one proposition, with five translations and their witnesses. | `read` · [读书笔记](/scholarship/reading-notes/PUB-000019-boudet-2019.md) |
 
 ## 11. 数字资源（汇总）
 

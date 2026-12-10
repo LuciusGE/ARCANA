@@ -2,7 +2,7 @@
   "$schema_version": "1.0.0",
   "generated": "2026-12-10",
   "description": "Source records for pages and APIs this project has actually read. A bare URL is not a source record (SOURCE_POLICY §4).",
-  "source_count": 9,
+  "source_count": 10,
   "sources": [
     {
       "source_id": "SRC-000001",
@@ -181,6 +181,27 @@
       ],
       "verification_status": "read",
       "notes": "Queried 2026-12-10."
+    },
+    {
+      "source_id": "SRC-000010",
+      "source_title": "HAL deposit of Boudet, 'Naissance et conception' (2019), full text PDF",
+      "source_type": "scholarly_publication",
+      "organization": "HAL / CCSD",
+      "url": "https://hal.science/hal-03388551/document",
+      "access_date": "2026-12-10",
+      "publication_date": "2019",
+      "source_quality": "B",
+      "related_work_ids": [
+        "ARCANA-013",
+        "ARCANA-006"
+      ],
+      "supporting_claims": [
+        "the divergence between the authentic Ptolemy and the pseudo-Ptolemaic Centiloquium on conception and birth",
+        "five Latin translations of proposition 51 and their manuscript base",
+        "the Trutina Hermetis appendix and its attribution to Abraham ibn Ezra"
+      ],
+      "verification_status": "read",
+      "notes": "12-page PDF, 43,849 characters extracted and read. Author's own deposit under HAL authorisation."
     }
   ]
 }
