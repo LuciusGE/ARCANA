@@ -97,7 +97,7 @@
 
 | 出版 | 类型 | 关系 | 核实状态 |
 |---|---|---|---|
-| Klaassen, The Transformations of Magic: Illegitimate Learned Magic in the Later Middle Ages and Renaissance; Frank Klaassen | `monograph` | 近代早期博学魔法的转型；手稿传统的社会史 | `to_obtain` |
+| The Transformations of Magic: Illicit Learned Magic in the Later Middle Ages and Renaissance; Frank Klaassen | `monograph` | 近代早期博学魔法的转型；手稿传统的社会史 | `metadata_verified` · [读书笔记](/scholarship/reading-notes/PUB-000001-klaassen.md) |
 
 ## 11. 数字资源（汇总）
 

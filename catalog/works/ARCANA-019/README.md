@@ -24,7 +24,7 @@
 
 - 历史作者：无；归属状态 `pseudepigraphic`。
 - 传统归属：Arnaldus de Villa Nova (attributed)。　**传统归属不是作者身份。**
-- 年代：16 世纪中叶；1550 年 Frankfurt 刊本（`certain`）。依据：以刊本年代为准。
+- 年代：16 世纪中叶；1550 年 Frankfurt 刊本（`certain`）。依据：以刊本年代为准（以刊本出版年为准，非文本成书年）。
 
 > 提醒：现存抄本的年代不等于作品成书年代；本档案不把二者混同。
 
@@ -99,7 +99,7 @@
 
 | 出版 | 类型 | 关系 | 核实状态 |
 |---|---|---|---|
-| Jung, Psychology and Alchemy; C. G. Jung | `monograph` | 二十世纪的心理学解读；属接受史，非文本研究 | `to_obtain` |
+| Psychology and Alchemy; C. G. Jung | `monograph` | 二十世纪的心理学解读；属接受史，非文本研究 | `metadata_verified` |
 
 ## 11. 数字资源（汇总）
 

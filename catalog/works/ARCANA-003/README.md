@@ -98,9 +98,10 @@
 
 | 出版 | 类型 | 关系 | 核实状态 |
 |---|---|---|---|
-| Kieckhefer, Magic in the Middle Ages; Richard Kieckhefer | `monograph` | 中世纪魔法的通史框架 | `to_obtain` |
-| Page, Magic in the Cloister; Sophie Page | `monograph` | 修道院环境中的魔法与自然哲学 | `to_obtain` |
-| Véronèse (ed.), L'Ars notoria au Moyen Âge; Julien Véronèse (ed.) | `edited_volume` | Ars notoria 的文本与研究 | `to_obtain` |
+| The Transformations of Magic: Illicit Learned Magic in the Later Middle Ages and Renaissance; Frank Klaassen | `monograph` | 近代早期博学魔法的转型；手稿传统的社会史 | `metadata_verified` · [读书笔记](/scholarship/reading-notes/PUB-000001-klaassen.md) |
+| Magic in the Middle Ages; Richard Kieckhefer | `monograph` | 中世纪魔法的通史框架 | `metadata_verified` |
+| Magic in the Cloister; Sophie Page | `monograph` | 修道院环境中的魔法与自然哲学 | `to_obtain` |
+| L'Ars notoria au Moyen Âge; Julien Véronèse (ed.) | `edited_volume` | Ars notoria 的文本与研究 | `to_obtain` |
 
 ## 11. 数字资源（汇总）
 

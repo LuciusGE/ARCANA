@@ -24,7 +24,7 @@
 
 - 历史作者：无；归属状态 `established`。
 - 传统归属：—。
-- 年代：1563 初版；1568 增订（`certain`）。依据：以刊本年代为准。
+- 年代：1563 初版；1568 增订（`certain`）。依据：以刊本年代为准（以刊本出版年为准，非文本成书年）。
 
 > 提醒：现存抄本的年代不等于作品成书年代；本档案不把二者混同。
 
@@ -102,7 +102,7 @@
 
 | 出版 | 类型 | 关系 | 核实状态 |
 |---|---|---|---|
-| Boudet, Entre science et nigromance: astrologie, divination et magie dans l'Occident médiéval; Jean-Patrice Boudet | `monograph` | 占星、占卜与魔法在中世纪西方的交织 | `to_obtain` |
+| Entre science et nigromance: astrologie, divination et magie dans l'Occident médiéval; Jean-Patrice Boudet | `monograph` | 占星、占卜与魔法在中世纪西方的交织 | `metadata_verified` |
 
 ## 11. 数字资源（汇总）
 

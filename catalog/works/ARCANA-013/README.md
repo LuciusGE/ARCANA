@@ -94,8 +94,8 @@
 
 | 出版 | 类型 | 关系 | 核实状态 |
 |---|---|---|---|
-| Boudet, Entre science et nigromance: astrologie, divination et magie dans l'Occident médiéval; Jean-Patrice Boudet | `monograph` | 占星、占卜与魔法在中世纪西方的交织 | `to_obtain` |
-| Robbins (trans.), Ptolemy: Tetrabiblos; F. E. Robbins | `translation` | 希腊文本的英译 | `to_obtain` |
+| Entre science et nigromance: astrologie, divination et magie dans l'Occident médiéval; Jean-Patrice Boudet | `monograph` | 占星、占卜与魔法在中世纪西方的交织 | `metadata_verified` |
+| Ptolemy: Tetrabiblos; F. E. Robbins | `translation` | 希腊文本的英译 | `metadata_verified` |
 
 ## 11. 数字资源（汇总）
 

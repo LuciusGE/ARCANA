@@ -14,6 +14,28 @@ project releases.
 
 ## [Unreleased]
 
+### Added — 2026-12-10: first reading note, and an honest refusal to fake one
+
+- **`scholarship/reading-notes/PUB-000001-klaassen.md`**: a reading note on Klaassen, *The Transformations
+  of Magic*. The monograph could not be obtained (De Gruyter 202, JSTOR stub, Google Books unreachable,
+  OpenEdition timeout), so the note is built on a **full open-access review** (TMR 13.11.09, David J.
+  Collins) and says so in its first paragraph. Every thesis point is attributed to the reviewer; the
+  questions the review cannot answer are listed as open.
+- **`sources/sources.json`**: the source layer, finally populated — nine records for pages and APIs this
+  project has actually read, with access dates, grades and what each supports.
+- **`publications.json`** gains `reading_note` and `secondary_reading` (what a review can and cannot
+  support). `read_count` remains **0**; a new `review_read_count` is 1. The distinction is the point.
+- Schemas and the atlas validator extended: a publication may carry `secondary_reading` only with an
+  explicit `can_support` / `cannot_support`, and source records must state what they support.
+
+**Findings from the review worth recording:** Klaassen's thesis is that image magic and ritual magic
+followed opposite trajectories 1300–1600, and that the *Speculum astronomiae* constrained scribal
+judgement of image magic while ritual magic, having no place on the shelf or in the schools, survived by
+being unstable. The reviewer objects that "Renaissance" and "learned" are our categories, not theirs.
+The review also confirms the corrected subtitle (*Illicit*, not *Illegitimate*) and lists the texts the
+book treats — *Picatrix*, *Speculum astronomiae*, *Ars notoria*, Ficino's *De vita*, Agrippa's *De occulta
+philosophia* — which links it to ARCANA-003, 006 and 007.
+
 ### Verified — 2026-12-10: the eighteen publication targets, checked against Crossref/OpenAlex
 
 - 9 records now `metadata_verified` with a DOI: Klaassen, Davies, Kieckhefer, Boudet, Mathers, Copenhaver,

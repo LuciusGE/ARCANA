@@ -21,3 +21,12 @@ Phase V 的学术层：出版物库、文献综述、史学史与研究前沿。
 
 扩充规则：每读一条，把 `citation_status` 改为 `read` 或 `verified`，补 `verification_note` 与 `last_checked`；
 DOI 只有在能解析到真实出版物时才允许写入（校验器会拒绝其他情况）。
+
+## 读书笔记
+
+| 笔记 | 对象 | 读了什么 | 状态 |
+|---|---|---|---|
+| [`reading-notes/PUB-000001-klaassen.md`](reading-notes/PUB-000001-klaassen.md) | Klaassen, *The Transformations of Magic* | **一篇开放书评全文**（TMR 2013），专著未读 | `metadata_verified` + 二手阅读 |
+
+规则：读书笔记可以据书评写，但**必须在开头声明读了什么、没读什么**，并对每处转述署明出处。
+`read_count` 只在读完**著作本身**后才增加。

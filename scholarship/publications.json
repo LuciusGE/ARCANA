@@ -1,7 +1,7 @@
 {
   "$schema_version": "1.0.0",
   "generated": "2026-12-10",
-  "description": "Scholarly publications relevant to the twenty works. NO entry has been read by this project: read_count is 0. Nine records were verified against Crossref on 2026-12-10 (metadata_verified: the record exists and its metadata matches, with a DOI recorded); six exist but are not DOI-indexed as books, evidenced by reviews; two remain unresolved. Verification confirms existence, not reading.",
+  "description": "Scholarly publications relevant to the twenty works. read_count is 0: no book or article has been read in full. Nine records are metadata_verified against Crossref. One record (Klaassen) additionally has a reading note built on a full open-access review, which is not the same as reading the book and is labelled accordingly.",
   "read_count": 0,
   "publication_count": 18,
   "publications": [
@@ -29,14 +29,30 @@
       "related_work_ids": [
         "ARCANA-001",
         "ARCANA-002",
+        "ARCANA-003",
         "ARCANA-004",
+        "ARCANA-006",
         "ARCANA-007"
       ],
       "research_topics": [],
       "research_contribution": "近代早期博学魔法的转型；手稿传统的社会史",
       "citation_status": "metadata_verified",
       "verification_note": "Crossref: monograph, Penn State UP / JSTOR, 2013. The correct subtitle is 'Illicit Learned Magic', not 'Illegitimate'; ARCANA's title was wrong and has been corrected. Not read.",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-10",
+      "reading_note": "scholarship/reading-notes/PUB-000001-klaassen.md",
+      "secondary_reading": {
+        "review_source_id": "SRC-000001",
+        "scope": "one full open-access review read; the monograph not read",
+        "can_support": [
+          "the book's thesis and structure as reported by a reviewer",
+          "its historiographical position"
+        ],
+        "cannot_support": [
+          "page-level argument",
+          "sample size",
+          "author's own wording"
+        ]
+      }
     },
     {
       "publication_id": "PUB-000002",
@@ -560,5 +576,6 @@
       "last_checked": "2026-12-10"
     }
   ],
-  "metadata_verified_count": 9
+  "metadata_verified_count": 9,
+  "review_read_count": 1
 }

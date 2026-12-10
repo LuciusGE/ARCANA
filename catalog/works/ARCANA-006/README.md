@@ -106,8 +106,9 @@
 
 | 出版 | 类型 | 关系 | 核实状态 |
 |---|---|---|---|
-| Boudet, Entre science et nigromance: astrologie, divination et magie dans l'Occident médiéval; Jean-Patrice Boudet | `monograph` | 占星、占卜与魔法在中世纪西方的交织 | `to_obtain` |
-| Pingree (ed.), Picatrix: The Latin Version of the Ghayat al-Hakim; David Pingree (ed.) | `critical_edition` | 拉丁文本的校勘本 | `to_obtain` |
+| The Transformations of Magic: Illicit Learned Magic in the Later Middle Ages and Renaissance; Frank Klaassen | `monograph` | 近代早期博学魔法的转型；手稿传统的社会史 | `metadata_verified` · [读书笔记](/scholarship/reading-notes/PUB-000001-klaassen.md) |
+| Entre science et nigromance: astrologie, divination et magie dans l'Occident médiéval; Jean-Patrice Boudet | `monograph` | 占星、占卜与魔法在中世纪西方的交织 | `metadata_verified` |
+| Picatrix: The Latin Version of the Ghayat al-Hakim; David Pingree (ed.) | `critical_edition` | 拉丁文本的校勘本 | `to_obtain` |
 
 ## 11. 数字资源（汇总）
 

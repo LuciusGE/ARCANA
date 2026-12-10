@@ -100,8 +100,8 @@
 
 | 出版 | 类型 | 关系 | 核实状态 |
 |---|---|---|---|
-| Scholem, Major Trends in Jewish Mysticism; Gershom Scholem | `monograph` | 犹太神秘主义史学的奠基性讲稿 | `to_obtain` |
-| Matt (trans.), The Zohar: Pritzker Edition; Daniel C. Matt (trans.) | `translation` | 阿拉姆语的现代英译与注释 | `to_obtain` |
+| Major Trends in Jewish Mysticism; Gershom Scholem | `monograph` | 犹太神秘主义史学的奠基性讲稿 | `to_obtain` |
+| The Zohar: Pritzker Edition; Daniel C. Matt (trans.) | `translation` | 阿拉姆语的现代英译与注释 | `to_obtain` |
 
 ## 11. 数字资源（汇总）
 

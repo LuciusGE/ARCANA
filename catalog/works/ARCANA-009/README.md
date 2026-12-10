@@ -95,8 +95,8 @@
 
 | 出版 | 类型 | 关系 | 核实状态 |
 |---|---|---|---|
-| Copenhaver, Hermetica; Brian P. Copenhaver | `translation` | 希腊与拉丁赫尔墨斯文本的英译 | `to_obtain` |
-| Nock & Festugière (eds.), Corpus Hermeticum; A. D. Nock, A.-J. Festugière | `critical_edition` | 校勘本与法译 | `to_obtain` |
+| Hermetica; Brian P. Copenhaver | `translation` | 希腊与拉丁赫尔墨斯文本的英译 | `metadata_verified` |
+| Corpus Hermeticum; A. D. Nock, A.-J. Festugière | `critical_edition` | 校勘本与法译 | `to_obtain` |
 
 ## 11. 数字资源（汇总）
 

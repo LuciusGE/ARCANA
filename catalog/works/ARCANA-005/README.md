@@ -98,8 +98,8 @@
 
 | 出版 | 类型 | 关系 | 核实状态 |
 |---|---|---|---|
-| Davies, Grimoires: A History of Magic Books; Owen Davies | `monograph` | 魔法书的印刷与近现代接受史 | `to_obtain` |
-| Kieckhefer, Magic in the Middle Ages; Richard Kieckhefer | `monograph` | 中世纪魔法的通史框架 | `to_obtain` |
+| Grimoires: A History of Magic Books; Owen Davies | `monograph` | 魔法书的印刷与近现代接受史 | `metadata_verified` |
+| Magic in the Middle Ages; Richard Kieckhefer | `monograph` | 中世纪魔法的通史框架 | `metadata_verified` |
 
 ## 11. 数字资源（汇总）
 

@@ -1,0 +1,186 @@
+{
+  "$schema_version": "1.0.0",
+  "generated": "2026-12-10",
+  "description": "Source records for pages and APIs this project has actually read. A bare URL is not a source record (SOURCE_POLICY §4).",
+  "source_count": 9,
+  "sources": [
+    {
+      "source_id": "SRC-000001",
+      "source_title": "Collins, S.J., David J., review of Klaassen, The Transformations of Magic (TMR 13.11.09)",
+      "source_type": "scholarly_publication",
+      "organization": null,
+      "url": "https://scholarworks.iu.edu/journals/index.php/tmr/article/view/17972",
+      "access_date": "2026-12-10",
+      "publication_date": "2013",
+      "source_quality": "B",
+      "related_work_ids": [
+        "ARCANA-003",
+        "ARCANA-006",
+        "ARCANA-007"
+      ],
+      "supporting_claims": [
+        "Klaassen's thesis that image magic and ritual magic followed opposite trajectories 1300-1600",
+        "the Speculum astronomiae's constraining role in scribal judgement",
+        "the reviewer's objection that 'Renaissance' and 'learned' are later categories"
+      ],
+      "verification_status": "read",
+      "notes": "Full text read 2026-10-12-10; XML galley. Review, not the book."
+    },
+    {
+      "source_id": "SRC-000002",
+      "source_title": "Bibliothèque nationale de France, reuse statement reproduced on p. 2 of the Gallica PDF for ark:/12148/btv1b10855360r",
+      "source_type": "institutional_terms",
+      "organization": null,
+      "url": "https://gallica.bnf.fr/ark:/12148/btv1b10855360r",
+      "access_date": "2026-12-10",
+      "publication_date": null,
+      "source_quality": "A",
+      "related_work_ids": [
+        "ARCANA-001"
+      ],
+      "supporting_claims": [
+        "non-commercial and academic reuse free with the source mention",
+        "commercial reuse requires a paid licence",
+        "Gallica is asserted to be a database under CPI L.341-1 ff."
+      ],
+      "verification_status": "read",
+      "notes": "Read from the delivered PDF, not from the website (which returns 403 from this machine)."
+    },
+    {
+      "source_id": "SRC-000003",
+      "source_title": "Bayerische Staatsbibliothek, 'Download options' (attribution and download conditions)",
+      "source_type": "institutional_terms",
+      "organization": null,
+      "url": "https://www.digitale-sammlungen.de/en/download-options",
+      "access_date": "2026-12-10",
+      "publication_date": null,
+      "source_quality": "A",
+      "related_work_ids": [
+        "ARCANA-003"
+      ],
+      "supporting_claims": [
+        "the required credit-line format, with two worked examples",
+        "high-resolution delivery is by order form"
+      ],
+      "verification_status": "read",
+      "notes": "Read 2026-12-10. Credit line: 'Bayerische Staatsbibliothek München, <shelfmark>, <page>, <URN>'."
+    },
+    {
+      "source_id": "SRC-000004",
+      "source_title": "Bayerische Staatsbibliothek, digitalisat bsb00137282 (Clm 30010) object page",
+      "source_type": "digital_object_page",
+      "organization": null,
+      "url": "https://www.digitale-sammlungen.de/en/details/bsb00137282",
+      "access_date": "2026-12-10",
+      "publication_date": null,
+      "source_quality": "A",
+      "related_work_ids": [
+        "ARCANA-003"
+      ],
+      "supporting_claims": [
+        "object title 'Ars notoria - BSB Clm 30010'",
+        "Public Domain Mark 1.0 displayed",
+        "53 canvases in the IIIF v2 manifest"
+      ],
+      "verification_status": "read",
+      "notes": "Read 2026-12-09/10; IIIF manifest fetched separately."
+    },
+    {
+      "source_id": "SRC-000005",
+      "source_title": "Biblioteca Apostolica Vaticana, site copyright statement",
+      "source_type": "institutional_terms",
+      "organization": null,
+      "url": "https://digi.vatlib.it/",
+      "access_date": "2026-12-10",
+      "publication_date": null,
+      "source_quality": "A",
+      "related_work_ids": [
+        "ARCANA-006"
+      ],
+      "supporting_claims": [
+        "text and images may not be reproduced without the Library's authorisation"
+      ],
+      "verification_status": "read",
+      "notes": "Read 2026-12-09."
+    },
+    {
+      "source_id": "SRC-000006",
+      "source_title": "British Library, Terms of use",
+      "source_type": "institutional_terms",
+      "organization": null,
+      "url": "https://www.bl.uk/terms",
+      "access_date": "2026-12-10",
+      "publication_date": null,
+      "source_quality": "A",
+      "related_work_ids": [
+        "ARCANA-002",
+        "ARCANA-017"
+      ],
+      "supporting_claims": [
+        "clause 6.5: no commercial re-use without written authorisation",
+        "clause 8.2: the reader must assess copyright status"
+      ],
+      "verification_status": "read",
+      "notes": "Read 2026-12-09."
+    },
+    {
+      "source_id": "SRC-000007",
+      "source_title": "Bibliotheca Philosophica Virtualis, 'Picatrix' witness list",
+      "source_type": "subject_portal",
+      "organization": null,
+      "url": "https://www.bphv.eu/en/content/picatrix",
+      "access_date": "2026-12-10",
+      "publication_date": null,
+      "source_quality": "D",
+      "related_work_ids": [
+        "ARCANA-006"
+      ],
+      "supporting_claims": [
+        "nine Latin witnesses with shelfmarks and centuries"
+      ],
+      "verification_status": "read",
+      "notes": "Third party. Shelfmarks must be confirmed against institutional catalogues; none has been."
+    },
+    {
+      "source_id": "SRC-000008",
+      "source_title": "Crossref REST API (query.bibliographic endpoint)",
+      "source_type": "bibliographic_database",
+      "organization": null,
+      "url": "https://api.crossref.org/works",
+      "access_date": "2026-12-10",
+      "publication_date": null,
+      "source_quality": "C",
+      "related_work_ids": [
+        "ARCANA-001",
+        "ARCANA-002",
+        "ARCANA-003",
+        "ARCANA-006",
+        "ARCANA-007"
+      ],
+      "supporting_claims": [
+        "existence and metadata of nine of the eighteen publication targets",
+        "the corrected Klaassen subtitle"
+      ],
+      "verification_status": "read",
+      "notes": "Queried 2026-12-10 for all eighteen targets; see scholarship/verification-log-2026-12-10.json."
+    },
+    {
+      "source_id": "SRC-000009",
+      "source_title": "OpenAlex API (works search endpoint)",
+      "source_type": "bibliographic_database",
+      "organization": null,
+      "url": "https://api.openalex.org/works",
+      "access_date": "2026-12-10",
+      "publication_date": null,
+      "source_quality": "C",
+      "related_work_ids": [
+        "ARCANA-001"
+      ],
+      "supporting_claims": [
+        "confirmation that the Klaassen monograph is indexed as a book (2013) with no abstract deposited"
+      ],
+      "verification_status": "read",
+      "notes": "Queried 2026-12-10."
+    }
+  ]
+}

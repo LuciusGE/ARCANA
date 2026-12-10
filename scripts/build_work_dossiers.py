@@ -109,8 +109,9 @@ def main() -> int:
         if ps:
             lines += ["| 出版 | 类型 | 关系 | 核实状态 |", "|---|---|---|---|"]
             for p in ps:
+                note = f" · [读书笔记]({ '/' + p['reading_note'] if p.get('reading_note') else '' })" if p.get("reading_note") else ""
                 lines.append(f"| {p['title']}{('; ' + p['authors'][0]) if p.get('authors') else ''} | "
-                             f"`{p['publication_type']}` | {p.get('research_contribution') or '—'} | `{p['citation_status']}` |")
+                             f"`{p['publication_type']}` | {p.get('research_contribution') or '—'} | `{p['citation_status']}`{note} |")
         else:
             lines += ["**本阶段未取得针对本作品的、可核实的专题研究条目。**",
                       "这不是「没有研究」，而是「本次检索未取得可登记条目」——两者必须区分。",

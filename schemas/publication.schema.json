@@ -162,6 +162,48 @@
         "null"
       ],
       "format": "date"
+    },
+    "reading_note": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Path to a reading note. Required before citation_status may become 'read'."
+    },
+    "secondary_reading": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "What was read *about* the work when the work itself was not read. Explicitly not a substitute for reading it.",
+      "additionalProperties": false,
+      "required": [
+        "review_source_id",
+        "scope",
+        "can_support",
+        "cannot_support"
+      ],
+      "properties": {
+        "review_source_id": {
+          "type": "string",
+          "pattern": "^SRC-[0-9]{6}$"
+        },
+        "scope": {
+          "type": "string"
+        },
+        "can_support": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "cannot_support": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
     }
   }
 }

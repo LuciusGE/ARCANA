@@ -95,8 +95,8 @@
 
 | 出版 | 类型 | 关系 | 核实状态 |
 |---|---|---|---|
-| Hayman, Sefer Yesira: Edition, Translation and Text-Critical Commentary; A. Peter Hayman | `critical_edition` | 版本与校勘 | `to_obtain` |
-| Scholem, Major Trends in Jewish Mysticism; Gershom Scholem | `monograph` | 犹太神秘主义史学的奠基性讲稿 | `to_obtain` |
+| Sefer Yesira: Edition, Translation and Text-Critical Commentary; A. Peter Hayman | `critical_edition` | 版本与校勘 | `to_obtain` |
+| Major Trends in Jewish Mysticism; Gershom Scholem | `monograph` | 犹太神秘主义史学的奠基性讲稿 | `to_obtain` |
 
 ## 11. 数字资源（汇总）
 

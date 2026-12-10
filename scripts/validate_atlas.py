@@ -98,6 +98,25 @@ def main() -> int:
         if p["citation_status"] in {"to_obtain","cited_from_secondary","unverified"} and p.get("open_access_url"):
             r.err(f"{p['publication_id']}: unread record asserts an open-access URL")
 
+    src=L("sources/sources.json")
+    if src:
+        r.c()
+        if src.get("source_count")!=len(src.get("sources",[])): r.err("sources: source_count mismatch")
+        seen_src=set()
+        for rec in src.get("sources",[]):
+            r.c()
+            if rec["source_id"] in seen_src: r.err(f"duplicate source_id {rec['source_id']}")
+            seen_src.add(rec["source_id"])
+            r.c()
+            if rec.get("source_quality") not in {"A","B","C","D","E","F"}:
+                r.err(f"{rec['source_id']}: illegal source_quality {rec.get('source_quality')!r}")
+            r.c()
+            if not rec.get("supporting_claims"):
+                r.err(f"{rec['source_id']}: no supporting_claims — a source record must say what it supports")
+            for w_ in rec.get("related_work_ids",[]):
+                r.c()
+                if w_ not in wid: r.err(f"{rec['source_id']}: unknown work {w_}")
+
     r.c()
     if wit:
         for w in wit["witnesses"]:

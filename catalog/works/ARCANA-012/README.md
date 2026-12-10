@@ -110,7 +110,7 @@
 
 | 出版 | 类型 | 关系 | 核实状态 |
 |---|---|---|---|
-| Scholem, Major Trends in Jewish Mysticism; Gershom Scholem | `monograph` | 犹太神秘主义史学的奠基性讲稿 | `to_obtain` |
+| Major Trends in Jewish Mysticism; Gershom Scholem | `monograph` | 犹太神秘主义史学的奠基性讲稿 | `to_obtain` |
 
 ## 11. 数字资源（汇总）
 
